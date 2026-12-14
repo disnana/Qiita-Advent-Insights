@@ -67,10 +67,20 @@ def run(manifest: str, out: str, limit: int = 5) -> dict:
                 continue
             links = calendar_article_urls(client, url)
             result["calendars"][cal["id"]] = {"status": "ok", "discovered": len(links)}
-            for link in sorted(links)[:limit]:
+            fetched_here = 0
+            skipped = []
+            for link in sorted(links):
+                if fetched_here >= limit:
+                    break
                 qid = item_id(link)
                 if qid not in unique:
-                    data = qiita_get(client, qid)
+                    try:
+                        data = qiita_get(client, qid)
+                    except httpx.HTTPStatusError as exc:
+                        if exc.response.status_code in (403, 404):
+                            skipped.append({"id": qid, "status": exc.response.status_code})
+                            continue
+                        raise
                     unique[qid] = {
                         "id": qid, "title": data["title"], "url": data["url"],
                         "author": data.get("user", {}).get("id"),
@@ -79,6 +89,9 @@ def run(manifest: str, out: str, limit: int = 5) -> dict:
                         "published": data.get("created_at"), "calendars": []
                     }
                 unique[qid]["calendars"].append(cal["id"])
+                fetched_here += 1
+            result["calendars"][cal["id"]]["fetched"] = fetched_here
+            result["calendars"][cal["id"]]["skipped_unavailable"] = skipped
     result["articles"] = sorted(unique.values(), key=lambda a: (-a["likes"],a["id"]))
     if not result["articles"]:
         raise RuntimeError("zero articles fetched; refusing to produce misleading chart")
