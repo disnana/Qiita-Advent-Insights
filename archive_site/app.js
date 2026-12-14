@@ -6,6 +6,21 @@ worker.onmessage=({data:m})=>{const p=pending.get(m.id);if(p){pending.delete(m.i
 worker.onerror=()=>{for(const p of pending.values())p.reject(Error("Worker failed"));pending.clear();$("count").textContent="検索エンジンの読み込みに失敗しました。";};
 function ask(action,args={}){return new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});worker.postMessage({id,action,...args});});}
 const md=window.markdownit({html:false,linkify:true});
+md.block.ruler.before("fence","qiita_note",function(state,start,end,silent){
+ const line=state.src.slice(state.bMarks[start]+state.tShift[start],state.eMarks[start]);
+ const match=line.match(/^:::note(?:\s+(info|warn|alert))?\s*$/);
+ if(!match)return false;
+ let close=start+1;
+ while(close<end&&state.src.slice(state.bMarks[close]+state.tShift[close],state.eMarks[close]).trim()!==":::")close++;
+ if(close>=end)return false;
+ if(silent)return true;
+ const open=state.push("qiita_note_open","aside",1);
+ open.attrSet("class","note note-"+(match[1]||"info"));
+ state.md.block.tokenize(state,start+1,close);
+ state.push("qiita_note_close","aside",-1);
+ state.line=close+1;
+ return true;
+},{alt:["paragraph","reference","blockquote"]});
 md.disable("image"); // Do not load third-party tracking images automatically.
 function meta(a){return a.created_at.slice(0,10)+" · "+JSON.parse(a.tags).join(" / ")+" · いいね "+a.likes_count;}
 async function route(){
@@ -16,6 +31,15 @@ async function route(){
  $("listing").hidden=true;$("reader").hidden=false;
  $("title").textContent=a.title;$("meta").textContent=meta(a);$("original").href=a.url;
  $("body").innerHTML=md.render(a.body);
+ for(const pre of $("body").querySelectorAll("pre")){
+  const code=pre.querySelector("code");
+  if(!code)continue;
+  const wrap=document.createElement("div");wrap.className="code-wrap";
+  pre.before(wrap);wrap.append(pre);
+  const button=document.createElement("button");button.className="copy-code";button.textContent="コピー";
+  button.onclick=async()=>{try{await navigator.clipboard.writeText(code.textContent);button.textContent="コピー済み";}catch{button.textContent="コピー失敗";}};
+  wrap.prepend(button);
+ }
 }
 async function render(){
  const current=++revision;
