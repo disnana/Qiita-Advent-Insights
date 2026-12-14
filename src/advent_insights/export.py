@@ -3,7 +3,7 @@ import argparse
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from .core import init_db, report, markdown, Article, Membership, Snapshot
+from .core import init_db, report, markdown, Article, Membership, Snapshot, article_label
 from .live_probe import svg_chart
 
 def export(db_path, output, kind="daily", now=None):
@@ -29,7 +29,7 @@ def export(db_path, output, kind="daily", now=None):
                 cutoff = datetime.fromisoformat(end.captured) - timedelta(days=7)
                 eligible = [p for p in points if datetime.fromisoformat(p.captured) <= cutoff]
                 start = eligible[-1] if eligible else (points[0] if kind == "final" else None)
-                series.append({"title": articles[aid].title, "url": articles[aid].url,
+                series.append({"title": articles[aid].title, "url": articles[aid].url, "author": articles[aid].author,
                                "likes": end.likes, "stocks": end.stocks,
                                "observed_from": start.captured if start else None,
                                "observed_to": end.captured,
@@ -57,7 +57,7 @@ def export(db_path, output, kind="daily", now=None):
             body += "\n### 計測期間中の伸び\n\n"
             for a in section["period_growth"][:10]:
                 if a["likes_delta"] is not None:
-                    body += f"- [{a['title']}]({a['url']})：いいね {a['likes_delta']:+d}、ストック {a['stocks_delta']:+d}（{a['observed_from']}〜{a['observed_to']}）\n"
+                    body += f"- {article_label(a)}：いいね {a['likes_delta']:+d}、ストック {a['stocks_delta']:+d}（{a['observed_from']}〜{a['observed_to']}）\n"
             body += "\n計測開始前の増分は不明です。\n"
     (target/"summary.md").write_text(body,encoding="utf-8")
     return data

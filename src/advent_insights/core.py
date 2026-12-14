@@ -274,7 +274,16 @@ def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
                                key=lambda x: (-x["likes_24h"], x["url"])),
             "new": sorted(items, key=lambda x: x["published"], reverse=True),
         }
-    return {"generated_at": now.isoformat(), "calendars": out}
+    return {"generated_at": now.isoformat(), "calendars": out,
+            "unique_articles": len({m.article_id for m in memberships if m.article_id in cards})}
+
+
+def article_label(article: dict) -> str:
+    title = article["title"].replace("\n", " ").replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+    author = article.get("author") or ""
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", author) or author == "unknown":
+        author = urllib.parse.urlparse(article["url"]).path.split("/")[1]
+    return f"[{title}]({article['url']})（[@{author}](https://qiita.com/{author})）"
 
 
 def markdown(result: dict, *, descriptions: dict | None = None) -> str:
@@ -288,8 +297,19 @@ def markdown(result: dict, *, descriptions: dict | None = None) -> str:
         "",
         "> ランキングは取得できたQiitaの数値に基づきます。直近24時間の増分は計測開始後24時間を経過した記事のみ掲載します。AIの判定は順位に影響しません。",
     ]
+    manifest = {c["id"]: c for c in read_manifest("calendars.json")}
+    total = sum(s["total"] for s in result["calendars"].values())
+    unique = result.get("unique_articles", total)
+    lines += ["", "## 集計対象", "", f"Qiita記事：延べ **{total}件**（重複除外：{unique}件）。予約枠・外部サイト記事・取得不能記事とは異なります。"]
+    for name, section in result["calendars"].items():
+        url = manifest.get(name, {}).get("calendar_url")
+        lines.append(f"- [{name}]({url})：{section['total']}件" if url else f"- {name}：{section['total']}件")
     for name, section in result["calendars"].items():
         lines += ["", f"## {name}（{section['total']}記事）"]
+        url = manifest.get(name, {}).get("calendar_url")
+        if url:
+            lines += ["", f"[カレンダーを開く]({url})"]
+        lines += ["", f"いいね合計：{sum(a['likes'] for a in section['likes'])} / ストック合計：{sum(a['stocks'] for a in section['likes'])}"]
         for label, key, metric in (
             ("累計いいね", "likes", "likes"),
             ("累計ストック", "stocks", "stocks"),
@@ -297,12 +317,12 @@ def markdown(result: dict, *, descriptions: dict | None = None) -> str:
         ):
             lines += ["", f"### {label}", ""]
             for n, x in enumerate(section[key][:10], 1):
-                lines.append(f"{n}. [{x['title']}]({x['url']}) — {x[metric]}")
+                lines.append(f"{n}. {article_label(x)} — {x[metric]}")
             if not section[key]:
                 lines.append("まだ計測データがありません。")
         lines += ["", "### 新着記事", ""]
         for x in section["new"][:12]:
-            lines.append(f"- [{x['title']}]({x['url']})（@{x['author']}）")
+            lines.append(f"- {article_label(x)}")
             desc = descriptions.get(x["url"])
             if desc:
                 lines.append("  - " + desc)
