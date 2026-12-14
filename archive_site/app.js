@@ -68,7 +68,7 @@ async function render(){
  const m=document.createElement("div");m.className="meta";m.textContent=meta(a)+(a.similarity!=null?" · 類似度 "+a.similarity.toFixed(3):"");row.append(link,m);$("results").append(row);
  }
  $("prev").disabled=offset===0;$("next").disabled=offset+50>=r.total;
- }catch(e){if(current===revision){$("progress").hidden=true;$("count").textContent="検索に失敗しました。キーワード検索に切り替えて再試行できます。";}}
+ }catch(e){if(current===revision){$("progress").hidden=true;$("results").replaceChildren();$("prev").disabled=true;$("next").disabled=true;$("count").textContent="検索に失敗しました："+String(e.message||e)+"。キーワード検索に切り替えて再試行できます。";console.error("Archive search failed",e);}}
 }
 ask("init").then(data=>{
  $("profile").href="https://qiita.com/"+encodeURIComponent(data.owner);

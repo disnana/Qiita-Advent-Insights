@@ -8,9 +8,11 @@ async function init(progress){
  const {pipeline,env}=await import("./vendor/transformers/transformers.min.js");
  env.allowLocalModels=false;
  env.backends.onnx.wasm.numThreads=1;
+ env.backends.onnx.wasm.proxy=false;
+ env.backends.onnx.wasm.wasmPaths=new URL("./vendor/transformers/",import.meta.url).href;
  const embed=await pipeline("feature-extraction",MODEL,{dtype:"q8",device:"wasm",progress_callback:p=>progress({stage:"model",status:p.status,file:p.file,percent:p.progress,loaded:p.loaded,total:p.total})});
  progress({stage:"index"});
- const sqlite=await sqlite3InitModule();
+ const sqlite=await sqlite3InitModule({locateFile:name=>new URL("./vendor/"+name,import.meta.url).href});
  const r=await fetch("vectors.sqlite3");
  if(!r.ok)throw Error("Semantic index unavailable");
  const bytes=new Uint8Array(await r.arrayBuffer());

@@ -41,6 +41,8 @@ jobs:
           mkdir -p ../site/vendor/transformers
           cp -a node_modules/@huggingface/transformers/dist/. ../site/vendor/transformers/
           test -s ../site/vendor/transformers/transformers.min.js
+          find ../site/vendor/transformers -maxdepth 1 -name "*.wasm" -print
+          test -s ../site/vendor/transformers/ort-wasm-simd-threaded.wasm || test -s ../site/vendor/transformers/ort-wasm-simd-threaded.jsep.wasm
       - name: Build semantic index from public articles only
         run: |
           cd archive_site
