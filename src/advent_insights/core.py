@@ -217,12 +217,22 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
             unique = sorted(set().union(*mapping.values())) if mapping else []
             if len(unique) > 800:
                 raise RuntimeError("over 800 article requests; refusing hourly sweep")
+            actual = 0
+            unavailable = []
             for qid in unique:
-                data = qiita_get(client, qid)
+                try:
+                    data = qiita_get(client, qid)
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code in (403, 404):
+                        unavailable.append(qid)
+                        continue
+                    raise
                 for cal, ids in mapping.items():
                     if qid in ids:
                         save_article(db, data, cal, captured)
-            result["articles"] = len(unique)
+                actual += 1
+            result["articles"] = actual
+            result["unavailable"] = unavailable
     return result
 
 
