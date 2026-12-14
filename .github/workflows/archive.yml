@@ -1,0 +1,51 @@
+name: Public article archive
+on:
+  schedule:
+    - cron: "15 19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: article-archive-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "httpx>=0.27,<1" "PyYAML>=6,<7"
+      - name: Audit and build public-only archive
+        env:
+          QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
+        run: |
+          python src/advent_insights/archive.py --output site
+          cp archive_site/* site/
+          touch site/.nojekyll
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install SQLite WASM and Markdown renderer
+        run: |
+          cd archive_site
+          npm install --ignore-scripts --no-audit --no-fund
+          mkdir -p ../site/vendor
+          cp node_modules/@sqlite.org/sqlite-wasm/sqlite-wasm/jswasm/sqlite3.{mjs,wasm} ../site/vendor/ || cp node_modules/@sqlite.org/sqlite-wasm/dist/sqlite3.{mjs,wasm} ../site/vendor/
+          cp node_modules/markdown-it/dist/markdown-it.min.js ../site/vendor/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
