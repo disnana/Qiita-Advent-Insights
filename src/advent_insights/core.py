@@ -6,6 +6,7 @@ configured feed URLs and verified qiita.com item IDs.
 from __future__ import annotations
 
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 import re
@@ -99,6 +100,36 @@ def read_manifest(path: str) -> list[dict]:
     return calendars
 
 
+
+class _CalendarLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links: set[str] = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "a":
+            return
+        href = dict(attrs).get("href", "")
+        absolute = urllib.parse.urljoin("https://qiita.com", href)
+        if item_id(absolute):
+            self.links.add(absolute)
+
+
+def calendar_article_urls(client: httpx.Client, url: str) -> set[str]:
+    """Extract published Qiita article links from a configured calendar."""
+    parsed = urllib.parse.urlparse(url)
+    if (parsed.scheme != "https" or parsed.hostname != "qiita.com"
+            or not re.fullmatch(r"/advent-calendar/2026/[a-zA-Z0-9_-]+/?", parsed.path)):
+        raise ValueError("invalid Qiita calendar URL")
+    response = client.get(url)
+    response.raise_for_status()
+    parser = _CalendarLinks()
+    parser.feed(response.text)
+    if not parser.links:
+        raise RuntimeError("No article anchors found; calendar markup may have changed")
+    return parser.links
+
+
 def feed_urls(client: httpx.Client, url: str) -> set[str]:
     """Only consume explicitly configured Atom/RSS feeds; no guessed endpoints."""
     p = urllib.parse.urlparse(url)
@@ -174,6 +205,8 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
             mapping: dict[str, set[str]] = {}
             for cal in calendars:
                 urls = set(cal.get("items", []))
+                if cal.get("calendar_url"):
+                    urls |= calendar_article_urls(client, cal["calendar_url"])
                 for feed in cal.get("feeds", []):
                     urls |= feed_urls(client, feed)
                 ids = {item_id(u) for u in urls}
