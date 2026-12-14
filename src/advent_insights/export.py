@@ -48,7 +48,6 @@ def export(db_path, output, kind="daily", now=None):
     if not data["calendars"]:
         raise RuntimeError("No observed articles; refuse empty report")
     data["kind"] = kind
-    (target/"report.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     coverage_path = Path(db_path).with_name("coverage.json")
     coverage = json.loads(coverage_path.read_text("utf-8")) if coverage_path.exists() else {}
     data["coverage"] = coverage

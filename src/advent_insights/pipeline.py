@@ -16,10 +16,11 @@ def write_draft(db_path: str, output: str, overrides_path: str) -> bool:
         descriptions.update(manual)
         coverage_path = Path(db_path).with_name("coverage.json")
         coverage = json.loads(coverage_path.read_text("utf-8")) if coverage_path.exists() else {}
-        body = markdown(report(db), descriptions=descriptions, coverage=coverage)
+        result = report(db)
+        body = markdown(result, descriptions=descriptions, coverage=coverage)
         body += "\n## グラフ\n\n"
-        for i, name in enumerate(report(db)["calendars"], 1):
-            body += f"- [{name}のランキンググラフ](https://github.com/disnana/Qiita-Advent-Insights/blob/main/reports/current/calendar-{i}.svg)\n"
+        for i, name in enumerate(result["calendars"], 1):
+            body += f"\n### {name}\n\n![{name}のランキング](https://raw.githubusercontent.com/disnana/Qiita-Advent-Insights/main/reports/current/calendar-{i}.svg)\n\n[グラフを別ページで見る](https://github.com/disnana/Qiita-Advent-Insights/blob/main/reports/current/calendar-{i}.svg)\n"
     path = Path(output)
     header = "---\ntitle: Qiita Advent Calendar 2026｜ランキングと注目記事\ntags:\n  - Qiita\n  - AdventCalendar\nprivate: false\nupdated_at: \"\"\nid: null\norganization_url_name: null\nslide: false\nignorePublish: true\n---\n"
     if path.exists():

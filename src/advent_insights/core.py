@@ -206,17 +206,8 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
             for cal in calendars:
                 urls = set(cal.get("items", []))
                 if cal.get("calendar_url"):
-                    from .slots import parse_slots, summarize
-                    page = client.get(cal["calendar_url"])
-                    page.raise_for_status()
-                    try:
-                        slots = parse_slots(page.text, cal["calendar_url"])
-                    except ValueError:
-                        result["coverage"][cal["id"]] = {"status": "unverified"}
-                        urls |= calendar_article_urls(client, cal["calendar_url"])
-                    else:
-                        result["coverage"][cal["id"]] = summarize(slots)
-                        urls |= {s["url"] for s in slots if s["url"] and item_id(s["url"])}
+                    urls |= calendar_article_urls(client, cal["calendar_url"])
+                    result["coverage"][cal["id"]] = {"status": "unverified"}
                 for feed in cal.get("feeds", []):
                     urls |= feed_urls(client, feed)
                 ids = {item_id(u) for u in urls}
@@ -303,7 +294,7 @@ def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict |
     lines = [
         "# Qiita Advent Calendar 2026 ダイジェスト",
         "",
-        f"集計：{result['generated_at']}（UTC）",
+        f"集計：{datetime.fromisoformat(result['generated_at']).astimezone(JST):%Y/%m/%d %H:%M}（日本時間）",
         "",
         "> 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。",
         "",
@@ -335,7 +326,7 @@ def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict |
             if not cov["tomorrow"]:
                 lines.append("確認できた予約はありません。")
         else:
-            lines += ["", "予約枠・外部記事・日別予定は取得形式を確認中です。ランキングはQiita記事のみを対象にします。"]
+            lines += ["", "ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。"]
         lines += ["", f"いいね合計：{sum(a['likes'] for a in section['likes'])} / ストック合計：{sum(a['stocks'] for a in section['likes'])}"]
         for label, key, metric in (
             ("累計いいね", "likes", "likes"),
@@ -347,7 +338,7 @@ def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict |
                 lines.append(f"{n}. {article_label(x)} — {x[metric]}")
             if not section[key]:
                 lines.append("まだ計測データがありません。")
-        lines += ["", "### 新着記事", ""]
+        lines += ["", "### 最近公開されたQiita記事", ""]
         for x in section["new"][:12]:
             lines.append(f"- {article_label(x)}")
             desc = descriptions.get(x["url"])
