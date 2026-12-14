@@ -24,7 +24,7 @@ jobs:
           QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
         run: |
           python src/advent_insights/archive.py --output site
-          cp archive_site/index.html archive_site/style.css archive_site/app.js archive_site/worker.js site/
+          cp archive_site/index.html archive_site/style.css archive_site/app.js archive_site/worker.js archive_site/semantic.js site/
           touch site/.nojekyll
       - uses: actions/setup-node@v4
         with:
@@ -38,6 +38,13 @@ jobs:
           test -s ../site/vendor/index.mjs
           test -s ../site/vendor/sqlite3.wasm
           cp node_modules/markdown-it/dist/markdown-it.min.js ../site/vendor/
+          mkdir -p ../site/vendor/transformers
+          cp -a node_modules/@huggingface/transformers/dist/. ../site/vendor/transformers/
+          test -s ../site/vendor/transformers/transformers.min.js
+      - name: Build semantic index from public articles only
+        run: |
+          cd archive_site
+          node build-vectors.mjs ../site/articles.sqlite3 ../site/vectors.sqlite3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -44,7 +44,8 @@ async function route(){
 async function render(){
  const current=++revision;
  try{
- const r=await ask("search",{query:$("query").value,tag:$("tags").value,sort:$("sort").value,offset});
+ $("count").textContent=$("mode").value==="keyword"?"検索中…":"意味検索モデルを準備・検索中…";
+ const r=await ask("search",{mode:$("mode").value,query:$("query").value,tag:$("tags").value,sort:$("sort").value,offset});
  if(current!==revision)return;
  $("count").textContent=r.total+" 件";$("results").replaceChildren();
  for(const a of r.items){
@@ -53,13 +54,13 @@ async function render(){
  const m=document.createElement("div");m.className="meta";m.textContent=meta(a);row.append(link,m);$("results").append(row);
  }
  $("prev").disabled=offset===0;$("next").disabled=offset+50>=r.total;
- }catch(e){$("count").textContent="検索できませんでした。";}
+ }catch(e){if(current===revision)$("count").textContent="検索に失敗しました。キーワード検索に切り替えて再試行できます。";}
 }
 ask("init").then(data=>{
  $("profile").href="https://qiita.com/"+encodeURIComponent(data.owner);
  for(const tag of data.tags){const o=document.createElement("option");o.value=tag;o.textContent=tag;$("tags").append(o);}
  let timer;
- for(const id of ["query","tags","sort"])$(id).addEventListener(id==="query"?"input":"change",()=>{offset=0;clearTimeout(timer);timer=setTimeout(render,150);});
+ for(const id of ["query","tags","sort","mode"])$(id).addEventListener(id==="query"?"input":"change",()=>{offset=0;clearTimeout(timer);timer=setTimeout(render,150);});
  $("prev").onclick=()=>{offset=Math.max(0,offset-50);render();};
  $("next").onclick=()=>{offset+=50;render();};
  window.addEventListener("hashchange",()=>route().catch(()=>{}));render();route().catch(()=>{});
