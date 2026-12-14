@@ -32,3 +32,28 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - uses: actions/setup-node@v4
+        if: vars.ENABLE_QIITA_PUBLISH == 'true'
+        with:
+          node-version: "22"
+      - name: Install Qiita CLI
+        if: vars.ENABLE_QIITA_PUBLISH == 'true'
+        run: npm install -g @qiita/qiita-cli
+      - name: Publish generated Markdown if enabled
+        if: vars.ENABLE_QIITA_PUBLISH == 'true'
+        env:
+          QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
+        run: |
+          test -n "$QIITA_TOKEN"
+          grep -q 'ignorePublish: false' public/advent-insights.md
+          qiita publish advent-insights
+      - name: Persist CLI-generated article ID
+        if: vars.ENABLE_QIITA_PUBLISH == 'true'
+        run: |
+          git add public/advent-insights.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Qiita CLI article identity"
+            git pull --rebase
+            git push
+          fi
