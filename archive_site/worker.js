@@ -29,7 +29,17 @@ self.onmessage=async({data:m})=>{
    if(m.tag){where.push("EXISTS (SELECT 1 FROM json_each(a.tags) WHERE value=?)");params.push(m.tag);}
    const clause=where.length?" WHERE "+where.join(" AND "):"";
    const order=m.sort==="likes"?"a.likes_count DESC,a.created_at DESC":"a.created_at DESC";
-   result={total:rows("SELECT count(*) AS n FROM articles a"+clause,params)[0].n,items:rows("SELECT a.id,a.title,a.url,a.tags,a.created_at,a.likes_count FROM articles a"+clause+" ORDER BY "+order+" LIMIT 50 OFFSET ?",[...params,Math.max(0,Number(m.offset)||0)])};
+   const offset=Math.max(0,Number(m.offset)||0);
+   const cols="a.id,a.title,a.url,a.tags,a.created_at,a.likes_count";
+   if(m.mode && m.mode!=="keyword" && terms.length){
+    const {semantic,rrf}=await import("./semantic.js");
+    const candidates=rows("SELECT "+cols+" FROM articles a"+(m.tag?" WHERE EXISTS (SELECT 1 FROM json_each(a.tags) WHERE value=?)":""),m.tag?[m.tag]:[]);
+    const byId=new Map(candidates.map(a=>[a.id,a]));
+    const ranked=await semantic(String(m.query),new Set(byId.keys()));
+    const lexical=rows("SELECT a.id FROM articles a"+clause+" ORDER BY "+order,params).map(a=>a.id);
+    const ids=m.mode==="hybrid"?rrf(lexical,ranked):ranked;
+    result={total:ids.length,items:ids.slice(offset,offset+50).map(id=>byId.get(id)).filter(Boolean)};
+   }else result={total:rows("SELECT count(*) AS n FROM articles a"+clause,params)[0].n,items:rows("SELECT "+cols+" FROM articles a"+clause+" ORDER BY "+order+" LIMIT 50 OFFSET ?",[...params,offset])};
   }else throw Error("Unknown operation");
   self.postMessage({id:m.id,result});
  }catch(e){self.postMessage({id:m.id,error:String(e.message||e)});}
