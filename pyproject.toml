@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "qiita-advent-insights"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["nyansqlite==1.3.0rc2", "httpx>=0.27,<1", "pydantic>=2.8,<3", "openai>=1.70,<3"]
+dependencies = ["nyansqlite @ git+https://github.com/disnana/NyanSQLite.git@b072e6084451abe4615d46969595e0d4088137da", "httpx>=0.27,<1", "pydantic>=2.8,<3", "openai>=1.70,<3"]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
