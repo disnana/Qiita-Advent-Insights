@@ -24,7 +24,7 @@ jobs:
           QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
         run: |
           python src/advent_insights/archive.py --output site
-          cp archive_site/index.html archive_site/style.css archive_site/app.js archive_site/worker.js archive_site/semantic.js site/
+          cp archive_site/index.html archive_site/style.css archive_site/app.js archive_site/worker.js archive_site/semantic.js archive_site/ranking.mjs site/
           touch site/.nojekyll
       - uses: actions/setup-node@v4
         with:
@@ -43,10 +43,23 @@ jobs:
           test -s ../site/vendor/transformers/transformers.min.js
           find ../site/vendor/transformers -maxdepth 1 -name "*.wasm" -print
           test -s ../site/vendor/transformers/ort-wasm-simd-threaded.wasm || test -s ../site/vendor/transformers/ort-wasm-simd-threaded.jsep.wasm
+      - name: Search ranking regression tests
+        run: node --test archive_site/ranking.test.mjs
+      - uses: actions/cache/restore@v4
+        with:
+          path: archive_site/vector-cache.sqlite3
+          key: archive-vectors-v2-${{ hashFiles('site/articles.sqlite3') }}
+          restore-keys: archive-vectors-v2-
       - name: Build semantic index from public articles only
         run: |
           cd archive_site
-          node build-vectors.mjs ../site/articles.sqlite3 ../site/vectors.sqlite3
+          node build-vectors.mjs ../site/articles.sqlite3 vector-cache.sqlite3
+          cp vector-cache.sqlite3 ../site/vectors.sqlite3
+      - uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: archive_site/vector-cache.sqlite3
+          key: archive-vectors-v2-${{ hashFiles('site/articles.sqlite3') }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
