@@ -1,0 +1,5528 @@
+{
+  "generated_at": "2026-12-14T11:10:20.643427+00:00",
+  "calendars": {
+    "Python": {
+      "total": 50,
+      "likes": [
+        {
+          "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
+          "url": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+          "author": "mryo0826",
+          "published": "2026-11-19T21:47:20+09:00",
+          "likes": 35,
+          "stocks": 23,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+          "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587",
+          "author": "ishi720",
+          "published": "2026-11-21T14:03:48+09:00",
+          "likes": 6,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-11-01T14:43:42+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】match case や := など、もう新機能じゃなくて標準でした",
+          "url": "https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b",
+          "author": "koichi_baseball",
+          "published": "2026-12-05T10:22:10+09:00",
+          "likes": 3,
+          "stocks": 4,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T10:15:03+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。",
+          "url": "https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0",
+          "author": "ItsukiYokoyama",
+          "published": "2026-10-30T22:10:44+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-02T01:22:27+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った",
+          "url": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+          "author": "ishi720",
+          "published": "2026-11-17T23:05:24+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Museと作ったハロウィン動画の制作記録",
+          "url": "https://qiita.com/mryo0826/items/c9cdb9f55702a9440250",
+          "author": "mryo0826",
+          "published": "2026-11-01T23:53:27+09:00",
+          "likes": 2,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python史を変えた演算子 :=",
+          "url": "https://qiita.com/yaju/items/a308eabfa2cca89e370c",
+          "author": "yaju",
+          "published": "2026-12-09T01:08:43+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話",
+          "url": "https://qiita.com/Melnus_/items/1a9764160f36d02fe38e",
+          "author": "Melnus_",
+          "published": "2026-12-07T01:16:03+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでMリーグを仮想的に実行するツールを作ってみた",
+          "url": "https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673",
+          "author": "Ogimatsu",
+          "published": "2026-10-31T16:37:55+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "lazy importでモジュールimport時の副作用に備える",
+          "url": "https://qiita.com/Syuparn/items/ce61214ec09da2247be6",
+          "author": "Syuparn",
+          "published": "2026-11-29T17:32:19+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい②【つながりを判定して最適化編】",
+          "url": "https://qiita.com/ishi720/items/796da3611b43a9d3d8a3",
+          "author": "ishi720",
+          "published": "2026-11-21T16:21:24+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】",
+          "url": "https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122",
+          "author": "kassemmuriel",
+          "published": "2026-12-10T12:32:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flaskが死ぬほど使いづらすぎてFastAPIに乗り換えましたの話",
+          "url": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+          "author": "riel-hosiduki",
+          "published": "2026-11-11T09:13:12+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】型ヒントのすすめ【type annotation】",
+          "url": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+          "author": "ryojio2k",
+          "published": "2026-12-14T15:52:53+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "DockerでAIを隔離したつもりだった。全検査PASSでも安全とは言えなかった話",
+          "url": "https://qiita.com/shinhaya/items/ee27af1f01077f9bd562",
+          "author": "shinhaya",
+          "published": "2026-12-08T00:17:47+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の再生可能エネルギー利用率を比較・可視化してみた (2000年なら2021年）",
+          "url": "https://qiita.com/tftigers/items/8dbf4fda3f950e50dd26",
+          "author": "tftigers",
+          "published": "2026-12-08T02:13:52+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとVS CodeでG20加盟19か国の民主主義指数を可視化・分析してみた",
+          "url": "https://qiita.com/tftigers/items/c1f971fc04e5b57e436e",
+          "author": "tftigers",
+          "published": "2026-12-01T10:52:44+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較",
+          "url": "https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb",
+          "author": "toolstudio22",
+          "published": "2026-11-25T07:03:39+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonのライブラリ作る",
+          "url": "https://qiita.com/tynkou/items/7e55e2a949304d644272",
+          "author": "tynkou",
+          "published": "2026-12-09T20:15:00+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【どの機器からも収集 どのシステムにも連携編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/a098f0f7d155735c851c",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T16:01:31+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す",
+          "url": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+          "author": "Niwa980",
+          "published": "2026-12-11T16:49:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "地図で見る経営指標",
+          "url": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+          "author": "Yuta_Nakamura_",
+          "published": "2026-12-05T20:07:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる",
+          "url": "https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a",
+          "author": "coolandsmartrr",
+          "published": "2026-12-07T14:31:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "f27: telegram bot api で 外部へメッセージ送信",
+          "url": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+          "author": "cxfgp",
+          "published": "2026-12-10T23:56:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "IOWN の「100km で 1ms」、新人ルミと Python で検算した",
+          "url": "https://qiita.com/dwdm/items/6f4991b63bf6f5c6c309",
+          "author": "dwdm",
+          "published": "2026-12-07T09:29:30+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み26",
+          "url": "https://qiita.com/fifthcross/items/86a468761d714e254fdc",
+          "author": "fifthcross",
+          "published": "2026-11-26T19:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み27",
+          "url": "https://qiita.com/fifthcross/items/8aa68ec145cba5ddce8f",
+          "author": "fifthcross",
+          "published": "2026-12-03T23:22:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Qiita APIで記事投稿を自動化してみた",
+          "url": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+          "author": "hataraku_hito",
+          "published": "2026-11-09T15:11:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "管理保管庫をスマート化する　③ ～Pythonによる遠隔開錠の実現～",
+          "url": "https://qiita.com/jkon5225-hue/items/5880c7fcfa0809118c32",
+          "author": "jkon5225-hue",
+          "published": "2026-11-22T20:47:21+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python × 機械学習でモーターの異常音を検知するAI的なものを作ってみた",
+          "url": "https://qiita.com/jkon5225-hue/items/780a5c254b0b07073e2e",
+          "author": "jkon5225-hue",
+          "published": "2026-11-23T18:18:15+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "失敗は、どこか1つ壊れれば起きる――『失敗したからOK』の誤判定を自動テストと本番DBの確認で踏んだ話",
+          "url": "https://qiita.com/kensussu/items/b6ef0ed3e1358c6eff73",
+          "author": "kensussu",
+          "published": "2026-11-05T16:59:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python環境の準備と仮想環境の作成",
+          "url": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+          "author": "m-bibou-hash",
+          "published": "2026-10-25T22:43:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ゼータ関数の臨界領域の値を視覚化",
+          "url": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+          "author": "masa0599",
+          "published": "2026-11-29T09:24:09+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "学習lossは正常なのに出力が壊れていた ― PyTorch LayerNormのFP32分散オーバーフローを再現する",
+          "url": "https://qiita.com/nakatada-lab/items/4adbe1e5edd531e4298c",
+          "author": "nakatada-lab",
+          "published": "2026-11-02T12:06:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python3でなんか面白いプログラムを書いてみた",
+          "url": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+          "author": "nori-channel",
+          "published": "2026-11-08T16:21:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python標準ライブラリで家具配置の重なりを検出する――矩形の交差面積から始める",
+          "url": "https://qiita.com/olige/items/778102928a0c4001fb9f",
+          "author": "olige",
+          "published": "2026-12-04T15:02:43+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Linux版　ipmsgを作ってみた",
+          "url": "https://qiita.com/pokapokalinux/items/74efa7ad4104d4d50761",
+          "author": "pokapokalinux",
+          "published": "2026-11-30T22:20:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う",
+          "url": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+          "author": "prelude_op28",
+          "published": "2026-12-12T16:41:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとNext.jsで同じことが起きる前に",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/cb9ecf32964239ef823e",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-09T09:06:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域",
+          "url": "https://qiita.com/tftigers/items/0c35c628176ad82804cb",
+          "author": "tftigers",
+          "published": "2026-12-04T09:02:15+09:00",
+          "likes": 0,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで日本の政令指定都市・東京23区とオーストラリア8都市の物価上昇を比較してみた",
+          "url": "https://qiita.com/tftigers/items/0f5f116bf12a41d6ab61",
+          "author": "tftigers",
+          "published": "2026-12-03T17:31:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「日豪貿易の主役は変わった？ Pythonで見る輸出品目の25年【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/18e1a143e2549dad2354",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "西宮とパースから見る日豪の港｜Pythonでコンテナ取扱量を比べてみた",
+          "url": "https://qiita.com/tftigers/items/1cd839baf9ff3eaa63c8",
+          "author": "tftigers",
+          "published": "2026-12-06T10:06:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「再エネが増えると石炭火力は減る？ Pythonで見る日本とオーストラリアの発電構成【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/2ae23e37812371a9cc1c",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の女性議員比率を比較・可視化してみた【日本とオーストラリアにも注目】",
+          "url": "https://qiita.com/tftigers/items/b24228a1fe88e65f0f96",
+          "author": "tftigers",
+          "published": "2026-12-08T08:15:08+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国のCO₂排出量を比較・可視化してみた",
+          "url": "https://qiita.com/tftigers/items/eafca4e60c10dd10867a",
+          "author": "tftigers",
+          "published": "2026-12-10T13:32:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flask（同期）からFastAPI（非同期）へ移行したときのハマりポイント備忘録",
+          "url": "https://qiita.com/tonytani37/items/92c96de0cedf94091cf6",
+          "author": "tonytani37",
+          "published": "2026-11-25T17:28:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "stocks": [
+        {
+          "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
+          "url": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+          "author": "mryo0826",
+          "published": "2026-11-19T21:47:20+09:00",
+          "likes": 35,
+          "stocks": 23,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】match case や := など、もう新機能じゃなくて標準でした",
+          "url": "https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b",
+          "author": "koichi_baseball",
+          "published": "2026-12-05T10:22:10+09:00",
+          "likes": 3,
+          "stocks": 4,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+          "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587",
+          "author": "ishi720",
+          "published": "2026-11-21T14:03:48+09:00",
+          "likes": 6,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域",
+          "url": "https://qiita.com/tftigers/items/0c35c628176ad82804cb",
+          "author": "tftigers",
+          "published": "2026-12-04T09:02:15+09:00",
+          "likes": 0,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Museと作ったハロウィン動画の制作記録",
+          "url": "https://qiita.com/mryo0826/items/c9cdb9f55702a9440250",
+          "author": "mryo0826",
+          "published": "2026-11-01T23:53:27+09:00",
+          "likes": 2,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較",
+          "url": "https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb",
+          "author": "toolstudio22",
+          "published": "2026-11-25T07:03:39+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話",
+          "url": "https://qiita.com/Melnus_/items/1a9764160f36d02fe38e",
+          "author": "Melnus_",
+          "published": "2026-12-07T01:16:03+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-11-01T14:43:42+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った",
+          "url": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+          "author": "ishi720",
+          "published": "2026-11-17T23:05:24+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python × 機械学習でモーターの異常音を検知するAI的なものを作ってみた",
+          "url": "https://qiita.com/jkon5225-hue/items/780a5c254b0b07073e2e",
+          "author": "jkon5225-hue",
+          "published": "2026-11-23T18:18:15+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】",
+          "url": "https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122",
+          "author": "kassemmuriel",
+          "published": "2026-12-10T12:32:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】型ヒントのすすめ【type annotation】",
+          "url": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+          "author": "ryojio2k",
+          "published": "2026-12-14T15:52:53+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "DockerでAIを隔離したつもりだった。全検査PASSでも安全とは言えなかった話",
+          "url": "https://qiita.com/shinhaya/items/ee27af1f01077f9bd562",
+          "author": "shinhaya",
+          "published": "2026-12-08T00:17:47+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の女性議員比率を比較・可視化してみた【日本とオーストラリアにも注目】",
+          "url": "https://qiita.com/tftigers/items/b24228a1fe88e65f0f96",
+          "author": "tftigers",
+          "published": "2026-12-08T08:15:08+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python史を変えた演算子 :=",
+          "url": "https://qiita.com/yaju/items/a308eabfa2cca89e370c",
+          "author": "yaju",
+          "published": "2026-12-09T01:08:43+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【どの機器からも収集 どのシステムにも連携編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/a098f0f7d155735c851c",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T16:01:31+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T10:15:03+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。",
+          "url": "https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0",
+          "author": "ItsukiYokoyama",
+          "published": "2026-10-30T22:10:44+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す",
+          "url": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+          "author": "Niwa980",
+          "published": "2026-12-11T16:49:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでMリーグを仮想的に実行するツールを作ってみた",
+          "url": "https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673",
+          "author": "Ogimatsu",
+          "published": "2026-10-31T16:37:55+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "lazy importでモジュールimport時の副作用に備える",
+          "url": "https://qiita.com/Syuparn/items/ce61214ec09da2247be6",
+          "author": "Syuparn",
+          "published": "2026-11-29T17:32:19+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-02T01:22:27+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "地図で見る経営指標",
+          "url": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+          "author": "Yuta_Nakamura_",
+          "published": "2026-12-05T20:07:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる",
+          "url": "https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a",
+          "author": "coolandsmartrr",
+          "published": "2026-12-07T14:31:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "f27: telegram bot api で 外部へメッセージ送信",
+          "url": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+          "author": "cxfgp",
+          "published": "2026-12-10T23:56:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "IOWN の「100km で 1ms」、新人ルミと Python で検算した",
+          "url": "https://qiita.com/dwdm/items/6f4991b63bf6f5c6c309",
+          "author": "dwdm",
+          "published": "2026-12-07T09:29:30+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み26",
+          "url": "https://qiita.com/fifthcross/items/86a468761d714e254fdc",
+          "author": "fifthcross",
+          "published": "2026-11-26T19:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み27",
+          "url": "https://qiita.com/fifthcross/items/8aa68ec145cba5ddce8f",
+          "author": "fifthcross",
+          "published": "2026-12-03T23:22:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Qiita APIで記事投稿を自動化してみた",
+          "url": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+          "author": "hataraku_hito",
+          "published": "2026-11-09T15:11:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい②【つながりを判定して最適化編】",
+          "url": "https://qiita.com/ishi720/items/796da3611b43a9d3d8a3",
+          "author": "ishi720",
+          "published": "2026-11-21T16:21:24+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "管理保管庫をスマート化する　③ ～Pythonによる遠隔開錠の実現～",
+          "url": "https://qiita.com/jkon5225-hue/items/5880c7fcfa0809118c32",
+          "author": "jkon5225-hue",
+          "published": "2026-11-22T20:47:21+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "失敗は、どこか1つ壊れれば起きる――『失敗したからOK』の誤判定を自動テストと本番DBの確認で踏んだ話",
+          "url": "https://qiita.com/kensussu/items/b6ef0ed3e1358c6eff73",
+          "author": "kensussu",
+          "published": "2026-11-05T16:59:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python環境の準備と仮想環境の作成",
+          "url": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+          "author": "m-bibou-hash",
+          "published": "2026-10-25T22:43:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ゼータ関数の臨界領域の値を視覚化",
+          "url": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+          "author": "masa0599",
+          "published": "2026-11-29T09:24:09+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "学習lossは正常なのに出力が壊れていた ― PyTorch LayerNormのFP32分散オーバーフローを再現する",
+          "url": "https://qiita.com/nakatada-lab/items/4adbe1e5edd531e4298c",
+          "author": "nakatada-lab",
+          "published": "2026-11-02T12:06:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python3でなんか面白いプログラムを書いてみた",
+          "url": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+          "author": "nori-channel",
+          "published": "2026-11-08T16:21:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python標準ライブラリで家具配置の重なりを検出する――矩形の交差面積から始める",
+          "url": "https://qiita.com/olige/items/778102928a0c4001fb9f",
+          "author": "olige",
+          "published": "2026-12-04T15:02:43+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Linux版　ipmsgを作ってみた",
+          "url": "https://qiita.com/pokapokalinux/items/74efa7ad4104d4d50761",
+          "author": "pokapokalinux",
+          "published": "2026-11-30T22:20:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う",
+          "url": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+          "author": "prelude_op28",
+          "published": "2026-12-12T16:41:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flaskが死ぬほど使いづらすぎてFastAPIに乗り換えましたの話",
+          "url": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+          "author": "riel-hosiduki",
+          "published": "2026-11-11T09:13:12+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとNext.jsで同じことが起きる前に",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/cb9ecf32964239ef823e",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-09T09:06:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで日本の政令指定都市・東京23区とオーストラリア8都市の物価上昇を比較してみた",
+          "url": "https://qiita.com/tftigers/items/0f5f116bf12a41d6ab61",
+          "author": "tftigers",
+          "published": "2026-12-03T17:31:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「日豪貿易の主役は変わった？ Pythonで見る輸出品目の25年【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/18e1a143e2549dad2354",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "西宮とパースから見る日豪の港｜Pythonでコンテナ取扱量を比べてみた",
+          "url": "https://qiita.com/tftigers/items/1cd839baf9ff3eaa63c8",
+          "author": "tftigers",
+          "published": "2026-12-06T10:06:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「再エネが増えると石炭火力は減る？ Pythonで見る日本とオーストラリアの発電構成【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/2ae23e37812371a9cc1c",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の再生可能エネルギー利用率を比較・可視化してみた (2000年なら2021年）",
+          "url": "https://qiita.com/tftigers/items/8dbf4fda3f950e50dd26",
+          "author": "tftigers",
+          "published": "2026-12-08T02:13:52+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとVS CodeでG20加盟19か国の民主主義指数を可視化・分析してみた",
+          "url": "https://qiita.com/tftigers/items/c1f971fc04e5b57e436e",
+          "author": "tftigers",
+          "published": "2026-12-01T10:52:44+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国のCO₂排出量を比較・可視化してみた",
+          "url": "https://qiita.com/tftigers/items/eafca4e60c10dd10867a",
+          "author": "tftigers",
+          "published": "2026-12-10T13:32:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flask（同期）からFastAPI（非同期）へ移行したときのハマりポイント備忘録",
+          "url": "https://qiita.com/tonytani37/items/92c96de0cedf94091cf6",
+          "author": "tonytani37",
+          "published": "2026-11-25T17:28:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonのライブラリ作る",
+          "url": "https://qiita.com/tynkou/items/7e55e2a949304d644272",
+          "author": "tynkou",
+          "published": "2026-12-09T20:15:00+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "trending": [],
+      "new": [
+        {
+          "title": "【Python】型ヒントのすすめ【type annotation】",
+          "url": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+          "author": "ryojio2k",
+          "published": "2026-12-14T15:52:53+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う",
+          "url": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+          "author": "prelude_op28",
+          "published": "2026-12-12T16:41:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す",
+          "url": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+          "author": "Niwa980",
+          "published": "2026-12-11T16:49:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "f27: telegram bot api で 外部へメッセージ送信",
+          "url": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+          "author": "cxfgp",
+          "published": "2026-12-10T23:56:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国のCO₂排出量を比較・可視化してみた",
+          "url": "https://qiita.com/tftigers/items/eafca4e60c10dd10867a",
+          "author": "tftigers",
+          "published": "2026-12-10T13:32:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】",
+          "url": "https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122",
+          "author": "kassemmuriel",
+          "published": "2026-12-10T12:32:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonのライブラリ作る",
+          "url": "https://qiita.com/tynkou/items/7e55e2a949304d644272",
+          "author": "tynkou",
+          "published": "2026-12-09T20:15:00+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとNext.jsで同じことが起きる前に",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/cb9ecf32964239ef823e",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-09T09:06:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python史を変えた演算子 :=",
+          "url": "https://qiita.com/yaju/items/a308eabfa2cca89e370c",
+          "author": "yaju",
+          "published": "2026-12-09T01:08:43+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の女性議員比率を比較・可視化してみた【日本とオーストラリアにも注目】",
+          "url": "https://qiita.com/tftigers/items/b24228a1fe88e65f0f96",
+          "author": "tftigers",
+          "published": "2026-12-08T08:15:08+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでG20加盟国の再生可能エネルギー利用率を比較・可視化してみた (2000年なら2021年）",
+          "url": "https://qiita.com/tftigers/items/8dbf4fda3f950e50dd26",
+          "author": "tftigers",
+          "published": "2026-12-08T02:13:52+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "DockerでAIを隔離したつもりだった。全検査PASSでも安全とは言えなかった話",
+          "url": "https://qiita.com/shinhaya/items/ee27af1f01077f9bd562",
+          "author": "shinhaya",
+          "published": "2026-12-08T00:17:47+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる",
+          "url": "https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a",
+          "author": "coolandsmartrr",
+          "published": "2026-12-07T14:31:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "IOWN の「100km で 1ms」、新人ルミと Python で検算した",
+          "url": "https://qiita.com/dwdm/items/6f4991b63bf6f5c6c309",
+          "author": "dwdm",
+          "published": "2026-12-07T09:29:30+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話",
+          "url": "https://qiita.com/Melnus_/items/1a9764160f36d02fe38e",
+          "author": "Melnus_",
+          "published": "2026-12-07T01:16:03+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "西宮とパースから見る日豪の港｜Pythonでコンテナ取扱量を比べてみた",
+          "url": "https://qiita.com/tftigers/items/1cd839baf9ff3eaa63c8",
+          "author": "tftigers",
+          "published": "2026-12-06T10:06:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "地図で見る経営指標",
+          "url": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+          "author": "Yuta_Nakamura_",
+          "published": "2026-12-05T20:07:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「日豪貿易の主役は変わった？ Pythonで見る輸出品目の25年【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/18e1a143e2549dad2354",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「再エネが増えると石炭火力は減る？ Pythonで見る日本とオーストラリアの発電構成【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/2ae23e37812371a9cc1c",
+          "author": "tftigers",
+          "published": "2026-12-05T19:43:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【Python】match case や := など、もう新機能じゃなくて標準でした",
+          "url": "https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b",
+          "author": "koichi_baseball",
+          "published": "2026-12-05T10:22:10+09:00",
+          "likes": 3,
+          "stocks": 4,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python標準ライブラリで家具配置の重なりを検出する――矩形の交差面積から始める",
+          "url": "https://qiita.com/olige/items/778102928a0c4001fb9f",
+          "author": "olige",
+          "published": "2026-12-04T15:02:43+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域",
+          "url": "https://qiita.com/tftigers/items/0c35c628176ad82804cb",
+          "author": "tftigers",
+          "published": "2026-12-04T09:02:15+09:00",
+          "likes": 0,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み27",
+          "url": "https://qiita.com/fifthcross/items/8aa68ec145cba5ddce8f",
+          "author": "fifthcross",
+          "published": "2026-12-03T23:22:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Pythonで日本の政令指定都市・東京23区とオーストラリア8都市の物価上昇を比較してみた",
+          "url": "https://qiita.com/tftigers/items/0f5f116bf12a41d6ab61",
+          "author": "tftigers",
+          "published": "2026-12-03T17:31:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-02T01:22:27+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonとVS CodeでG20加盟19か国の民主主義指数を可視化・分析してみた",
+          "url": "https://qiita.com/tftigers/items/c1f971fc04e5b57e436e",
+          "author": "tftigers",
+          "published": "2026-12-01T10:52:44+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Linux版　ipmsgを作ってみた",
+          "url": "https://qiita.com/pokapokalinux/items/74efa7ad4104d4d50761",
+          "author": "pokapokalinux",
+          "published": "2026-11-30T22:20:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "lazy importでモジュールimport時の副作用に備える",
+          "url": "https://qiita.com/Syuparn/items/ce61214ec09da2247be6",
+          "author": "Syuparn",
+          "published": "2026-11-29T17:32:19+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ゼータ関数の臨界領域の値を視覚化",
+          "url": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+          "author": "masa0599",
+          "published": "2026-11-29T09:24:09+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み26",
+          "url": "https://qiita.com/fifthcross/items/86a468761d714e254fdc",
+          "author": "fifthcross",
+          "published": "2026-11-26T19:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flask（同期）からFastAPI（非同期）へ移行したときのハマりポイント備忘録",
+          "url": "https://qiita.com/tonytani37/items/92c96de0cedf94091cf6",
+          "author": "tonytani37",
+          "published": "2026-11-25T17:28:15+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較",
+          "url": "https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb",
+          "author": "toolstudio22",
+          "published": "2026-11-25T07:03:39+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python × 機械学習でモーターの異常音を検知するAI的なものを作ってみた",
+          "url": "https://qiita.com/jkon5225-hue/items/780a5c254b0b07073e2e",
+          "author": "jkon5225-hue",
+          "published": "2026-11-23T18:18:15+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "管理保管庫をスマート化する　③ ～Pythonによる遠隔開錠の実現～",
+          "url": "https://qiita.com/jkon5225-hue/items/5880c7fcfa0809118c32",
+          "author": "jkon5225-hue",
+          "published": "2026-11-22T20:47:21+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい②【つながりを判定して最適化編】",
+          "url": "https://qiita.com/ishi720/items/796da3611b43a9d3d8a3",
+          "author": "ishi720",
+          "published": "2026-11-21T16:21:24+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【どの機器からも収集 どのシステムにも連携編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/a098f0f7d155735c851c",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T16:01:31+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+          "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587",
+          "author": "ishi720",
+          "published": "2026-11-21T14:03:48+09:00",
+          "likes": 6,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d",
+          "author": "yoshi_iwt",
+          "published": "2026-11-21T10:15:03+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
+          "url": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+          "author": "mryo0826",
+          "published": "2026-11-19T21:47:20+09:00",
+          "likes": 35,
+          "stocks": 23,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った",
+          "url": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+          "author": "ishi720",
+          "published": "2026-11-17T23:05:24+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Flaskが死ぬほど使いづらすぎてFastAPIに乗り換えましたの話",
+          "url": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+          "author": "riel-hosiduki",
+          "published": "2026-11-11T09:13:12+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Qiita APIで記事投稿を自動化してみた",
+          "url": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+          "author": "hataraku_hito",
+          "published": "2026-11-09T15:11:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python3でなんか面白いプログラムを書いてみた",
+          "url": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+          "author": "nori-channel",
+          "published": "2026-11-08T16:21:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "失敗は、どこか1つ壊れれば起きる――『失敗したからOK』の誤判定を自動テストと本番DBの確認で踏んだ話",
+          "url": "https://qiita.com/kensussu/items/b6ef0ed3e1358c6eff73",
+          "author": "kensussu",
+          "published": "2026-11-05T16:59:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "学習lossは正常なのに出力が壊れていた ― PyTorch LayerNormのFP32分散オーバーフローを再現する",
+          "url": "https://qiita.com/nakatada-lab/items/4adbe1e5edd531e4298c",
+          "author": "nakatada-lab",
+          "published": "2026-11-02T12:06:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Museと作ったハロウィン動画の制作記録",
+          "url": "https://qiita.com/mryo0826/items/c9cdb9f55702a9440250",
+          "author": "mryo0826",
+          "published": "2026-11-01T23:53:27+09:00",
+          "likes": 2,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-11-01T14:43:42+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PythonでMリーグを仮想的に実行するツールを作ってみた",
+          "url": "https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673",
+          "author": "Ogimatsu",
+          "published": "2026-10-31T16:37:55+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。",
+          "url": "https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0",
+          "author": "ItsukiYokoyama",
+          "published": "2026-10-30T22:10:44+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Python環境の準備と仮想環境の作成",
+          "url": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+          "author": "m-bibou-hash",
+          "published": "2026-10-25T22:43:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "likes_total": 73,
+      "stocks_total": 48,
+      "period_growth": [
+        {
+          "title": "【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。",
+          "url": "https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話",
+          "url": "https://qiita.com/Melnus_/items/1a9764160f36d02fe38e",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す",
+          "url": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonでMリーグを仮想的に実行するツールを作ってみた",
+          "url": "https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "lazy importでモジュールimport時の副作用に備える",
+          "url": "https://qiita.com/Syuparn/items/ce61214ec09da2247be6",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145",
+          "likes": 3,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "地図で見る経営指標",
+          "url": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる",
+          "url": "https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "f27: telegram bot api で 外部へメッセージ送信",
+          "url": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "IOWN の「100km で 1ms」、新人ルミと Python で検算した",
+          "url": "https://qiita.com/dwdm/items/6f4991b63bf6f5c6c309",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み26",
+          "url": "https://qiita.com/fifthcross/items/86a468761d714e254fdc",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "意識の5層モデルをPythonで実装する試み27",
+          "url": "https://qiita.com/fifthcross/items/8aa68ec145cba5ddce8f",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Qiita APIで記事投稿を自動化してみた",
+          "url": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい②【つながりを判定して最適化編】",
+          "url": "https://qiita.com/ishi720/items/796da3611b43a9d3d8a3",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+          "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587",
+          "likes": 6,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った",
+          "url": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+          "likes": 2,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "管理保管庫をスマート化する　③ ～Pythonによる遠隔開錠の実現～",
+          "url": "https://qiita.com/jkon5225-hue/items/5880c7fcfa0809118c32",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Python × 機械学習でモーターの異常音を検知するAI的なものを作ってみた",
+          "url": "https://qiita.com/jkon5225-hue/items/780a5c254b0b07073e2e",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】",
+          "url": "https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "失敗は、どこか1つ壊れれば起きる――『失敗したからOK』の誤判定を自動テストと本番DBの確認で踏んだ話",
+          "url": "https://qiita.com/kensussu/items/b6ef0ed3e1358c6eff73",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【Python】match case や := など、もう新機能じゃなくて標準でした",
+          "url": "https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b",
+          "likes": 3,
+          "stocks": 4,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Python環境の準備と仮想環境の作成",
+          "url": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ゼータ関数の臨界領域の値を視覚化",
+          "url": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
+          "url": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+          "likes": 35,
+          "stocks": 23,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Museと作ったハロウィン動画の制作記録",
+          "url": "https://qiita.com/mryo0826/items/c9cdb9f55702a9440250",
+          "likes": 2,
+          "stocks": 2,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "学習lossは正常なのに出力が壊れていた ― PyTorch LayerNormのFP32分散オーバーフローを再現する",
+          "url": "https://qiita.com/nakatada-lab/items/4adbe1e5edd531e4298c",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Python3でなんか面白いプログラムを書いてみた",
+          "url": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Python標準ライブラリで家具配置の重なりを検出する――矩形の交差面積から始める",
+          "url": "https://qiita.com/olige/items/778102928a0c4001fb9f",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Linux版　ipmsgを作ってみた",
+          "url": "https://qiita.com/pokapokalinux/items/74efa7ad4104d4d50761",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う",
+          "url": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Flaskが死ぬほど使いづらすぎてFastAPIに乗り換えましたの話",
+          "url": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【Python】型ヒントのすすめ【type annotation】",
+          "url": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonとNext.jsで同じことが起きる前に",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/cb9ecf32964239ef823e",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "DockerでAIを隔離したつもりだった。全検査PASSでも安全とは言えなかった話",
+          "url": "https://qiita.com/shinhaya/items/ee27af1f01077f9bd562",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域",
+          "url": "https://qiita.com/tftigers/items/0c35c628176ad82804cb",
+          "likes": 0,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Pythonで日本の政令指定都市・東京23区とオーストラリア8都市の物価上昇を比較してみた",
+          "url": "https://qiita.com/tftigers/items/0f5f116bf12a41d6ab61",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「日豪貿易の主役は変わった？ Pythonで見る輸出品目の25年【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/18e1a143e2549dad2354",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "西宮とパースから見る日豪の港｜Pythonでコンテナ取扱量を比べてみた",
+          "url": "https://qiita.com/tftigers/items/1cd839baf9ff3eaa63c8",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「再エネが増えると石炭火力は減る？ Pythonで見る日本とオーストラリアの発電構成【2000〜2025年】」",
+          "url": "https://qiita.com/tftigers/items/2ae23e37812371a9cc1c",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonでG20加盟国の再生可能エネルギー利用率を比較・可視化してみた (2000年なら2021年）",
+          "url": "https://qiita.com/tftigers/items/8dbf4fda3f950e50dd26",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonでG20加盟国の女性議員比率を比較・可視化してみた【日本とオーストラリアにも注目】",
+          "url": "https://qiita.com/tftigers/items/b24228a1fe88e65f0f96",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonとVS CodeでG20加盟19か国の民主主義指数を可視化・分析してみた",
+          "url": "https://qiita.com/tftigers/items/c1f971fc04e5b57e436e",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PythonでG20加盟国のCO₂排出量を比較・可視化してみた",
+          "url": "https://qiita.com/tftigers/items/eafca4e60c10dd10867a",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Flask（同期）からFastAPI（非同期）へ移行したときのハマりポイント備忘録",
+          "url": "https://qiita.com/tonytani37/items/92c96de0cedf94091cf6",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較",
+          "url": "https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb",
+          "likes": 1,
+          "stocks": 2,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Pythonのライブラリ作る",
+          "url": "https://qiita.com/tynkou/items/7e55e2a949304d644272",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Python史を変えた演算子 :=",
+          "url": "https://qiita.com/yaju/items/a308eabfa2cca89e370c",
+          "likes": 2,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【どの機器からも収集 どのシステムにも連携編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/a098f0f7d155735c851c",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた",
+          "url": "https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d",
+          "likes": 3,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        }
+      ]
+    },
+    "個人開発・OSS・運用のリアル": {
+      "total": 59,
+      "likes": [
+        {
+          "title": "Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策",
+          "url": "https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf",
+          "author": "tgc_stack_log",
+          "published": "2026-12-01T09:43:57+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI時代に個人開発は引退すべきか",
+          "url": "https://qiita.com/yangon/items/621d22c8fc7847dc042f",
+          "author": "yangon",
+          "published": "2026-12-09T22:00:00+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH の紹介と v0.9.0 の新機能",
+          "url": "https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-04T20:20:53+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI",
+          "url": "https://qiita.com/heki-dm/items/eba19ee8af362a609e0d",
+          "author": "heki-dm",
+          "published": "2026-11-22T20:14:26+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話",
+          "url": "https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a",
+          "author": "shu15511551",
+          "published": "2026-12-04T18:45:26+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF横断検索ソフトを作っていたら、私の方が教えられた",
+          "url": "https://qiita.com/Hasei_log/items/2a59659e34dd71293d09",
+          "author": "Hasei_log",
+          "published": "2026-10-31T17:03:50+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する",
+          "url": "https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-12T20:18:36+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った",
+          "url": "https://qiita.com/Rio_se/items/9f7a625f401206501f14",
+          "author": "Rio_se",
+          "published": "2026-11-24T12:32:15+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発",
+          "url": "https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d",
+          "author": "Tachiuo",
+          "published": "2026-11-25T14:56:18+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Vitestのテスト10万件を実行せずに約1分で解析した（VitestDedup v0.11）",
+          "url": "https://qiita.com/figueiredoluiz/items/ba558bc062c2a40b78da",
+          "author": "figueiredoluiz",
+          "published": "2026-11-24T01:28:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "入力を外部に送らないブラウザツール集を、Next.js の static export と Cloudflare Workers で作った",
+          "url": "https://qiita.com/hasegawa--2025/items/de5cbceeae78ed776a43",
+          "author": "hasegawa--2025",
+          "published": "2026-11-09T17:17:46+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ServiceNowの画面の歩き方：最初に覚える3つの画面",
+          "url": "https://qiita.com/hataraku_hito/items/e208c3a9c58df76652e7",
+          "author": "hataraku_hito",
+          "published": "2026-11-05T23:34:22+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI動画アップスケーラーを個人開発して、2週間分の利用データを分析してみた",
+          "url": "https://qiita.com/hlinbuilds/items/acfbaa5f6e9238940c73",
+          "author": "hlinbuilds",
+          "published": "2026-12-01T16:42:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "動画編集スキルゼロのエンジニアが、Claudeに「アプリ紹介動画」を丸投げして作らせた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/2641e617882238cdd3e8",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-07T08:07:40+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "年越しカウントダウンで「それぞれの0時」を判定する：サマータイムでずれないオフセットの送り方",
+          "url": "https://qiita.com/secretadvent/items/87489e2f1a1c79333866",
+          "author": "secretadvent",
+          "published": "2026-12-11T10:17:35+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図",
+          "url": "https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8",
+          "author": "shu15511551",
+          "published": "2026-12-05T20:08:37+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
+          "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+          "author": "sumihiro3",
+          "published": "2026-11-24T08:39:11+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「手元では動くのにCIで落ちる」をなくしたくて、タスクランナー Lask を作った話",
+          "url": "https://qiita.com/toru0408/items/8a396c8632688fa57b53",
+          "author": "toru0408",
+          "published": "2026-11-30T22:08:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Wails v3で地球環境監視アプリ「twearth」を作ったら、自分の住む街のランキングが低すぎてがっかりした話",
+          "url": "https://qiita.com/twsnmp/items/de17cf4ce73b2eda1c19",
+          "author": "twsnmp",
+          "published": "2026-12-06T04:45:58+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術選定で考えていること",
+          "url": "https://qiita.com/0ts_st/items/9a775f6e3caab1973780",
+          "author": "0ts_st",
+          "published": "2026-11-30T09:51:08+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "webアプリの運用手順書（個人的な備忘録）",
+          "url": "https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825",
+          "author": "Haruki-dev-97",
+          "published": "2026-11-09T20:25:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った",
+          "url": "https://qiita.com/Nekorock/items/dc687054a515e377ddf7",
+          "author": "Nekorock",
+          "published": "2026-11-14T11:47:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】",
+          "url": "https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d",
+          "author": "SeikiTakahashi_ZoNdarg",
+          "published": "2026-12-09T00:09:14+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話",
+          "url": "https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083",
+          "author": "SilkHat4177",
+          "published": "2026-11-23T12:54:02+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "スマホアプリをストアに出してみて気づいたこと",
+          "url": "https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9",
+          "author": "Sin9_Ha",
+          "published": "2026-12-14T16:26:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GA4のアクティブユーザー数に惑わされた話",
+          "url": "https://qiita.com/SolitaireEgg/items/81f3f4af08395aab9510",
+          "author": "SolitaireEgg",
+          "published": "2026-12-11T20:01:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF Note Workspace",
+          "url": "https://qiita.com/Soone-Y/items/e98f75c32f94338660f6",
+          "author": "Soone-Y",
+          "published": "2026-11-23T01:27:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにコードの高速化を実験させたら、採用しないための根拠が残った話",
+          "url": "https://qiita.com/Tachiuo/items/28ef0ea52922ce1f05ea",
+          "author": "Tachiuo",
+          "published": "2026-11-15T10:34:04+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIが制作ルールを読み上げてしまう問題を、指示と本文の分離で改善した",
+          "url": "https://qiita.com/Tachiuo/items/734b5e56295989d3f032",
+          "author": "Tachiuo",
+          "published": "2026-11-14T18:13:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "[Lz Editor] Rust + egui 製テキストエディタに VZ Editor 互換マクロ VM を実装して、30年以上前の『GAME.DEF』を無改造で動かした話",
+          "url": "https://qiita.com/Tamane/items/092b50173f74a56dffd3",
+          "author": "Tamane",
+          "published": "2026-12-08T13:40:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ライブラリ開発におけるエラー処理はどこまで必要か",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/3f6ec9a21bf8bc1c1ab2",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-04T14:44:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
+          "url": "https://qiita.com/after6labo/items/594e65848225ec22c15e",
+          "author": "after6labo",
+          "published": "2026-11-06T21:14:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Outlook Add-inからWebアプリへ。会話を登録して読める「Mail Chat v2」を公開した話",
+          "url": "https://qiita.com/aoai_dev/items/2bbee9a6b6998beca0b2",
+          "author": "aoai_dev",
+          "published": "2026-11-08T14:16:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた",
+          "url": "https://qiita.com/bartomo/items/b102c27bbfae0af11daf",
+          "author": "bartomo",
+          "published": "2026-12-06T21:23:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "コレクション管理アプリで、何を記録するかまで決めてしまってよいのか考えた話",
+          "url": "https://qiita.com/bbt-dev/items/0a5f8166f94029a81b04",
+          "author": "bbt-dev",
+          "published": "2026-12-14T12:26:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIキャラに英語を喋らせたら、原価が見積もりの3倍になった話",
+          "url": "https://qiita.com/binnmti/items/cd39689d3e74b7c8eb3f",
+          "author": "binnmti",
+          "published": "2026-11-22T00:09:01+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "マネタイズだけが目的じゃない！？個人開発をしてみて良かったなと思ったことをまとめる",
+          "url": "https://qiita.com/bisketoriba/items/ee2c4b894e7a7e563f35",
+          "author": "bisketoriba",
+          "published": "2026-11-20T18:38:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLiteの加算が1回分消えた。SELECT＋UPDATEと1文のUPDATEを16回比べる",
+          "url": "https://qiita.com/chiroppi_lab/items/8ec6cdeb8e13227dc9b5",
+          "author": "chiroppi_lab",
+          "published": "2026-12-03T15:04:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SNS運用のAIエージェントは、何を覚え、どこで止まるべきか",
+          "url": "https://qiita.com/jiahuih561/items/f94017f542f6d25cc8d2",
+          "author": "jiahuih561",
+          "published": "2026-11-13T19:18:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「トップのあのあたりをいい感じに」を Claude Code に直させるまで: 受託の修正依頼を AI に直接渡すサービスを個人で作った",
+          "url": "https://qiita.com/jskn-d/items/6caaba6146e33c978578",
+          "author": "jskn-d",
+          "published": "2026-12-09T01:09:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【無料・Mac】Word・PDFをローカルOCR＆4種エンジンでMarkdown変換＋Markdown編集アプリ〜「DropMD」を開発しました",
+          "url": "https://qiita.com/katsurama/items/88bcb8ff83902ae9acb5",
+          "author": "katsurama",
+          "published": "2026-11-22T04:35:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術メモをAIで記事化するときに事実の付け足しを減らすため試したこと",
+          "url": "https://qiita.com/keytone_echo_f/items/72a4d7872e600642a330",
+          "author": "keytone_echo_f",
+          "published": "2026-11-30T18:58:12+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GASのトリガーが動かない・止まったときの確認表（アカウント・権限・上限）",
+          "url": "https://qiita.com/kigennote/items/cd11811be14528fbad6f",
+          "author": "kigennote",
+          "published": "2026-12-08T13:31:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【設計＆構築：443/TCP GW_0】443/TCP 多重化 × etcd 証明書・経路同期 × Keepalived 冗長化（概要・結論・構築手順）",
+          "url": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
+          "author": "kinop3",
+          "published": "2026-11-29T09:48:13+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "暇なので自作言語使ってノーコードした",
+          "url": "https://qiita.com/masamunekunmaxpower/items/cc2a8ca8a16f42063d86",
+          "author": "masamunekunmaxpower",
+          "published": "2026-12-06T10:32:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "JavaScriptで動くSPA開発、Xの共有カード表示と作品ごとの画像を出してみた",
+          "url": "https://qiita.com/mio212021/items/923a4d14fc881695bfb2",
+          "author": "mio212021",
+          "published": "2026-12-06T21:09:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Fire HD 8 Plus (第10世代 / Fire OS 7.3.3.1) を分解なしで root 化し、MT6370 PMIC のバイパス給電で常時給電キオスク端末を守る",
+          "url": "https://qiita.com/miyabi_ver39/items/142888fce9bab2d04332",
+          "author": "miyabi_ver39",
+          "published": "2026-12-14T00:41:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIリライト機能を作って、捨てた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-02T19:12:53+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【個人開発】Rust + GPUI で爆速DBクライアント「Locus」を作った（100万行を1.5秒で表示）",
+          "url": "https://qiita.com/sao-coding/items/8c3c7f6af337f755ea4f",
+          "author": "sao-coding",
+          "published": "2026-12-09T08:54:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "完全隔離（エアギャップ）環境に管理サーバを導入する#１【Kickstart環境の整備】",
+          "url": "https://qiita.com/subak36/items/ab4c6dc2c995bf27393e",
+          "author": "subak36",
+          "published": "2026-12-06T10:41:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "料金サイトを公開して2週間、監視と改善で回した記録（半自動運用のその後）",
+          "url": "https://qiita.com/svcpricewatch/items/628de4675391d98678a9",
+          "author": "svcpricewatch",
+          "published": "2026-12-09T09:34:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにタブを自動整理させたら、ユーザーが一番欲しがったのは「元に戻す」だった（Chrome拡張・undo実装メモ付き）",
+          "url": "https://qiita.com/tabzipsa/items/4fddbdae5c6efd6d7328",
+          "author": "tabzipsa",
+          "published": "2026-12-05T23:51:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜",
+          "url": "https://qiita.com/tari3210/items/e7318c8ba7b223033561",
+          "author": "tari3210",
+          "published": "2026-11-15T15:31:56+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "写真を机に広げるように整理するアプリのイメージ",
+          "url": "https://qiita.com/tokebi/items/06b621e3aed1fd574e14",
+          "author": "tokebi",
+          "published": "2026-12-10T08:40:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Androidの写真一覧UIで「選択・範囲選択・端末外メディア表示」を整理した話",
+          "url": "https://qiita.com/tokebi/items/fac32db354fb008138c7",
+          "author": "tokebi",
+          "published": "2026-11-14T20:24:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "締め切りだけ決めるタスク管理アプリ「milee」を個人開発した",
+          "url": "https://qiita.com/tomo-tomo_0001/items/104cd89daab0a2b399cd",
+          "author": "tomo-tomo_0001",
+          "published": "2026-12-10T01:46:48+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
+          "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
+          "author": "toru0408",
+          "published": "2026-11-30T22:03:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "バックアップの目的は保存ではなく、復旧である",
+          "url": "https://qiita.com/tosane932/items/8d7fb9b4e1c06fb15f3e",
+          "author": "tosane932",
+          "published": "2026-12-12T06:25:19+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "MCP検証ツール：spikeから卒業してCLIにした",
+          "url": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+          "author": "zeropfac",
+          "published": "2026-12-13T17:09:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "stocks": [
+        {
+          "title": "GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話",
+          "url": "https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a",
+          "author": "shu15511551",
+          "published": "2026-12-04T18:45:26+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI時代に個人開発は引退すべきか",
+          "url": "https://qiita.com/yangon/items/621d22c8fc7847dc042f",
+          "author": "yangon",
+          "published": "2026-12-09T22:00:00+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図",
+          "url": "https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8",
+          "author": "shu15511551",
+          "published": "2026-12-05T20:08:37+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH の紹介と v0.9.0 の新機能",
+          "url": "https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-04T20:20:53+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する",
+          "url": "https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-12T20:18:36+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】",
+          "url": "https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d",
+          "author": "SeikiTakahashi_ZoNdarg",
+          "published": "2026-12-09T00:09:14+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話",
+          "url": "https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083",
+          "author": "SilkHat4177",
+          "published": "2026-11-23T12:54:02+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Vitestのテスト10万件を実行せずに約1分で解析した（VitestDedup v0.11）",
+          "url": "https://qiita.com/figueiredoluiz/items/ba558bc062c2a40b78da",
+          "author": "figueiredoluiz",
+          "published": "2026-11-24T01:28:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "入力を外部に送らないブラウザツール集を、Next.js の static export と Cloudflare Workers で作った",
+          "url": "https://qiita.com/hasegawa--2025/items/de5cbceeae78ed776a43",
+          "author": "hasegawa--2025",
+          "published": "2026-11-09T17:17:46+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【設計＆構築：443/TCP GW_0】443/TCP 多重化 × etcd 証明書・経路同期 × Keepalived 冗長化（概要・結論・構築手順）",
+          "url": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
+          "author": "kinop3",
+          "published": "2026-11-29T09:48:13+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "暇なので自作言語使ってノーコードした",
+          "url": "https://qiita.com/masamunekunmaxpower/items/cc2a8ca8a16f42063d86",
+          "author": "masamunekunmaxpower",
+          "published": "2026-12-06T10:32:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "動画編集スキルゼロのエンジニアが、Claudeに「アプリ紹介動画」を丸投げして作らせた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/2641e617882238cdd3e8",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-07T08:07:40+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "完全隔離（エアギャップ）環境に管理サーバを導入する#１【Kickstart環境の整備】",
+          "url": "https://qiita.com/subak36/items/ab4c6dc2c995bf27393e",
+          "author": "subak36",
+          "published": "2026-12-06T10:41:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策",
+          "url": "https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf",
+          "author": "tgc_stack_log",
+          "published": "2026-12-01T09:43:57+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "締め切りだけ決めるタスク管理アプリ「milee」を個人開発した",
+          "url": "https://qiita.com/tomo-tomo_0001/items/104cd89daab0a2b399cd",
+          "author": "tomo-tomo_0001",
+          "published": "2026-12-10T01:46:48+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「手元では動くのにCIで落ちる」をなくしたくて、タスクランナー Lask を作った話",
+          "url": "https://qiita.com/toru0408/items/8a396c8632688fa57b53",
+          "author": "toru0408",
+          "published": "2026-11-30T22:08:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "バックアップの目的は保存ではなく、復旧である",
+          "url": "https://qiita.com/tosane932/items/8d7fb9b4e1c06fb15f3e",
+          "author": "tosane932",
+          "published": "2026-12-12T06:25:19+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術選定で考えていること",
+          "url": "https://qiita.com/0ts_st/items/9a775f6e3caab1973780",
+          "author": "0ts_st",
+          "published": "2026-11-30T09:51:08+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "webアプリの運用手順書（個人的な備忘録）",
+          "url": "https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825",
+          "author": "Haruki-dev-97",
+          "published": "2026-11-09T20:25:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF横断検索ソフトを作っていたら、私の方が教えられた",
+          "url": "https://qiita.com/Hasei_log/items/2a59659e34dd71293d09",
+          "author": "Hasei_log",
+          "published": "2026-10-31T17:03:50+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った",
+          "url": "https://qiita.com/Nekorock/items/dc687054a515e377ddf7",
+          "author": "Nekorock",
+          "published": "2026-11-14T11:47:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った",
+          "url": "https://qiita.com/Rio_se/items/9f7a625f401206501f14",
+          "author": "Rio_se",
+          "published": "2026-11-24T12:32:15+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "スマホアプリをストアに出してみて気づいたこと",
+          "url": "https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9",
+          "author": "Sin9_Ha",
+          "published": "2026-12-14T16:26:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GA4のアクティブユーザー数に惑わされた話",
+          "url": "https://qiita.com/SolitaireEgg/items/81f3f4af08395aab9510",
+          "author": "SolitaireEgg",
+          "published": "2026-12-11T20:01:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF Note Workspace",
+          "url": "https://qiita.com/Soone-Y/items/e98f75c32f94338660f6",
+          "author": "Soone-Y",
+          "published": "2026-11-23T01:27:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発",
+          "url": "https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d",
+          "author": "Tachiuo",
+          "published": "2026-11-25T14:56:18+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにコードの高速化を実験させたら、採用しないための根拠が残った話",
+          "url": "https://qiita.com/Tachiuo/items/28ef0ea52922ce1f05ea",
+          "author": "Tachiuo",
+          "published": "2026-11-15T10:34:04+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIが制作ルールを読み上げてしまう問題を、指示と本文の分離で改善した",
+          "url": "https://qiita.com/Tachiuo/items/734b5e56295989d3f032",
+          "author": "Tachiuo",
+          "published": "2026-11-14T18:13:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "[Lz Editor] Rust + egui 製テキストエディタに VZ Editor 互換マクロ VM を実装して、30年以上前の『GAME.DEF』を無改造で動かした話",
+          "url": "https://qiita.com/Tamane/items/092b50173f74a56dffd3",
+          "author": "Tamane",
+          "published": "2026-12-08T13:40:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ライブラリ開発におけるエラー処理はどこまで必要か",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/3f6ec9a21bf8bc1c1ab2",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-04T14:44:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
+          "url": "https://qiita.com/after6labo/items/594e65848225ec22c15e",
+          "author": "after6labo",
+          "published": "2026-11-06T21:14:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Outlook Add-inからWebアプリへ。会話を登録して読める「Mail Chat v2」を公開した話",
+          "url": "https://qiita.com/aoai_dev/items/2bbee9a6b6998beca0b2",
+          "author": "aoai_dev",
+          "published": "2026-11-08T14:16:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた",
+          "url": "https://qiita.com/bartomo/items/b102c27bbfae0af11daf",
+          "author": "bartomo",
+          "published": "2026-12-06T21:23:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "コレクション管理アプリで、何を記録するかまで決めてしまってよいのか考えた話",
+          "url": "https://qiita.com/bbt-dev/items/0a5f8166f94029a81b04",
+          "author": "bbt-dev",
+          "published": "2026-12-14T12:26:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIキャラに英語を喋らせたら、原価が見積もりの3倍になった話",
+          "url": "https://qiita.com/binnmti/items/cd39689d3e74b7c8eb3f",
+          "author": "binnmti",
+          "published": "2026-11-22T00:09:01+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "マネタイズだけが目的じゃない！？個人開発をしてみて良かったなと思ったことをまとめる",
+          "url": "https://qiita.com/bisketoriba/items/ee2c4b894e7a7e563f35",
+          "author": "bisketoriba",
+          "published": "2026-11-20T18:38:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLiteの加算が1回分消えた。SELECT＋UPDATEと1文のUPDATEを16回比べる",
+          "url": "https://qiita.com/chiroppi_lab/items/8ec6cdeb8e13227dc9b5",
+          "author": "chiroppi_lab",
+          "published": "2026-12-03T15:04:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ServiceNowの画面の歩き方：最初に覚える3つの画面",
+          "url": "https://qiita.com/hataraku_hito/items/e208c3a9c58df76652e7",
+          "author": "hataraku_hito",
+          "published": "2026-11-05T23:34:22+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI",
+          "url": "https://qiita.com/heki-dm/items/eba19ee8af362a609e0d",
+          "author": "heki-dm",
+          "published": "2026-11-22T20:14:26+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI動画アップスケーラーを個人開発して、2週間分の利用データを分析してみた",
+          "url": "https://qiita.com/hlinbuilds/items/acfbaa5f6e9238940c73",
+          "author": "hlinbuilds",
+          "published": "2026-12-01T16:42:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SNS運用のAIエージェントは、何を覚え、どこで止まるべきか",
+          "url": "https://qiita.com/jiahuih561/items/f94017f542f6d25cc8d2",
+          "author": "jiahuih561",
+          "published": "2026-11-13T19:18:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「トップのあのあたりをいい感じに」を Claude Code に直させるまで: 受託の修正依頼を AI に直接渡すサービスを個人で作った",
+          "url": "https://qiita.com/jskn-d/items/6caaba6146e33c978578",
+          "author": "jskn-d",
+          "published": "2026-12-09T01:09:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【無料・Mac】Word・PDFをローカルOCR＆4種エンジンでMarkdown変換＋Markdown編集アプリ〜「DropMD」を開発しました",
+          "url": "https://qiita.com/katsurama/items/88bcb8ff83902ae9acb5",
+          "author": "katsurama",
+          "published": "2026-11-22T04:35:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術メモをAIで記事化するときに事実の付け足しを減らすため試したこと",
+          "url": "https://qiita.com/keytone_echo_f/items/72a4d7872e600642a330",
+          "author": "keytone_echo_f",
+          "published": "2026-11-30T18:58:12+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GASのトリガーが動かない・止まったときの確認表（アカウント・権限・上限）",
+          "url": "https://qiita.com/kigennote/items/cd11811be14528fbad6f",
+          "author": "kigennote",
+          "published": "2026-12-08T13:31:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "JavaScriptで動くSPA開発、Xの共有カード表示と作品ごとの画像を出してみた",
+          "url": "https://qiita.com/mio212021/items/923a4d14fc881695bfb2",
+          "author": "mio212021",
+          "published": "2026-12-06T21:09:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Fire HD 8 Plus (第10世代 / Fire OS 7.3.3.1) を分解なしで root 化し、MT6370 PMIC のバイパス給電で常時給電キオスク端末を守る",
+          "url": "https://qiita.com/miyabi_ver39/items/142888fce9bab2d04332",
+          "author": "miyabi_ver39",
+          "published": "2026-12-14T00:41:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIリライト機能を作って、捨てた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-02T19:12:53+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【個人開発】Rust + GPUI で爆速DBクライアント「Locus」を作った（100万行を1.5秒で表示）",
+          "url": "https://qiita.com/sao-coding/items/8c3c7f6af337f755ea4f",
+          "author": "sao-coding",
+          "published": "2026-12-09T08:54:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "年越しカウントダウンで「それぞれの0時」を判定する：サマータイムでずれないオフセットの送り方",
+          "url": "https://qiita.com/secretadvent/items/87489e2f1a1c79333866",
+          "author": "secretadvent",
+          "published": "2026-12-11T10:17:35+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
+          "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+          "author": "sumihiro3",
+          "published": "2026-11-24T08:39:11+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "料金サイトを公開して2週間、監視と改善で回した記録（半自動運用のその後）",
+          "url": "https://qiita.com/svcpricewatch/items/628de4675391d98678a9",
+          "author": "svcpricewatch",
+          "published": "2026-12-09T09:34:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにタブを自動整理させたら、ユーザーが一番欲しがったのは「元に戻す」だった（Chrome拡張・undo実装メモ付き）",
+          "url": "https://qiita.com/tabzipsa/items/4fddbdae5c6efd6d7328",
+          "author": "tabzipsa",
+          "published": "2026-12-05T23:51:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜",
+          "url": "https://qiita.com/tari3210/items/e7318c8ba7b223033561",
+          "author": "tari3210",
+          "published": "2026-11-15T15:31:56+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "写真を机に広げるように整理するアプリのイメージ",
+          "url": "https://qiita.com/tokebi/items/06b621e3aed1fd574e14",
+          "author": "tokebi",
+          "published": "2026-12-10T08:40:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Androidの写真一覧UIで「選択・範囲選択・端末外メディア表示」を整理した話",
+          "url": "https://qiita.com/tokebi/items/fac32db354fb008138c7",
+          "author": "tokebi",
+          "published": "2026-11-14T20:24:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
+          "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
+          "author": "toru0408",
+          "published": "2026-11-30T22:03:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Wails v3で地球環境監視アプリ「twearth」を作ったら、自分の住む街のランキングが低すぎてがっかりした話",
+          "url": "https://qiita.com/twsnmp/items/de17cf4ce73b2eda1c19",
+          "author": "twsnmp",
+          "published": "2026-12-06T04:45:58+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "MCP検証ツール：spikeから卒業してCLIにした",
+          "url": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+          "author": "zeropfac",
+          "published": "2026-12-13T17:09:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "trending": [],
+      "new": [
+        {
+          "title": "スマホアプリをストアに出してみて気づいたこと",
+          "url": "https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9",
+          "author": "Sin9_Ha",
+          "published": "2026-12-14T16:26:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "コレクション管理アプリで、何を記録するかまで決めてしまってよいのか考えた話",
+          "url": "https://qiita.com/bbt-dev/items/0a5f8166f94029a81b04",
+          "author": "bbt-dev",
+          "published": "2026-12-14T12:26:45+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Fire HD 8 Plus (第10世代 / Fire OS 7.3.3.1) を分解なしで root 化し、MT6370 PMIC のバイパス給電で常時給電キオスク端末を守る",
+          "url": "https://qiita.com/miyabi_ver39/items/142888fce9bab2d04332",
+          "author": "miyabi_ver39",
+          "published": "2026-12-14T00:41:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "MCP検証ツール：spikeから卒業してCLIにした",
+          "url": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+          "author": "zeropfac",
+          "published": "2026-12-13T17:09:54+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する",
+          "url": "https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-12T20:18:36+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "バックアップの目的は保存ではなく、復旧である",
+          "url": "https://qiita.com/tosane932/items/8d7fb9b4e1c06fb15f3e",
+          "author": "tosane932",
+          "published": "2026-12-12T06:25:19+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GA4のアクティブユーザー数に惑わされた話",
+          "url": "https://qiita.com/SolitaireEgg/items/81f3f4af08395aab9510",
+          "author": "SolitaireEgg",
+          "published": "2026-12-11T20:01:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "年越しカウントダウンで「それぞれの0時」を判定する：サマータイムでずれないオフセットの送り方",
+          "url": "https://qiita.com/secretadvent/items/87489e2f1a1c79333866",
+          "author": "secretadvent",
+          "published": "2026-12-11T10:17:35+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "写真を机に広げるように整理するアプリのイメージ",
+          "url": "https://qiita.com/tokebi/items/06b621e3aed1fd574e14",
+          "author": "tokebi",
+          "published": "2026-12-10T08:40:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "締め切りだけ決めるタスク管理アプリ「milee」を個人開発した",
+          "url": "https://qiita.com/tomo-tomo_0001/items/104cd89daab0a2b399cd",
+          "author": "tomo-tomo_0001",
+          "published": "2026-12-10T01:46:48+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI時代に個人開発は引退すべきか",
+          "url": "https://qiita.com/yangon/items/621d22c8fc7847dc042f",
+          "author": "yangon",
+          "published": "2026-12-09T22:00:00+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "料金サイトを公開して2週間、監視と改善で回した記録（半自動運用のその後）",
+          "url": "https://qiita.com/svcpricewatch/items/628de4675391d98678a9",
+          "author": "svcpricewatch",
+          "published": "2026-12-09T09:34:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【個人開発】Rust + GPUI で爆速DBクライアント「Locus」を作った（100万行を1.5秒で表示）",
+          "url": "https://qiita.com/sao-coding/items/8c3c7f6af337f755ea4f",
+          "author": "sao-coding",
+          "published": "2026-12-09T08:54:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「トップのあのあたりをいい感じに」を Claude Code に直させるまで: 受託の修正依頼を AI に直接渡すサービスを個人で作った",
+          "url": "https://qiita.com/jskn-d/items/6caaba6146e33c978578",
+          "author": "jskn-d",
+          "published": "2026-12-09T01:09:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】",
+          "url": "https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d",
+          "author": "SeikiTakahashi_ZoNdarg",
+          "published": "2026-12-09T00:09:14+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "[Lz Editor] Rust + egui 製テキストエディタに VZ Editor 互換マクロ VM を実装して、30年以上前の『GAME.DEF』を無改造で動かした話",
+          "url": "https://qiita.com/Tamane/items/092b50173f74a56dffd3",
+          "author": "Tamane",
+          "published": "2026-12-08T13:40:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GASのトリガーが動かない・止まったときの確認表（アカウント・権限・上限）",
+          "url": "https://qiita.com/kigennote/items/cd11811be14528fbad6f",
+          "author": "kigennote",
+          "published": "2026-12-08T13:31:19+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "動画編集スキルゼロのエンジニアが、Claudeに「アプリ紹介動画」を丸投げして作らせた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/2641e617882238cdd3e8",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-07T08:07:40+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた",
+          "url": "https://qiita.com/bartomo/items/b102c27bbfae0af11daf",
+          "author": "bartomo",
+          "published": "2026-12-06T21:23:16+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "JavaScriptで動くSPA開発、Xの共有カード表示と作品ごとの画像を出してみた",
+          "url": "https://qiita.com/mio212021/items/923a4d14fc881695bfb2",
+          "author": "mio212021",
+          "published": "2026-12-06T21:09:13+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "完全隔離（エアギャップ）環境に管理サーバを導入する#１【Kickstart環境の整備】",
+          "url": "https://qiita.com/subak36/items/ab4c6dc2c995bf27393e",
+          "author": "subak36",
+          "published": "2026-12-06T10:41:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "暇なので自作言語使ってノーコードした",
+          "url": "https://qiita.com/masamunekunmaxpower/items/cc2a8ca8a16f42063d86",
+          "author": "masamunekunmaxpower",
+          "published": "2026-12-06T10:32:26+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Wails v3で地球環境監視アプリ「twearth」を作ったら、自分の住む街のランキングが低すぎてがっかりした話",
+          "url": "https://qiita.com/twsnmp/items/de17cf4ce73b2eda1c19",
+          "author": "twsnmp",
+          "published": "2026-12-06T04:45:58+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにタブを自動整理させたら、ユーザーが一番欲しがったのは「元に戻す」だった（Chrome拡張・undo実装メモ付き）",
+          "url": "https://qiita.com/tabzipsa/items/4fddbdae5c6efd6d7328",
+          "author": "tabzipsa",
+          "published": "2026-12-05T23:51:49+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図",
+          "url": "https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8",
+          "author": "shu15511551",
+          "published": "2026-12-05T20:08:37+09:00",
+          "likes": 1,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "社内ポータル SPH の紹介と v0.9.0 の新機能",
+          "url": "https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36",
+          "author": "HidekiMorisaki",
+          "published": "2026-12-04T20:20:53+09:00",
+          "likes": 2,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話",
+          "url": "https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a",
+          "author": "shu15511551",
+          "published": "2026-12-04T18:45:26+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ライブラリ開発におけるエラー処理はどこまで必要か",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/3f6ec9a21bf8bc1c1ab2",
+          "author": "YASUHARA-Wataru",
+          "published": "2026-12-04T14:44:35+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLiteの加算が1回分消えた。SELECT＋UPDATEと1文のUPDATEを16回比べる",
+          "url": "https://qiita.com/chiroppi_lab/items/8ec6cdeb8e13227dc9b5",
+          "author": "chiroppi_lab",
+          "published": "2026-12-03T15:04:55+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIリライト機能を作って、捨てた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+          "author": "ryuji_kokawa_otori-eng",
+          "published": "2026-12-02T19:12:53+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AI動画アップスケーラーを個人開発して、2週間分の利用データを分析してみた",
+          "url": "https://qiita.com/hlinbuilds/items/acfbaa5f6e9238940c73",
+          "author": "hlinbuilds",
+          "published": "2026-12-01T16:42:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策",
+          "url": "https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf",
+          "author": "tgc_stack_log",
+          "published": "2026-12-01T09:43:57+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「手元では動くのにCIで落ちる」をなくしたくて、タスクランナー Lask を作った話",
+          "url": "https://qiita.com/toru0408/items/8a396c8632688fa57b53",
+          "author": "toru0408",
+          "published": "2026-11-30T22:08:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
+          "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
+          "author": "toru0408",
+          "published": "2026-11-30T22:03:02+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術メモをAIで記事化するときに事実の付け足しを減らすため試したこと",
+          "url": "https://qiita.com/keytone_echo_f/items/72a4d7872e600642a330",
+          "author": "keytone_echo_f",
+          "published": "2026-11-30T18:58:12+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "技術選定で考えていること",
+          "url": "https://qiita.com/0ts_st/items/9a775f6e3caab1973780",
+          "author": "0ts_st",
+          "published": "2026-11-30T09:51:08+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【設計＆構築：443/TCP GW_0】443/TCP 多重化 × etcd 証明書・経路同期 × Keepalived 冗長化（概要・結論・構築手順）",
+          "url": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
+          "author": "kinop3",
+          "published": "2026-11-29T09:48:13+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発",
+          "url": "https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d",
+          "author": "Tachiuo",
+          "published": "2026-11-25T14:56:18+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った",
+          "url": "https://qiita.com/Rio_se/items/9f7a625f401206501f14",
+          "author": "Rio_se",
+          "published": "2026-11-24T12:32:15+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
+          "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+          "author": "sumihiro3",
+          "published": "2026-11-24T08:39:11+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Vitestのテスト10万件を実行せずに約1分で解析した（VitestDedup v0.11）",
+          "url": "https://qiita.com/figueiredoluiz/items/ba558bc062c2a40b78da",
+          "author": "figueiredoluiz",
+          "published": "2026-11-24T01:28:39+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話",
+          "url": "https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083",
+          "author": "SilkHat4177",
+          "published": "2026-11-23T12:54:02+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF Note Workspace",
+          "url": "https://qiita.com/Soone-Y/items/e98f75c32f94338660f6",
+          "author": "Soone-Y",
+          "published": "2026-11-23T01:27:03+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI",
+          "url": "https://qiita.com/heki-dm/items/eba19ee8af362a609e0d",
+          "author": "heki-dm",
+          "published": "2026-11-22T20:14:26+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【無料・Mac】Word・PDFをローカルOCR＆4種エンジンでMarkdown変換＋Markdown編集アプリ〜「DropMD」を開発しました",
+          "url": "https://qiita.com/katsurama/items/88bcb8ff83902ae9acb5",
+          "author": "katsurama",
+          "published": "2026-11-22T04:35:25+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIキャラに英語を喋らせたら、原価が見積もりの3倍になった話",
+          "url": "https://qiita.com/binnmti/items/cd39689d3e74b7c8eb3f",
+          "author": "binnmti",
+          "published": "2026-11-22T00:09:01+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "マネタイズだけが目的じゃない！？個人開発をしてみて良かったなと思ったことをまとめる",
+          "url": "https://qiita.com/bisketoriba/items/ee2c4b894e7a7e563f35",
+          "author": "bisketoriba",
+          "published": "2026-11-20T18:38:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜",
+          "url": "https://qiita.com/tari3210/items/e7318c8ba7b223033561",
+          "author": "tari3210",
+          "published": "2026-11-15T15:31:56+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIにコードの高速化を実験させたら、採用しないための根拠が残った話",
+          "url": "https://qiita.com/Tachiuo/items/28ef0ea52922ce1f05ea",
+          "author": "Tachiuo",
+          "published": "2026-11-15T10:34:04+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Androidの写真一覧UIで「選択・範囲選択・端末外メディア表示」を整理した話",
+          "url": "https://qiita.com/tokebi/items/fac32db354fb008138c7",
+          "author": "tokebi",
+          "published": "2026-11-14T20:24:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "AIが制作ルールを読み上げてしまう問題を、指示と本文の分離で改善した",
+          "url": "https://qiita.com/Tachiuo/items/734b5e56295989d3f032",
+          "author": "Tachiuo",
+          "published": "2026-11-14T18:13:07+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った",
+          "url": "https://qiita.com/Nekorock/items/dc687054a515e377ddf7",
+          "author": "Nekorock",
+          "published": "2026-11-14T11:47:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SNS運用のAIエージェントは、何を覚え、どこで止まるべきか",
+          "url": "https://qiita.com/jiahuih561/items/f94017f542f6d25cc8d2",
+          "author": "jiahuih561",
+          "published": "2026-11-13T19:18:52+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "webアプリの運用手順書（個人的な備忘録）",
+          "url": "https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825",
+          "author": "Haruki-dev-97",
+          "published": "2026-11-09T20:25:20+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "入力を外部に送らないブラウザツール集を、Next.js の static export と Cloudflare Workers で作った",
+          "url": "https://qiita.com/hasegawa--2025/items/de5cbceeae78ed776a43",
+          "author": "hasegawa--2025",
+          "published": "2026-11-09T17:17:46+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Outlook Add-inからWebアプリへ。会話を登録して読める「Mail Chat v2」を公開した話",
+          "url": "https://qiita.com/aoai_dev/items/2bbee9a6b6998beca0b2",
+          "author": "aoai_dev",
+          "published": "2026-11-08T14:16:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
+          "url": "https://qiita.com/after6labo/items/594e65848225ec22c15e",
+          "author": "after6labo",
+          "published": "2026-11-06T21:14:26+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ServiceNowの画面の歩き方：最初に覚える3つの画面",
+          "url": "https://qiita.com/hataraku_hito/items/e208c3a9c58df76652e7",
+          "author": "hataraku_hito",
+          "published": "2026-11-05T23:34:22+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "PDF横断検索ソフトを作っていたら、私の方が教えられた",
+          "url": "https://qiita.com/Hasei_log/items/2a59659e34dd71293d09",
+          "author": "Hasei_log",
+          "published": "2026-10-31T17:03:50+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "likes_total": 26,
+      "stocks_total": 22,
+      "period_growth": [
+        {
+          "title": "技術選定で考えていること",
+          "url": "https://qiita.com/0ts_st/items/9a775f6e3caab1973780",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "webアプリの運用手順書（個人的な備忘録）",
+          "url": "https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PDF横断検索ソフトを作っていたら、私の方が教えられた",
+          "url": "https://qiita.com/Hasei_log/items/2a59659e34dd71293d09",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "社内ポータル SPH の紹介と v0.9.0 の新機能",
+          "url": "https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36",
+          "likes": 2,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する",
+          "url": "https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った",
+          "url": "https://qiita.com/Nekorock/items/dc687054a515e377ddf7",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った",
+          "url": "https://qiita.com/Rio_se/items/9f7a625f401206501f14",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】",
+          "url": "https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話",
+          "url": "https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "スマホアプリをストアに出してみて気づいたこと",
+          "url": "https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "GA4のアクティブユーザー数に惑わされた話",
+          "url": "https://qiita.com/SolitaireEgg/items/81f3f4af08395aab9510",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "PDF Note Workspace",
+          "url": "https://qiita.com/Soone-Y/items/e98f75c32f94338660f6",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発",
+          "url": "https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIにコードの高速化を実験させたら、採用しないための根拠が残った話",
+          "url": "https://qiita.com/Tachiuo/items/28ef0ea52922ce1f05ea",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIが制作ルールを読み上げてしまう問題を、指示と本文の分離で改善した",
+          "url": "https://qiita.com/Tachiuo/items/734b5e56295989d3f032",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "[Lz Editor] Rust + egui 製テキストエディタに VZ Editor 互換マクロ VM を実装して、30年以上前の『GAME.DEF』を無改造で動かした話",
+          "url": "https://qiita.com/Tamane/items/092b50173f74a56dffd3",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ライブラリ開発におけるエラー処理はどこまで必要か",
+          "url": "https://qiita.com/YASUHARA-Wataru/items/3f6ec9a21bf8bc1c1ab2",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
+          "url": "https://qiita.com/after6labo/items/594e65848225ec22c15e",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Outlook Add-inからWebアプリへ。会話を登録して読める「Mail Chat v2」を公開した話",
+          "url": "https://qiita.com/aoai_dev/items/2bbee9a6b6998beca0b2",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた",
+          "url": "https://qiita.com/bartomo/items/b102c27bbfae0af11daf",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "コレクション管理アプリで、何を記録するかまで決めてしまってよいのか考えた話",
+          "url": "https://qiita.com/bbt-dev/items/0a5f8166f94029a81b04",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIキャラに英語を喋らせたら、原価が見積もりの3倍になった話",
+          "url": "https://qiita.com/binnmti/items/cd39689d3e74b7c8eb3f",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "マネタイズだけが目的じゃない！？個人開発をしてみて良かったなと思ったことをまとめる",
+          "url": "https://qiita.com/bisketoriba/items/ee2c4b894e7a7e563f35",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "SQLiteの加算が1回分消えた。SELECT＋UPDATEと1文のUPDATEを16回比べる",
+          "url": "https://qiita.com/chiroppi_lab/items/8ec6cdeb8e13227dc9b5",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Vitestのテスト10万件を実行せずに約1分で解析した（VitestDedup v0.11）",
+          "url": "https://qiita.com/figueiredoluiz/items/ba558bc062c2a40b78da",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "入力を外部に送らないブラウザツール集を、Next.js の static export と Cloudflare Workers で作った",
+          "url": "https://qiita.com/hasegawa--2025/items/de5cbceeae78ed776a43",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ServiceNowの画面の歩き方：最初に覚える3つの画面",
+          "url": "https://qiita.com/hataraku_hito/items/e208c3a9c58df76652e7",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI",
+          "url": "https://qiita.com/heki-dm/items/eba19ee8af362a609e0d",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AI動画アップスケーラーを個人開発して、2週間分の利用データを分析してみた",
+          "url": "https://qiita.com/hlinbuilds/items/acfbaa5f6e9238940c73",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "SNS運用のAIエージェントは、何を覚え、どこで止まるべきか",
+          "url": "https://qiita.com/jiahuih561/items/f94017f542f6d25cc8d2",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「トップのあのあたりをいい感じに」を Claude Code に直させるまで: 受託の修正依頼を AI に直接渡すサービスを個人で作った",
+          "url": "https://qiita.com/jskn-d/items/6caaba6146e33c978578",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【無料・Mac】Word・PDFをローカルOCR＆4種エンジンでMarkdown変換＋Markdown編集アプリ〜「DropMD」を開発しました",
+          "url": "https://qiita.com/katsurama/items/88bcb8ff83902ae9acb5",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "技術メモをAIで記事化するときに事実の付け足しを減らすため試したこと",
+          "url": "https://qiita.com/keytone_echo_f/items/72a4d7872e600642a330",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "GASのトリガーが動かない・止まったときの確認表（アカウント・権限・上限）",
+          "url": "https://qiita.com/kigennote/items/cd11811be14528fbad6f",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【設計＆構築：443/TCP GW_0】443/TCP 多重化 × etcd 証明書・経路同期 × Keepalived 冗長化（概要・結論・構築手順）",
+          "url": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "暇なので自作言語使ってノーコードした",
+          "url": "https://qiita.com/masamunekunmaxpower/items/cc2a8ca8a16f42063d86",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "JavaScriptで動くSPA開発、Xの共有カード表示と作品ごとの画像を出してみた",
+          "url": "https://qiita.com/mio212021/items/923a4d14fc881695bfb2",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Fire HD 8 Plus (第10世代 / Fire OS 7.3.3.1) を分解なしで root 化し、MT6370 PMIC のバイパス給電で常時給電キオスク端末を守る",
+          "url": "https://qiita.com/miyabi_ver39/items/142888fce9bab2d04332",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "動画編集スキルゼロのエンジニアが、Claudeに「アプリ紹介動画」を丸投げして作らせた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/2641e617882238cdd3e8",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIリライト機能を作って、捨てた話",
+          "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【個人開発】Rust + GPUI で爆速DBクライアント「Locus」を作った（100万行を1.5秒で表示）",
+          "url": "https://qiita.com/sao-coding/items/8c3c7f6af337f755ea4f",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "年越しカウントダウンで「それぞれの0時」を判定する：サマータイムでずれないオフセットの送り方",
+          "url": "https://qiita.com/secretadvent/items/87489e2f1a1c79333866",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話",
+          "url": "https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a",
+          "likes": 2,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図",
+          "url": "https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8",
+          "likes": 1,
+          "stocks": 2,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "完全隔離（エアギャップ）環境に管理サーバを導入する#１【Kickstart環境の整備】",
+          "url": "https://qiita.com/subak36/items/ab4c6dc2c995bf27393e",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
+          "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "料金サイトを公開して2週間、監視と改善で回した記録（半自動運用のその後）",
+          "url": "https://qiita.com/svcpricewatch/items/628de4675391d98678a9",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AIにタブを自動整理させたら、ユーザーが一番欲しがったのは「元に戻す」だった（Chrome拡張・undo実装メモ付き）",
+          "url": "https://qiita.com/tabzipsa/items/4fddbdae5c6efd6d7328",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜",
+          "url": "https://qiita.com/tari3210/items/e7318c8ba7b223033561",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策",
+          "url": "https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf",
+          "likes": 3,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "写真を机に広げるように整理するアプリのイメージ",
+          "url": "https://qiita.com/tokebi/items/06b621e3aed1fd574e14",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Androidの写真一覧UIで「選択・範囲選択・端末外メディア表示」を整理した話",
+          "url": "https://qiita.com/tokebi/items/fac32db354fb008138c7",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "締め切りだけ決めるタスク管理アプリ「milee」を個人開発した",
+          "url": "https://qiita.com/tomo-tomo_0001/items/104cd89daab0a2b399cd",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
+          "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「手元では動くのにCIで落ちる」をなくしたくて、タスクランナー Lask を作った話",
+          "url": "https://qiita.com/toru0408/items/8a396c8632688fa57b53",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "バックアップの目的は保存ではなく、復旧である",
+          "url": "https://qiita.com/tosane932/items/8d7fb9b4e1c06fb15f3e",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Wails v3で地球環境監視アプリ「twearth」を作ったら、自分の住む街のランキングが低すぎてがっかりした話",
+          "url": "https://qiita.com/twsnmp/items/de17cf4ce73b2eda1c19",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "AI時代に個人開発は引退すべきか",
+          "url": "https://qiita.com/yangon/items/621d22c8fc7847dc042f",
+          "likes": 3,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "MCP検証ツール：spikeから卒業してCLIにした",
+          "url": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        }
+      ]
+    },
+    "逆張りセキュリティ講座": {
+      "total": 28,
+      "likes": [
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+          "author": "tamura__246",
+          "published": "2026-12-03T17:31:57+09:00",
+          "likes": 132,
+          "stocks": 123,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+          "url": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c",
+          "author": "tamura__246",
+          "published": "2026-12-08T08:04:43+09:00",
+          "likes": 21,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
+          "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+          "author": "songchong",
+          "published": "2026-11-30T04:05:48+09:00",
+          "likes": 13,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】",
+          "url": "https://qiita.com/harupython/items/e06167225845f5e93c48",
+          "author": "harupython",
+          "published": "2026-10-30T11:35:37+09:00",
+          "likes": 5,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLで絶対?（不正）アクセス不可なデータベースを構築する",
+          "url": "https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91",
+          "author": "gomAnomalocaris",
+          "published": "2026-11-02T07:51:59+09:00",
+          "likes": 4,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する",
+          "url": "https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9",
+          "author": "segfo",
+          "published": "2026-11-24T21:20:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+          "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+          "author": "tamura__246",
+          "published": "2026-12-13T03:23:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
+          "url": "https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2",
+          "author": "Nekorock",
+          "published": "2026-11-05T19:30:53+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【実測】CVE-2026-98432、CVSSよりもまず「先に対象かどうか」を確認すべし",
+          "url": "https://qiita.com/phibi-soon/items/2471691cb1b32eafe5be",
+          "author": "phibi-soon",
+          "published": "2026-10-30T12:42:46+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "日米欧856ホストのTLS接続を実測：PQC移行の現在地",
+          "url": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+          "author": "satokan3",
+          "published": "2026-12-10T01:47:59+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "🔐 ログアウトしたのに古いCookieが使える？ 自作Flaskアプリのセッション管理を見直した記録",
+          "url": "https://qiita.com/tosane932/items/68c3dea95473c81bcbc7",
+          "author": "tosane932",
+          "published": "2026-11-02T22:46:44+09:00",
+          "likes": 3,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
+          "url": "https://qiita.com/chooser/items/786b993607968597b74b",
+          "author": "chooser",
+          "published": "2026-11-25T10:01:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2",
+          "url": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+          "author": "jri_narita",
+          "published": "2026-11-06T19:19:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "会社携帯が支給されない会社でMFAをどう導入するか考えてみた",
+          "url": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+          "author": "naunari",
+          "published": "2026-11-03T11:50:56+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する",
+          "url": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+          "author": "todotodo",
+          "published": "2026-11-28T22:11:17+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall",
+          "url": "https://qiita.com/jri_narita/items/93b482ef40f9260499ed",
+          "author": "jri_narita",
+          "published": "2026-10-30T16:16:33+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Privilege Analysis",
+          "url": "https://qiita.com/jri_narita/items/d83685e32bb2651defc6",
+          "author": "jri_narita",
+          "published": "2026-11-27T16:05:39+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果",
+          "url": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+          "author": "manhnv",
+          "published": "2026-12-10T09:35:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+          "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+          "author": "songchong",
+          "published": "2026-12-06T17:10:07+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた",
+          "url": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+          "author": "songchong",
+          "published": "2026-12-13T17:10:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "アイドル認証アプリ フィッシング耐性強化 IPチェックデジット",
+          "url": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+          "author": "spinlock",
+          "published": "2026-11-15T22:26:34+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう",
+          "url": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+          "author": "twsnmp",
+          "published": "2026-12-11T04:08:46+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2",
+          "url": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+          "author": "jri_narita",
+          "published": "2026-12-14T10:33:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction",
+          "url": "https://qiita.com/jri_narita/items/f4cdd39e127615a96d50",
+          "author": "jri_narita",
+          "published": "2026-12-08T15:19:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "今日も誰かの『見なかったこと』の上で、サービスは動いています―― 2026年下半期の炎上・倒産劇に見るIT業界",
+          "url": "https://qiita.com/logue/items/9e36cc322de7e89e3824",
+          "author": "logue",
+          "published": "2026-12-06T18:40:45+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "シリアルログインの無効化だけでは足りなかった、残された操作経路",
+          "url": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+          "author": "sc-sato",
+          "published": "2026-12-07T17:05:05+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cyber-Tiel-Coder（セキュリティ特化・uncensored）は調査の方向は鋭いのに、CVEを自信満々に捏造した——通常版Qwen 35B・abliterated 9Bと並べて3テストで検証",
+          "url": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+          "author": "tacho-hmm",
+          "published": "2026-11-07T00:43:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Dependency-Track v4 は年内でEOL！v5 へのお引越し準備で分かったこと（備忘録）",
+          "url": "https://qiita.com/tak-tak_beng/items/442eaa4c599022acd5aa",
+          "author": "tak-tak_beng",
+          "published": "2026-11-29T15:01:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "stocks": [
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+          "author": "tamura__246",
+          "published": "2026-12-03T17:31:57+09:00",
+          "likes": 132,
+          "stocks": 123,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
+          "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+          "author": "songchong",
+          "published": "2026-11-30T04:05:48+09:00",
+          "likes": 13,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+          "url": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c",
+          "author": "tamura__246",
+          "published": "2026-12-08T08:04:43+09:00",
+          "likes": 21,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する",
+          "url": "https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9",
+          "author": "segfo",
+          "published": "2026-11-24T21:20:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+          "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+          "author": "tamura__246",
+          "published": "2026-12-13T03:23:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "会社携帯が支給されない会社でMFAをどう導入するか考えてみた",
+          "url": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+          "author": "naunari",
+          "published": "2026-11-03T11:50:56+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "日米欧856ホストのTLS接続を実測：PQC移行の現在地",
+          "url": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+          "author": "satokan3",
+          "published": "2026-12-10T01:47:59+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】",
+          "url": "https://qiita.com/harupython/items/e06167225845f5e93c48",
+          "author": "harupython",
+          "published": "2026-10-30T11:35:37+09:00",
+          "likes": 5,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
+          "url": "https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2",
+          "author": "Nekorock",
+          "published": "2026-11-05T19:30:53+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "今日も誰かの『見なかったこと』の上で、サービスは動いています―― 2026年下半期の炎上・倒産劇に見るIT業界",
+          "url": "https://qiita.com/logue/items/9e36cc322de7e89e3824",
+          "author": "logue",
+          "published": "2026-12-06T18:40:45+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【実測】CVE-2026-98432、CVSSよりもまず「先に対象かどうか」を確認すべし",
+          "url": "https://qiita.com/phibi-soon/items/2471691cb1b32eafe5be",
+          "author": "phibi-soon",
+          "published": "2026-10-30T12:42:46+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+          "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+          "author": "songchong",
+          "published": "2026-12-06T17:10:07+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた",
+          "url": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+          "author": "songchong",
+          "published": "2026-12-13T17:10:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
+          "url": "https://qiita.com/chooser/items/786b993607968597b74b",
+          "author": "chooser",
+          "published": "2026-11-25T10:01:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLで絶対?（不正）アクセス不可なデータベースを構築する",
+          "url": "https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91",
+          "author": "gomAnomalocaris",
+          "published": "2026-11-02T07:51:59+09:00",
+          "likes": 4,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2",
+          "url": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+          "author": "jri_narita",
+          "published": "2026-11-06T19:19:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall",
+          "url": "https://qiita.com/jri_narita/items/93b482ef40f9260499ed",
+          "author": "jri_narita",
+          "published": "2026-10-30T16:16:33+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2",
+          "url": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+          "author": "jri_narita",
+          "published": "2026-12-14T10:33:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Privilege Analysis",
+          "url": "https://qiita.com/jri_narita/items/d83685e32bb2651defc6",
+          "author": "jri_narita",
+          "published": "2026-11-27T16:05:39+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction",
+          "url": "https://qiita.com/jri_narita/items/f4cdd39e127615a96d50",
+          "author": "jri_narita",
+          "published": "2026-12-08T15:19:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果",
+          "url": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+          "author": "manhnv",
+          "published": "2026-12-10T09:35:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "シリアルログインの無効化だけでは足りなかった、残された操作経路",
+          "url": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+          "author": "sc-sato",
+          "published": "2026-12-07T17:05:05+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "アイドル認証アプリ フィッシング耐性強化 IPチェックデジット",
+          "url": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+          "author": "spinlock",
+          "published": "2026-11-15T22:26:34+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cyber-Tiel-Coder（セキュリティ特化・uncensored）は調査の方向は鋭いのに、CVEを自信満々に捏造した——通常版Qwen 35B・abliterated 9Bと並べて3テストで検証",
+          "url": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+          "author": "tacho-hmm",
+          "published": "2026-11-07T00:43:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Dependency-Track v4 は年内でEOL！v5 へのお引越し準備で分かったこと（備忘録）",
+          "url": "https://qiita.com/tak-tak_beng/items/442eaa4c599022acd5aa",
+          "author": "tak-tak_beng",
+          "published": "2026-11-29T15:01:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する",
+          "url": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+          "author": "todotodo",
+          "published": "2026-11-28T22:11:17+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "🔐 ログアウトしたのに古いCookieが使える？ 自作Flaskアプリのセッション管理を見直した記録",
+          "url": "https://qiita.com/tosane932/items/68c3dea95473c81bcbc7",
+          "author": "tosane932",
+          "published": "2026-11-02T22:46:44+09:00",
+          "likes": 3,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう",
+          "url": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+          "author": "twsnmp",
+          "published": "2026-12-11T04:08:46+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "trending": [],
+      "new": [
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2",
+          "url": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+          "author": "jri_narita",
+          "published": "2026-12-14T10:33:44+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた",
+          "url": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+          "author": "songchong",
+          "published": "2026-12-13T17:10:04+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+          "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+          "author": "tamura__246",
+          "published": "2026-12-13T03:23:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう",
+          "url": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+          "author": "twsnmp",
+          "published": "2026-12-11T04:08:46+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果",
+          "url": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+          "author": "manhnv",
+          "published": "2026-12-10T09:35:23+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "日米欧856ホストのTLS接続を実測：PQC移行の現在地",
+          "url": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+          "author": "satokan3",
+          "published": "2026-12-10T01:47:59+09:00",
+          "likes": 3,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction",
+          "url": "https://qiita.com/jri_narita/items/f4cdd39e127615a96d50",
+          "author": "jri_narita",
+          "published": "2026-12-08T15:19:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+          "url": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c",
+          "author": "tamura__246",
+          "published": "2026-12-08T08:04:43+09:00",
+          "likes": 21,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "シリアルログインの無効化だけでは足りなかった、残された操作経路",
+          "url": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+          "author": "sc-sato",
+          "published": "2026-12-07T17:05:05+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "今日も誰かの『見なかったこと』の上で、サービスは動いています―― 2026年下半期の炎上・倒産劇に見るIT業界",
+          "url": "https://qiita.com/logue/items/9e36cc322de7e89e3824",
+          "author": "logue",
+          "published": "2026-12-06T18:40:45+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+          "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+          "author": "songchong",
+          "published": "2026-12-06T17:10:07+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+          "author": "tamura__246",
+          "published": "2026-12-03T17:31:57+09:00",
+          "likes": 132,
+          "stocks": 123,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
+          "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+          "author": "songchong",
+          "published": "2026-11-30T04:05:48+09:00",
+          "likes": 13,
+          "stocks": 15,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Dependency-Track v4 は年内でEOL！v5 へのお引越し準備で分かったこと（備忘録）",
+          "url": "https://qiita.com/tak-tak_beng/items/442eaa4c599022acd5aa",
+          "author": "tak-tak_beng",
+          "published": "2026-11-29T15:01:11+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する",
+          "url": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+          "author": "todotodo",
+          "published": "2026-11-28T22:11:17+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Privilege Analysis",
+          "url": "https://qiita.com/jri_narita/items/d83685e32bb2651defc6",
+          "author": "jri_narita",
+          "published": "2026-11-27T16:05:39+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
+          "url": "https://qiita.com/chooser/items/786b993607968597b74b",
+          "author": "chooser",
+          "published": "2026-11-25T10:01:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する",
+          "url": "https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9",
+          "author": "segfo",
+          "published": "2026-11-24T21:20:12+09:00",
+          "likes": 4,
+          "stocks": 5,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "アイドル認証アプリ フィッシング耐性強化 IPチェックデジット",
+          "url": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+          "author": "spinlock",
+          "published": "2026-11-15T22:26:34+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "Cyber-Tiel-Coder（セキュリティ特化・uncensored）は調査の方向は鋭いのに、CVEを自信満々に捏造した——通常版Qwen 35B・abliterated 9Bと並べて3テストで検証",
+          "url": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+          "author": "tacho-hmm",
+          "published": "2026-11-07T00:43:27+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2",
+          "url": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+          "author": "jri_narita",
+          "published": "2026-11-06T19:19:28+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
+          "url": "https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2",
+          "author": "Nekorock",
+          "published": "2026-11-05T19:30:53+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "会社携帯が支給されない会社でMFAをどう導入するか考えてみた",
+          "url": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+          "author": "naunari",
+          "published": "2026-11-03T11:50:56+09:00",
+          "likes": 2,
+          "stocks": 3,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "🔐 ログアウトしたのに古いCookieが使える？ 自作Flaskアプリのセッション管理を見直した記録",
+          "url": "https://qiita.com/tosane932/items/68c3dea95473c81bcbc7",
+          "author": "tosane932",
+          "published": "2026-11-02T22:46:44+09:00",
+          "likes": 3,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "SQLで絶対?（不正）アクセス不可なデータベースを構築する",
+          "url": "https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91",
+          "author": "gomAnomalocaris",
+          "published": "2026-11-02T07:51:59+09:00",
+          "likes": 4,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall",
+          "url": "https://qiita.com/jri_narita/items/93b482ef40f9260499ed",
+          "author": "jri_narita",
+          "published": "2026-10-30T16:16:33+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "【実測】CVE-2026-98432、CVSSよりもまず「先に対象かどうか」を確認すべし",
+          "url": "https://qiita.com/phibi-soon/items/2471691cb1b32eafe5be",
+          "author": "phibi-soon",
+          "published": "2026-10-30T12:42:46+09:00",
+          "likes": 3,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
+          "title": "ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】",
+          "url": "https://qiita.com/harupython/items/e06167225845f5e93c48",
+          "author": "harupython",
+          "published": "2026-10-30T11:35:37+09:00",
+          "likes": 5,
+          "stocks": 2,
+          "likes_24h": null,
+          "stocks_24h": null
+        }
+      ],
+      "likes_total": 210,
+      "stocks_total": 176,
+      "period_growth": [
+        {
+          "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
+          "url": "https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2",
+          "likes": 3,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
+          "url": "https://qiita.com/chooser/items/786b993607968597b74b",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "SQLで絶対?（不正）アクセス不可なデータベースを構築する",
+          "url": "https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91",
+          "likes": 4,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】",
+          "url": "https://qiita.com/harupython/items/e06167225845f5e93c48",
+          "likes": 5,
+          "stocks": 2,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2",
+          "url": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall",
+          "url": "https://qiita.com/jri_narita/items/93b482ef40f9260499ed",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2",
+          "url": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Privilege Analysis",
+          "url": "https://qiita.com/jri_narita/items/d83685e32bb2651defc6",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction",
+          "url": "https://qiita.com/jri_narita/items/f4cdd39e127615a96d50",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "今日も誰かの『見なかったこと』の上で、サービスは動いています―― 2026年下半期の炎上・倒産劇に見るIT業界",
+          "url": "https://qiita.com/logue/items/9e36cc322de7e89e3824",
+          "likes": 0,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果",
+          "url": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "会社携帯が支給されない会社でMFAをどう導入するか考えてみた",
+          "url": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+          "likes": 2,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【実測】CVE-2026-98432、CVSSよりもまず「先に対象かどうか」を確認すべし",
+          "url": "https://qiita.com/phibi-soon/items/2471691cb1b32eafe5be",
+          "likes": 3,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "日米欧856ホストのTLS接続を実測：PQC移行の現在地",
+          "url": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+          "likes": 3,
+          "stocks": 3,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "シリアルログインの無効化だけでは足りなかった、残された操作経路",
+          "url": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する",
+          "url": "https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9",
+          "likes": 4,
+          "stocks": 5,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+          "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた",
+          "url": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
+          "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+          "likes": 13,
+          "stocks": 15,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "アイドル認証アプリ フィッシング耐性強化 IPチェックデジット",
+          "url": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Cyber-Tiel-Coder（セキュリティ特化・uncensored）は調査の方向は鋭いのに、CVEを自信満々に捏造した——通常版Qwen 35B・abliterated 9Bと並べて3テストで検証",
+          "url": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "Dependency-Track v4 は年内でEOL！v5 へのお引越し準備で分かったこと（備忘録）",
+          "url": "https://qiita.com/tak-tak_beng/items/442eaa4c599022acd5aa",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+          "url": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c",
+          "likes": 21,
+          "stocks": 15,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+          "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+          "likes": 4,
+          "stocks": 5,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+          "likes": 132,
+          "stocks": 123,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する",
+          "url": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "🔐 ログアウトしたのに古いCookieが使える？ 自作Flaskアプリのセッション管理を見直した記録",
+          "url": "https://qiita.com/tosane932/items/68c3dea95473c81bcbc7",
+          "likes": 3,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう",
+          "url": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-14T11:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        }
+      ]
+    }
+  },
+  "kind": "daily"
+}
