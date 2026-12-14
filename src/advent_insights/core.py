@@ -217,6 +217,8 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
             unique = sorted(set().union(*mapping.values())) if mapping else []
             if len(unique) > 800:
                 raise RuntimeError("over 800 article requests; refusing hourly sweep")
+            if not token and len(unique) > 50:
+                raise RuntimeError("QIITA_TOKEN is required to collect more than 50 articles hourly")
             actual = 0
             unavailable = []
             for qid in unique:
