@@ -35,10 +35,14 @@ self.onmessage=async({data:m})=>{
     const {semantic,rrf}=await import("./semantic.js");
     const candidates=rows("SELECT "+cols+" FROM articles a"+(m.tag?" WHERE EXISTS (SELECT 1 FROM json_each(a.tags) WHERE value=?)":""),m.tag?[m.tag]:[]);
     const byId=new Map(candidates.map(a=>[a.id,a]));
-    const ranked=await semantic(String(m.query),new Set(byId.keys()));
+    const {ranked,timing}=await semantic(String(m.query).trim(),new Set(byId.keys()),progress=>self.postMessage({id:m.id,progress}));
+    const threshold=Math.min(1,Math.max(-1,Number(m.threshold??0.80)));
+    const scores=new Map(ranked);
+    const selected=ranked.filter(([,score])=>score>=threshold).map(([id])=>id);
     const lexical=rows("SELECT a.id FROM articles a"+clause+" ORDER BY "+order,params).map(a=>a.id);
-    const ids=m.mode==="hybrid"?rrf(lexical,ranked):ranked;
-    result={total:ids.length,items:ids.slice(offset,offset+50).map(id=>byId.get(id)).filter(Boolean)};
+    const fuseStart=performance.now();
+    const ids=m.mode==="hybrid"?rrf(lexical,selected):selected;
+    result={total:ids.length,semanticCount:selected.length,lexicalCount:lexical.length,timing:{...timing,fuseMs:performance.now()-fuseStart},items:ids.slice(offset,offset+50).map(id=>({...byId.get(id),similarity:scores.get(id)??null}))};
    }else result={total:rows("SELECT count(*) AS n FROM articles a"+clause,params)[0].n,items:rows("SELECT "+cols+" FROM articles a"+clause+" ORDER BY "+order+" LIMIT 50 OFFSET ?",[...params,offset])};
   }else throw Error("Unknown operation");
   self.postMessage({id:m.id,result});
