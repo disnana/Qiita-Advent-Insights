@@ -1,4 +1,4 @@
-import sqlite3InitModule from "./vendor/sqlite3.mjs";
+import sqlite3InitModule from "./vendor/index.mjs";
 let db;
 const rows=(sql,bind=[])=>db.exec({sql,bind,rowMode:"object",returnValue:"resultRows"});
 const ready=(async()=>{
