@@ -3,7 +3,8 @@
     {
       "id": "個人開発・OSS・運用のリアル",
       "feeds": [],
-      "items": []
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/oss"
     },
     {
       "id": "今日のセキュリティニュース",
@@ -13,7 +14,8 @@
     {
       "id": "Python",
       "feeds": [],
-      "items": []
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/python"
     }
   ]
 }
