@@ -3,7 +3,7 @@ import argparse
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from .core import init_db, report, markdown, Article, Membership, Snapshot
+from .core import init_db, report, markdown, Article, Membership, Snapshot, article_label
 from .live_probe import svg_chart
 
 def export(db_path, output, kind="daily", now=None):
@@ -29,7 +29,7 @@ def export(db_path, output, kind="daily", now=None):
                 cutoff = datetime.fromisoformat(end.captured) - timedelta(days=7)
                 eligible = [p for p in points if datetime.fromisoformat(p.captured) <= cutoff]
                 start = eligible[-1] if eligible else (points[0] if kind == "final" else None)
-                series.append({"title": articles[aid].title, "url": articles[aid].url,
+                series.append({"title": articles[aid].title, "url": articles[aid].url, "author": articles[aid].author,
                                "likes": end.likes, "stocks": end.stocks,
                                "observed_from": start.captured if start else None,
                                "observed_to": end.captured,
@@ -48,8 +48,11 @@ def export(db_path, output, kind="daily", now=None):
     if not data["calendars"]:
         raise RuntimeError("No observed articles; refuse empty report")
     data["kind"] = kind
+    coverage_path = Path(db_path).with_name("coverage.json")
+    coverage = json.loads(coverage_path.read_text("utf-8")) if coverage_path.exists() else {}
+    data["coverage"] = coverage
     (target/"report.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    body = markdown(data)
+    body = markdown(data,coverage=coverage)
     for i,(name,section) in enumerate(data["calendars"].items(),1):
         (target/f"calendar-{i}.svg").write_text(svg_chart(section["likes"][:15],name),encoding="utf-8")
         body += f"\n## {name} — 合計\n\nいいね {section['likes_total']} / ストック {section['stocks_total']}\n"
@@ -57,7 +60,7 @@ def export(db_path, output, kind="daily", now=None):
             body += "\n### 計測期間中の伸び\n\n"
             for a in section["period_growth"][:10]:
                 if a["likes_delta"] is not None:
-                    body += f"- [{a['title']}]({a['url']})：いいね {a['likes_delta']:+d}、ストック {a['stocks_delta']:+d}（{a['observed_from']}〜{a['observed_to']}）\n"
+                    body += f"- {article_label(a)}：いいね {a['likes_delta']:+d}、ストック {a['stocks_delta']:+d}（{a['observed_from']}〜{a['observed_to']}）\n"
             body += "\n計測開始前の増分は不明です。\n"
     (target/"summary.md").write_text(body,encoding="utf-8")
     return data

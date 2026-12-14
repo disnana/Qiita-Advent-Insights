@@ -198,7 +198,7 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
     if token:
         headers["Authorization"] = "Bearer " + token
     captured = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0).isoformat()
-    result = {"time": captured, "calendars": {}, "articles": 0}
+    result = {"time": captured, "calendars": {}, "articles": 0, "coverage": {}}
     with httpx.Client(headers=headers, timeout=25, follow_redirects=False) as client:
         with init_db(db_path) as db:
             # Discover all IDs first; don't make partial database changes if a feed fails.
@@ -207,6 +207,7 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
                 urls = set(cal.get("items", []))
                 if cal.get("calendar_url"):
                     urls |= calendar_article_urls(client, cal["calendar_url"])
+                    result["coverage"][cal["id"]] = {"status": "unverified"}
                 for feed in cal.get("feeds", []):
                     urls |= feed_urls(client, feed)
                 ids = {item_id(u) for u in urls}
@@ -235,6 +236,7 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
                 actual += 1
             result["articles"] = actual
             result["unavailable"] = unavailable
+    Path(db_path).with_name("coverage.json").write_text(json.dumps(result["coverage"], ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     return result
 
 
@@ -274,22 +276,58 @@ def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
                                key=lambda x: (-x["likes_24h"], x["url"])),
             "new": sorted(items, key=lambda x: x["published"], reverse=True),
         }
-    return {"generated_at": now.isoformat(), "calendars": out}
+    return {"generated_at": now.isoformat(), "calendars": out,
+            "unique_articles": len({m.article_id for m in memberships if m.article_id in cards})}
 
 
-def markdown(result: dict, *, descriptions: dict | None = None) -> str:
+def article_label(article: dict) -> str:
+    title = article["title"].replace("\n", " ").replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+    author = article.get("author") or ""
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", author) or author == "unknown":
+        author = urllib.parse.urlparse(article["url"]).path.split("/")[1]
+    return f"[{title}]({article['url']})（[@{author}](https://qiita.com/{author})）"
+
+
+def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict | None = None) -> str:
     descriptions = descriptions or {}
+    coverage = coverage or {}
     lines = [
         "# Qiita Advent Calendar 2026 ダイジェスト",
         "",
-        f"集計：{result['generated_at']}（UTC）",
+        f"集計：{datetime.fromisoformat(result['generated_at']).astimezone(JST):%Y/%m/%d %H:%M}（日本時間）",
         "",
         "> 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。",
         "",
         "> ランキングは取得できたQiitaの数値に基づきます。直近24時間の増分は計測開始後24時間を経過した記事のみ掲載します。AIの判定は順位に影響しません。",
     ]
+    manifest = {c["id"]: c for c in read_manifest("calendars.json")}
+    total = sum(s["total"] for s in result["calendars"].values())
+    unique = result.get("unique_articles", total)
+    lines += ["", "## 集計対象", "", f"Qiita記事：延べ **{total}件**（重複除外：{unique}件）。予約枠・外部サイト記事・取得不能記事とは異なります。"]
+    for name, section in result["calendars"].items():
+        url = manifest.get(name, {}).get("calendar_url")
+        lines.append(f"- [{name}]({url})：{section['total']}件" if url else f"- {name}：{section['total']}件")
     for name, section in result["calendars"].items():
         lines += ["", f"## {name}（{section['total']}記事）"]
+        url = manifest.get(name, {}).get("calendar_url")
+        if url:
+            lines += ["", f"[カレンダーを開く]({url})"]
+        cov = coverage.get(name, {})
+        if "reserved" in cov:
+            lines += ["", f"予約済み：{cov['reserved']}/{cov['capacity']}枠 ／ 投稿済み（外部含む）：{cov['published']}件 ／ Qiita：{cov['qiita']}件 ／ 外部：{cov['external']}件 ／ 予約済み未投稿：{cov['unpublished']}枠",
+                      "", "### 今日のカレンダー掲載記事", ""]
+            for slot in cov["today"]:
+                lines.append(f"- シリーズ{slot['series']}：[記事を読む]({slot['url']})" + (f"（@{slot['author']}）" if slot['author'] else ""))
+            if not cov["today"]:
+                lines.append("公開済み記事はありません。")
+            lines += ["", "### 明日の参加予定", ""]
+            for slot in cov["tomorrow"]:
+                lines.append(f"- シリーズ{slot['series']}：" + (f"[@{slot['author']}](https://qiita.com/{slot['author']})" if slot['author'] else "参加予定"))
+            if not cov["tomorrow"]:
+                lines.append("確認できた予約はありません。")
+        else:
+            lines += ["", "ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。"]
+        lines += ["", f"いいね合計：{sum(a['likes'] for a in section['likes'])} / ストック合計：{sum(a['stocks'] for a in section['likes'])}"]
         for label, key, metric in (
             ("累計いいね", "likes", "likes"),
             ("累計ストック", "stocks", "stocks"),
@@ -297,12 +335,12 @@ def markdown(result: dict, *, descriptions: dict | None = None) -> str:
         ):
             lines += ["", f"### {label}", ""]
             for n, x in enumerate(section[key][:10], 1):
-                lines.append(f"{n}. [{x['title']}]({x['url']}) — {x[metric]}")
+                lines.append(f"{n}. {article_label(x)} — {x[metric]}")
             if not section[key]:
                 lines.append("まだ計測データがありません。")
-        lines += ["", "### 新着記事", ""]
+        lines += ["", "### 最近公開されたQiita記事", ""]
         for x in section["new"][:12]:
-            lines.append(f"- [{x['title']}]({x['url']})（@{x['author']}）")
+            lines.append(f"- {article_label(x)}")
             desc = descriptions.get(x["url"])
             if desc:
                 lines.append("  - " + desc)
