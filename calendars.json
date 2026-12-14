@@ -1,0 +1,22 @@
+{
+  "calendars": [
+    {
+      "id": "個人開発・OSS・運用のリアル",
+      "feeds": [],
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/oss"
+    },
+    {
+      "id": "逆張りセキュリティ講座",
+      "feeds": [],
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/security"
+    },
+    {
+      "id": "Python",
+      "feeds": [],
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/python"
+    }
+  ]
+}
