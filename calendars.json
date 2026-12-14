@@ -7,9 +7,10 @@
       "calendar_url": "https://qiita.com/advent-calendar/2026/oss"
     },
     {
-      "id": "今日のセキュリティニュース",
+      "id": "逆張りセキュリティ講座",
       "feeds": [],
-      "items": []
+      "items": [],
+      "calendar_url": "https://qiita.com/advent-calendar/2026/security"
     },
     {
       "id": "Python",
