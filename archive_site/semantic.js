@@ -2,11 +2,14 @@
 import sqlite3InitModule from "./vendor/index.mjs";
 let engine;
 const MODEL="Xenova/multilingual-e5-small";
-async function init(){
+let cachedQuery, cachedVector;
+async function init(progress){
+ progress({stage:'runtime'});
  const {pipeline,env}=await import("./vendor/transformers/transformers.min.js");
  env.allowLocalModels=false;
  env.backends.onnx.wasm.numThreads=1;
- const embed=await pipeline("feature-extraction",MODEL,{dtype:"q8",device:"wasm"});
+ const embed=await pipeline("feature-extraction",MODEL,{dtype:"q8",device:"wasm",progress_callback:p=>progress({stage:"model",status:p.status,file:p.file,percent:p.progress,loaded:p.loaded,total:p.total})});
+ progress({stage:"index"});
  const sqlite=await sqlite3InitModule();
  const r=await fetch("vectors.sqlite3");
  if(!r.ok)throw Error("Semantic index unavailable");
@@ -20,17 +23,25 @@ async function init(){
  db.close();
  return {embed,vectors};
 }
-export async function semantic(query,allowed){
- if(!engine)engine=init().catch(e=>{engine=undefined;throw e;});
+export async function semantic(query,allowed,progress){
+ const start=performance.now(),warm=!!engine;
+ if(!engine)engine=init(progress).catch(e=>{engine=undefined;throw e;});
  const {embed,vectors}=await engine;
- const q=(await embed("query: "+query,{pooling:"mean",normalize:true})).data;
+ const prepareMs=performance.now()-start;
+ progress({stage:"inference"});
+ const t=performance.now();
+ let reused=cachedQuery===query&&cachedVector;
+ const q=reused?cachedVector:(await embed("query: "+query,{pooling:"mean",normalize:true})).data;
+ cachedQuery=query;cachedVector=q;
+ const inferenceMs=performance.now()-t;
+ const scanStart=performance.now();
  const best=new Map();
  for(const {id,v} of vectors){
   if(!allowed.has(id)||v.length!==q.length)continue;
   let score=0;for(let i=0;i<q.length;i++)score+=q[i]*v[i];
   if(Number.isFinite(score)&&(!best.has(id)||score>best.get(id)))best.set(id,score);
  }
- return [...best].sort((a,b)=>b[1]-a[1]).map(([id])=>id);
+ return {ranked:[...best].sort((a,b)=>b[1]-a[1]),timing:{prepareMs,inferenceMs,scanMs:performance.now()-scanStart,warm,reused:!!reused}};
 }
 export function rrf(lexical,semantic){
  const scores=new Map();
