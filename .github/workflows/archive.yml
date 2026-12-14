@@ -26,6 +26,16 @@ jobs:
           python src/advent_insights/archive.py --output site
           cp archive_site/* site/
           touch site/.nojekyll
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install SQLite WASM and Markdown renderer
+        run: |
+          cd archive_site
+          npm install --ignore-scripts --no-audit --no-fund
+          mkdir -p ../site/vendor
+          cp node_modules/@sqlite.org/sqlite-wasm/sqlite-wasm/jswasm/sqlite3.{mjs,wasm} ../site/vendor/ || cp node_modules/@sqlite.org/sqlite-wasm/dist/sqlite3.{mjs,wasm} ../site/vendor/
+          cp node_modules/markdown-it/dist/markdown-it.min.js ../site/vendor/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

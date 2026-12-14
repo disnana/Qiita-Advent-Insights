@@ -1,38 +1,42 @@
 "use strict";
 const $=id=>document.getElementById(id);
-const normalize=s=>String(s).normalize("NFKC").toLocaleLowerCase("ja");
-let articles=[];
-function route(){
+const worker=new Worker("./worker.js",{type:"module"});
+const pending=new Map();let serial=0,revision=0,offset=0;
+worker.onmessage=({data:m})=>{const p=pending.get(m.id);if(p){pending.delete(m.id);m.error?p.reject(Error(m.error)):p.resolve(m.result);}};
+worker.onerror=()=>{for(const p of pending.values())p.reject(Error("Worker failed"));pending.clear();$("count").textContent="検索エンジンの読み込みに失敗しました。";};
+function ask(action,args={}){return new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});worker.postMessage({id,action,...args});});}
+const md=window.markdownit({html:false,linkify:true});
+md.disable("image"); // Do not load third-party tracking images automatically.
+function meta(a){return a.created_at.slice(0,10)+" · "+JSON.parse(a.tags).join(" / ")+" · いいね "+a.likes_count;}
+async function route(){
  const id=location.hash.slice(1);
- const a=articles.find(x=>x.id===id);
- $("listing").hidden=!!a;
- $("reader").hidden=!a;
- if(!a)return;
- $("title").textContent=a.title;
- $("meta").textContent=a.created_at.slice(0,10)+" · "+a.tags.join(" / ");
- $("original").href=a.url;
- $("body").textContent=a.body;
+ if(!/^[0-9a-f]{20}$/.test(id)){$("listing").hidden=false;$("reader").hidden=true;return;}
+ const a=await ask("read",{article:id});
+ if(location.hash.slice(1)!==id||!a)return;
+ $("listing").hidden=true;$("reader").hidden=false;
+ $("title").textContent=a.title;$("meta").textContent=meta(a);$("original").href=a.url;
+ $("body").innerHTML=md.render(a.body);
 }
-function render(){
- const terms=normalize($("query").value).trim().split(/\s+/).filter(Boolean);
- const tag=$("tags").value;
- const rows=articles.filter(a=>(!tag||a.tags.includes(tag))&&terms.every(t=>a.search.includes(t)));
- $("count").textContent=rows.length+" 件";
- $("results").replaceChildren();
- for(const a of rows){
-  const row=document.createElement("div");row.className="entry";
-  const link=document.createElement("a");link.href="#"+a.id;link.textContent=a.title;
-  const meta=document.createElement("div");meta.className="meta";meta.textContent=a.created_at.slice(0,10)+" · "+a.tags.join(" / ")+" · いいね "+a.likes_count;
-  row.append(link,meta);$("results").append(row);
+async function render(){
+ const current=++revision;
+ try{
+ const r=await ask("search",{query:$("query").value,tag:$("tags").value,sort:$("sort").value,offset});
+ if(current!==revision)return;
+ $("count").textContent=r.total+" 件";$("results").replaceChildren();
+ for(const a of r.items){
+ const row=document.createElement("div");row.className="entry";
+ const link=document.createElement("a");link.href="#"+a.id;link.textContent=a.title;
+ const m=document.createElement("div");m.className="meta";m.textContent=meta(a);row.append(link,m);$("results").append(row);
  }
+ $("prev").disabled=offset===0;$("next").disabled=offset+50>=r.total;
+ }catch(e){$("count").textContent="検索できませんでした。";}
 }
-fetch("articles.json").then(r=>{if(!r.ok)throw Error("load");return r.json()}).then(data=>{
- articles=data.articles.sort((a,b)=>b.created_at.localeCompare(a.created_at));
- for(const a of articles)a.search=normalize([a.title,a.body,a.tags.join(" ")].join("\n"));
+ask("init").then(data=>{
  $("profile").href="https://qiita.com/"+encodeURIComponent(data.owner);
- for(const tag of [...new Set(articles.flatMap(a=>a.tags))].sort()){
-  const option=document.createElement("option");option.value=tag;option.textContent=tag;$("tags").append(option);
- }
- $("query").addEventListener("input",render);$("tags").addEventListener("change",render);
- window.addEventListener("hashchange",route);render();route();
-}).catch(()=>{$("count").textContent="記事データを読み込めませんでした。"});
+ for(const tag of data.tags){const o=document.createElement("option");o.value=tag;o.textContent=tag;$("tags").append(o);}
+ let timer;
+ for(const id of ["query","tags","sort"])$(id).addEventListener(id==="query"?"input":"change",()=>{offset=0;clearTimeout(timer);timer=setTimeout(render,150);});
+ $("prev").onclick=()=>{offset=Math.max(0,offset-50);render();};
+ $("next").onclick=()=>{offset+=50;render();};
+ window.addEventListener("hashchange",()=>route().catch(()=>{}));render();route().catch(()=>{});
+}).catch(()=>{$("count").textContent="SQLiteデータベースを読み込めませんでした。";});

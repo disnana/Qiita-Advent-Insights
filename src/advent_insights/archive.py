@@ -68,14 +68,15 @@ def build(output,owner,records):
     tmp.unlink(missing_ok=True)
     with sqlite3.connect(tmp) as conn:
         conn.execute("CREATE TABLE articles(id TEXT PRIMARY KEY,title TEXT NOT NULL,body TEXT NOT NULL,url TEXT NOT NULL,created_at TEXT NOT NULL,updated_at TEXT NOT NULL,likes_count INTEGER NOT NULL,tags TEXT NOT NULL)")
+        conn.execute("CREATE TABLE metadata(owner TEXT NOT NULL)")
+        conn.execute("INSERT INTO metadata VALUES(?)",(owner,))
         conn.execute("CREATE VIRTUAL TABLE search USING fts5(id UNINDEXED,title,body,tags,tokenize='trigram')")
         for r in records:
-            tags=" ".join(r["tags"])
+            tags=json.dumps(r["tags"],ensure_ascii=False)
             conn.execute("INSERT INTO articles VALUES(?,?,?,?,?,?,?,?)",(r["id"],r["title"],r["body"],r["url"],r["created_at"],r["updated_at"],r["likes_count"],tags))
             conn.execute("INSERT INTO search VALUES(?,?,?,?)",(r["id"],r["title"],r["body"],tags))
     tmp.replace(db)
-    # JSON supports browser search without any remote JavaScript dependency.
-    (target/"articles.json").write_text(json.dumps({"owner":owner,"articles":records},ensure_ascii=False),encoding="utf-8")
+    (target/"articles.json").unlink(missing_ok=True)
 
 def main():
     p=argparse.ArgumentParser()
