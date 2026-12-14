@@ -4,11 +4,13 @@ tags:
   - Qiita
   - AdventCalendar
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-14T20:10:35+09:00'
+id: 287caaf7a1008d87b45c
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 # Qiita Advent Calendar 2026 ダイジェスト
