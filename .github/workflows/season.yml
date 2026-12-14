@@ -64,7 +64,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data reports
-          if [ -d public ]; then git add public; fi
+          for file in public/advent-insights.md public/advent-weekly.md public/advent-final.md; do if [ -f "$file" ]; then git add "$file"; fi; done
           if ! git diff --cached --quiet; then git commit -m "data: refresh Advent reports"; git push; fi
       - name: Check publication
         id: publish
@@ -89,7 +89,7 @@ jobs:
           elif [ "$kind" = final ]; then mv data/pending-publication.json data/final-complete.json
           else rm data/pending-publication.json
           fi
-          git add data public
+          git add data "public/$article.md"
           git commit -m "data: record successful Qiita publication"
           git push
           if [ "$kind" = final ]; then gh workflow disable season.yml; fi
