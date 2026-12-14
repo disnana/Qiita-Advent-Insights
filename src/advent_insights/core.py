@@ -1,0 +1,277 @@
+"""Collection, persistence and deterministic rankings.
+
+This module never publishes to Qiita. External calls are only made for explicitly
+configured feed URLs and verified qiita.com item IDs.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import time
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import httpx
+from nyansqlite import Indexed, NyanSQLite
+from pydantic import BaseModel, Field
+
+JST = timezone(timedelta(hours=9))
+ITEM = re.compile(r"^[0-9a-f]{20}$")
+API = "https://qiita.com/api/v2"
+
+
+class Article(BaseModel):
+    id: int
+    qiita_id: Indexed[str]
+    title: str
+    url: str
+    author: str
+    published: str
+    updated: str
+    likes: int = Field(ge=0)
+    stocks: int = Field(ge=0)
+    body_hash: str = ""
+
+
+class Membership(BaseModel):
+    id: int
+    article_id: Indexed[int]
+    calendar: Indexed[str]
+
+
+class Snapshot(BaseModel):
+    id: int
+    article_id: Indexed[int]
+    captured: Indexed[str]
+    likes: int = Field(ge=0)
+    stocks: int = Field(ge=0)
+
+
+class Introduction(BaseModel):
+    id: int
+    article_id: Indexed[int]
+    summary: str
+    highlight: str
+    audience: str
+    source_hash: str
+    locked: bool = False
+    status: str = "approved"
+    review: str = ""
+
+
+def stable_id(value: str) -> int:
+    # Positive 63-bit key, deterministic across Actions runs.
+    return int.from_bytes(hashlib.sha256(value.encode()).digest()[:8], "big") >> 1
+
+
+def item_id(url: str) -> str | None:
+    p = urllib.parse.urlparse(url)
+    if p.scheme != "https" or p.hostname != "qiita.com":
+        return None
+    m = re.fullmatch(r"/[^/]+/items/([0-9a-f]{20})/?", p.path)
+    return m.group(1) if m else None
+
+
+def init_db(path: str) -> NyanSQLite:
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    db = NyanSQLite(path)
+    for model in (Article, Membership, Snapshot, Introduction):
+        db.register(model)
+    return db
+
+
+def read_manifest(path: str) -> list[dict]:
+    obj = json.loads(Path(path).read_text(encoding="utf-8"))
+    calendars = obj.get("calendars", [])
+    if not isinstance(calendars, list):
+        raise ValueError("calendars must be a list")
+    seen = set()
+    for c in calendars:
+        if not c.get("id") or c["id"] in seen:
+            raise ValueError("calendar id missing or duplicated")
+        seen.add(c["id"])
+        if not isinstance(c.get("feeds", []), list) or not isinstance(c.get("items", []), list):
+            raise ValueError("feeds and items must be lists")
+    return calendars
+
+
+def feed_urls(client: httpx.Client, url: str) -> set[str]:
+    """Only consume explicitly configured Atom/RSS feeds; no guessed endpoints."""
+    p = urllib.parse.urlparse(url)
+    if p.scheme != "https" or p.hostname not in {"qiita.com", "www.qiita.com"}:
+        raise ValueError(f"unapproved feed host: {url}")
+    response = client.get(url)
+    response.raise_for_status()
+    root = ET.fromstring(response.content)
+    result = set()
+    for element in root.iter():
+        if element.tag.endswith("}link") or element.tag == "link":
+            href = element.attrib.get("href") or (element.text or "").strip()
+            if item_id(href):
+                result.add(href)
+    return result
+
+
+def qiita_get(client: httpx.Client, qid: str) -> dict:
+    if not ITEM.fullmatch(qid):
+        raise ValueError("invalid Qiita id")
+    for attempt in range(5):
+        response = client.get(f"{API}/items/{qid}")
+        if response.status_code in (429, 500, 502, 503, 504):
+            wait = min(60, 2**attempt)
+            reset = response.headers.get("Retry-After")
+            if reset and reset.isdigit():
+                wait = min(120, int(reset))
+            if attempt == 4:
+                response.raise_for_status()
+            time.sleep(wait)
+            continue
+        response.raise_for_status()
+        return response.json()
+    raise RuntimeError("exhausted retries")
+
+
+def save_article(db: NyanSQLite, data: dict, calendar: str, captured: str) -> None:
+    qid = data["id"]
+    if not ITEM.fullmatch(qid):
+        raise ValueError("invalid id from API")
+    aid = stable_id(qid)
+    body = data.get("body") or ""
+    article = Article(
+        id=aid, qiita_id=qid, title=data["title"],
+        url=data["url"], author=(data.get("user") or {}).get("id", "unknown"),
+        published=data["created_at"], updated=data["updated_at"],
+        likes=data.get("likes_count", 0), stocks=data.get("stocks_count", 0),
+        body_hash=hashlib.sha256(body.encode()).hexdigest(),
+    )
+    if db.get(Article, id=aid):
+        db.update(Article, where={"id": aid}, **article.model_dump(exclude={"id"}))
+    else:
+        db.insert(article)
+    mid = stable_id(calendar + ":" + qid)
+    if not db.get(Membership, id=mid):
+        db.insert(Membership(id=mid, article_id=aid, calendar=calendar))
+    sid = stable_id(qid + ":" + captured)
+    if not db.get(Snapshot, id=sid):
+        db.insert(Snapshot(id=sid, article_id=aid, captured=captured,
+                           likes=article.likes, stocks=article.stocks))
+
+
+def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
+    calendars = read_manifest(manifest)
+    headers = {"User-Agent": "Qiita-Advent-Insights/0.1"}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    captured = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0).isoformat()
+    result = {"time": captured, "calendars": {}, "articles": 0}
+    with httpx.Client(headers=headers, timeout=25, follow_redirects=False) as client:
+        with init_db(db_path) as db:
+            # Discover all IDs first; don't make partial database changes if a feed fails.
+            mapping: dict[str, set[str]] = {}
+            for cal in calendars:
+                urls = set(cal.get("items", []))
+                for feed in cal.get("feeds", []):
+                    urls |= feed_urls(client, feed)
+                ids = {item_id(u) for u in urls}
+                if None in ids:
+                    raise ValueError(f"invalid item URL in {cal['id']}")
+                mapping[cal["id"]] = ids
+                result["calendars"][cal["id"]] = len(ids)
+            unique = sorted(set().union(*mapping.values())) if mapping else []
+            if len(unique) > 800:
+                raise RuntimeError("over 800 article requests; refusing hourly sweep")
+            for qid in unique:
+                data = qiita_get(client, qid)
+                for cal, ids in mapping.items():
+                    if qid in ids:
+                        save_article(db, data, cal, captured)
+            result["articles"] = len(unique)
+    return result
+
+
+def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
+    now = now or datetime.now(timezone.utc)
+    cutoff = (now - timedelta(hours=24)).isoformat()
+    articles = {x.id: x for x in db.query(Article)}
+    memberships = list(db.query(Membership))
+    history: dict[int, list[Snapshot]] = {}
+    # Model-by-model streaming; a single stream has a consistent read snapshot.
+    with db.stream_query(Snapshot, page_size=128) as rows:
+        for row in rows:
+            history.setdefault(row.article_id, []).append(row)
+    cards = {}
+    for aid, article in articles.items():
+        points = sorted(history.get(aid, []), key=lambda r: r.captured)
+        prior = [p for p in points if p.captured <= cutoff]
+        current = points[-1] if points else None
+        earlier = prior[-1] if prior else None
+        cards[aid] = {
+            "title": article.title, "url": article.url, "author": article.author,
+            "published": article.published, "likes": current.likes if current else article.likes,
+            "stocks": current.stocks if current else article.stocks,
+            # Null is NOT zero: historic values before first observation are unknown.
+            "likes_24h": max(0, current.likes - earlier.likes) if current and earlier else None,
+            "stocks_24h": max(0, current.stocks - earlier.stocks) if current and earlier else None,
+        }
+    out = {}
+    for cal in sorted({m.calendar for m in memberships}):
+        ids = {m.article_id for m in memberships if m.calendar == cal}
+        items = [cards[i] for i in ids if i in cards]
+        out[cal] = {
+            "total": len(items),
+            "likes": sorted(items, key=lambda x: (-x["likes"], x["url"])),
+            "stocks": sorted(items, key=lambda x: (-x["stocks"], x["url"])),
+            "trending": sorted((x for x in items if x["likes_24h"] is not None),
+                               key=lambda x: (-x["likes_24h"], x["url"])),
+            "new": sorted(items, key=lambda x: x["published"], reverse=True),
+        }
+    return {"generated_at": now.isoformat(), "calendars": out}
+
+
+def markdown(result: dict, *, descriptions: dict | None = None) -> str:
+    descriptions = descriptions or {}
+    lines = [
+        "# Qiita Advent Calendar 2026 ダイジェスト",
+        "",
+        f"集計：{result['generated_at']}（UTC）",
+        "",
+        "> 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。",
+        "",
+        "> ランキングは取得できたQiitaの数値に基づきます。直近24時間の増分は計測開始後24時間を経過した記事のみ掲載します。AIの判定は順位に影響しません。",
+    ]
+    for name, section in result["calendars"].items():
+        lines += ["", f"## {name}（{section['total']}記事）"]
+        for label, key, metric in (
+            ("累計いいね", "likes", "likes"),
+            ("累計ストック", "stocks", "stocks"),
+            ("急上昇：直近24時間", "trending", "likes_24h"),
+        ):
+            lines += ["", f"### {label}", ""]
+            for n, x in enumerate(section[key][:10], 1):
+                lines.append(f"{n}. [{x['title']}]({x['url']}) — {x[metric]}")
+            if not section[key]:
+                lines.append("まだ計測データがありません。")
+        lines += ["", "### 新着記事", ""]
+        for x in section["new"][:12]:
+            lines.append(f"- [{x['title']}]({x['url']})（@{x['author']}）")
+            desc = descriptions.get(x["url"])
+            if desc:
+                lines.append("  - " + desc)
+    return "\n".join(lines) + "\n"
+
+
+def write_report(db_path: str, output: str, *, intro_path: str = "") -> bool:
+    with init_db(db_path) as db:
+        result = report(db)
+    desc = json.loads(Path(intro_path).read_text(encoding="utf-8")) if intro_path and Path(intro_path).exists() else {}
+    content = markdown(result, descriptions=desc)
+    path = Path(output)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_text(encoding="utf-8") == content:
+        return False
+    path.write_text(content, encoding="utf-8")
+    return True

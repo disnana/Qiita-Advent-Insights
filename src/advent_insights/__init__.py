@@ -1,0 +1,1 @@
+"""Qiita Advent Insights."""
