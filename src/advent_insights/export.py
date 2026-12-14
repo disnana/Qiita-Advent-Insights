@@ -49,7 +49,11 @@ def export(db_path, output, kind="daily", now=None):
         raise RuntimeError("No observed articles; refuse empty report")
     data["kind"] = kind
     (target/"report.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    body = markdown(data)
+    coverage_path = Path(db_path).with_name("coverage.json")
+    coverage = json.loads(coverage_path.read_text("utf-8")) if coverage_path.exists() else {}
+    data["coverage"] = coverage
+    (target/"report.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    body = markdown(data,coverage=coverage)
     for i,(name,section) in enumerate(data["calendars"].items(),1):
         (target/f"calendar-{i}.svg").write_text(svg_chart(section["likes"][:15],name),encoding="utf-8")
         body += f"\n## {name} — 合計\n\nいいね {section['likes_total']} / ストック {section['stocks_total']}\n"

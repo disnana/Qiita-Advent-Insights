@@ -198,7 +198,7 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
     if token:
         headers["Authorization"] = "Bearer " + token
     captured = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0).isoformat()
-    result = {"time": captured, "calendars": {}, "articles": 0}
+    result = {"time": captured, "calendars": {}, "articles": 0, "coverage": {}}
     with httpx.Client(headers=headers, timeout=25, follow_redirects=False) as client:
         with init_db(db_path) as db:
             # Discover all IDs first; don't make partial database changes if a feed fails.
@@ -206,7 +206,17 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
             for cal in calendars:
                 urls = set(cal.get("items", []))
                 if cal.get("calendar_url"):
-                    urls |= calendar_article_urls(client, cal["calendar_url"])
+                    from .slots import parse_slots, summarize
+                    page = client.get(cal["calendar_url"])
+                    page.raise_for_status()
+                    try:
+                        slots = parse_slots(page.text, cal["calendar_url"])
+                    except ValueError:
+                        result["coverage"][cal["id"]] = {"status": "unverified"}
+                        urls |= calendar_article_urls(client, cal["calendar_url"])
+                    else:
+                        result["coverage"][cal["id"]] = summarize(slots)
+                        urls |= {s["url"] for s in slots if s["url"] and item_id(s["url"])}
                 for feed in cal.get("feeds", []):
                     urls |= feed_urls(client, feed)
                 ids = {item_id(u) for u in urls}
@@ -235,6 +245,7 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
                 actual += 1
             result["articles"] = actual
             result["unavailable"] = unavailable
+    Path(db_path).with_name("coverage.json").write_text(json.dumps(result["coverage"], ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     return result
 
 
@@ -286,8 +297,9 @@ def article_label(article: dict) -> str:
     return f"[{title}]({article['url']})（[@{author}](https://qiita.com/{author})）"
 
 
-def markdown(result: dict, *, descriptions: dict | None = None) -> str:
+def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict | None = None) -> str:
     descriptions = descriptions or {}
+    coverage = coverage or {}
     lines = [
         "# Qiita Advent Calendar 2026 ダイジェスト",
         "",
@@ -309,6 +321,21 @@ def markdown(result: dict, *, descriptions: dict | None = None) -> str:
         url = manifest.get(name, {}).get("calendar_url")
         if url:
             lines += ["", f"[カレンダーを開く]({url})"]
+        cov = coverage.get(name, {})
+        if "reserved" in cov:
+            lines += ["", f"予約済み：{cov['reserved']}/{cov['capacity']}枠 ／ 投稿済み（外部含む）：{cov['published']}件 ／ Qiita：{cov['qiita']}件 ／ 外部：{cov['external']}件 ／ 予約済み未投稿：{cov['unpublished']}枠",
+                      "", "### 今日のカレンダー掲載記事", ""]
+            for slot in cov["today"]:
+                lines.append(f"- シリーズ{slot['series']}：[記事を読む]({slot['url']})" + (f"（@{slot['author']}）" if slot['author'] else ""))
+            if not cov["today"]:
+                lines.append("公開済み記事はありません。")
+            lines += ["", "### 明日の参加予定", ""]
+            for slot in cov["tomorrow"]:
+                lines.append(f"- シリーズ{slot['series']}：" + (f"[@{slot['author']}](https://qiita.com/{slot['author']})" if slot['author'] else "参加予定"))
+            if not cov["tomorrow"]:
+                lines.append("確認できた予約はありません。")
+        else:
+            lines += ["", "予約枠・外部記事・日別予定は取得形式を確認中です。ランキングはQiita記事のみを対象にします。"]
         lines += ["", f"いいね合計：{sum(a['likes'] for a in section['likes'])} / ストック合計：{sum(a['stocks'] for a in section['likes'])}"]
         for label, key, metric in (
             ("累計いいね", "likes", "likes"),
