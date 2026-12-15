@@ -1,10 +1,17 @@
 name: Advent Calendar 2026
 on:
   schedule:
-    - cron: "0 * * * *"
+    # Keep hourly collection away from the congested start of the hour.
+    # The four report slots also collect, so no duplicate hourly run is needed.
+    - cron: "7 0-2,4-6,8-12,14-21,23 * * *"
+    - cron: "7 13,22 * * *"
     - cron: "10 3 * * *"
     - cron: "30 7 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/season.yml
 permissions:
   contents: write
   actions: write
@@ -36,13 +43,12 @@ jobs:
             exit 0
           fi
           if [ -z "$QIITA_TOKEN" ]; then
-            echo 'active=false' >> "$GITHUB_OUTPUT"
-            exit 0
+            echo "::error::QIITA_TOKEN is missing; collection cannot run."
+            exit 1
           fi
           echo 'active=true' >> "$GITHUB_OUTPUT"
-          hour=$(TZ=Asia/Tokyo date +%H)
           day=$(TZ=Asia/Tokyo date +%F)
-          if [[ "$EVENT" == workflow_dispatch || "$SCHEDULE" != "0 * * * *" || "$hour" == 07 || "$hour" == 22 || "$day" > 2026-12-25 ]]; then
+          if [[ "$EVENT" != schedule || "$SCHEDULE" != "7 0-2,4-6,8-12,14-21,23 * * *" || "$day" > 2026-12-25 ]]; then
             echo 'mode=render' >> "$GITHUB_OUTPUT"
           else
             echo 'mode=collect' >> "$GITHUB_OUTPUT"
