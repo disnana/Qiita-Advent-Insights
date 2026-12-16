@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/16 12:07（日本時間）
+集計：2026/12/16 15:32（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -19,7 +19,7 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：79 / ストック合計：50
+いいね合計：80 / ストック合計：51
 
 ### 累計いいね
 
@@ -81,7 +81,7 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：35 / ストック合計：27
+いいね合計：36 / ストック合計：26
 
 ### 累計いいね
 
@@ -89,20 +89,20 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 2. [Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策](https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf)（[@tgc_stack_log](https://qiita.com/tgc_stack_log)） — 3
 3. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 3
 4. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 2
-5. [個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI](https://qiita.com/heki-dm/items/eba19ee8af362a609e0d)（[@heki-dm](https://qiita.com/heki-dm)） — 2
-6. [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)） — 2
-7. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 2
-8. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 1
-9. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 1
-10. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 1
+5. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 2
+6. [個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI](https://qiita.com/heki-dm/items/eba19ee8af362a609e0d)（[@heki-dm](https://qiita.com/heki-dm)） — 2
+7. [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)） — 2
+8. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 2
+9. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 1
+10. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 1
 
 ### 累計ストック
 
 1. [GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話](https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a)（[@shu15511551](https://qiita.com/shu15511551)） — 3
-2. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 3
-3. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 3
-4. [メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】](https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d)（[@SeikiTakahashi_ZoNdarg](https://qiita.com/SeikiTakahashi_ZoNdarg)） — 2
-5. [「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図](https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8)（[@shu15511551](https://qiita.com/shu15511551)） — 2
+2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 3
+3. [メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】](https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d)（[@SeikiTakahashi_ZoNdarg](https://qiita.com/SeikiTakahashi_ZoNdarg)） — 2
+4. [「GASターボ・エンジン」新たな構想がひらめいた夜の話 ── GASを0.28秒で動かし、0.01秒で試し撃ちする設計図](https://qiita.com/shu15511551/items/3d9327dd74f1a59184c8)（[@shu15511551](https://qiita.com/shu15511551)） — 2
+5. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 2
 6. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 1
 7. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 1
 8. [テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話](https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083)（[@SilkHat4177](https://qiita.com/SilkHat4177)） — 1
@@ -143,11 +143,11 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：217 / ストック合計：182
+いいね合計：219 / ストック合計：182
 
 ### 累計いいね
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 135
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 137
 2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 21
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 4. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 6
@@ -173,7 +173,7 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 2
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 4
 2. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 1
 3. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction](https://qiita.com/jri_narita/items/f4cdd39e127615a96d50)（[@jri_narita](https://qiita.com/jri_narita)） — 1
 4. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
@@ -201,12 +201,12 @@ Qiita記事：延べ **159件**（重複除外：159件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 79 / ストック 50
+いいね 80 / ストック 51
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 35 / ストック 27
+いいね 36 / ストック 26
 
 ## 逆張りセキュリティ講座 — 合計
 
-いいね 217 / ストック 182
+いいね 219 / ストック 182
