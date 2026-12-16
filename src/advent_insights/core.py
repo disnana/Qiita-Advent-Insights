@@ -23,6 +23,7 @@ from pydantic import BaseModel, Field
 JST = timezone(timedelta(hours=9))
 ITEM = re.compile(r"^[0-9a-f]{20}$")
 API = "https://qiita.com/api/v2"
+RECENT_ARTICLE_LIMIT = 12
 
 
 class Article(BaseModel):
@@ -240,6 +241,19 @@ def collect(manifest: str, db_path: str, *, token: str = "") -> dict:
     return result
 
 
+def calendar_article_ids(memberships: list[Membership]) -> dict[str, set[int]]:
+    grouped: dict[str, set[int]] = {}
+    for membership in memberships:
+        grouped.setdefault(membership.calendar, set()).add(membership.article_id)
+    return dict(sorted(grouped.items()))
+
+
+def recent_article_ids(articles: dict[int, Article], ids: set[int]) -> list[int]:
+    # Stable tie-break for articles with identical publication timestamps.
+    return sorted(ids & articles.keys(),
+                  key=lambda aid: (articles[aid].published, aid), reverse=True)
+
+
 def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     cutoff = (now - timedelta(hours=24)).isoformat()
@@ -265,8 +279,7 @@ def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
             "stocks_24h": max(0, current.stocks - earlier.stocks) if current and earlier else None,
         }
     out = {}
-    for cal in sorted({m.calendar for m in memberships}):
-        ids = {m.article_id for m in memberships if m.calendar == cal}
+    for cal, ids in calendar_article_ids(memberships).items():
         items = [cards[i] for i in ids if i in cards]
         out[cal] = {
             "total": len(items),
@@ -274,7 +287,7 @@ def report(db: NyanSQLite, *, now: datetime | None = None) -> dict:
             "stocks": sorted(items, key=lambda x: (-x["stocks"], x["url"])),
             "trending": sorted((x for x in items if x["likes_24h"] is not None),
                                key=lambda x: (-x["likes_24h"], x["url"])),
-            "new": sorted(items, key=lambda x: x["published"], reverse=True),
+            "new": [cards[aid] for aid in recent_article_ids(articles, ids)],
         }
     return {"generated_at": now.isoformat(), "calendars": out,
             "unique_articles": len({m.article_id for m in memberships if m.article_id in cards})}
@@ -339,7 +352,7 @@ def markdown(result: dict, *, descriptions: dict | None = None, coverage: dict |
             if not section[key]:
                 lines.append("まだ計測データがありません。")
         lines += ["", "### 最近公開されたQiita記事", ""]
-        for x in section["new"][:12]:
+        for x in section["new"][:RECENT_ARTICLE_LIMIT]:
             lines.append(f"- {article_label(x)}")
             desc = descriptions.get(x["url"])
             if desc:

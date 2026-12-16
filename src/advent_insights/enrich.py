@@ -9,12 +9,16 @@ import argparse
 import json
 import os
 import time
+from itertools import zip_longest
 from pathlib import Path
 
 import httpx
 
 from .ai import generate
-from .core import Article, Introduction, init_db, qiita_get
+from .core import (
+    RECENT_ARTICLE_LIMIT, Article, Introduction, Membership,
+    calendar_article_ids, init_db, qiita_get, recent_article_ids,
+)
 
 
 def enrich(db_path: str, *, overrides_path: str = "data/overrides.json", max_articles: int = 10) -> dict:
@@ -31,8 +35,17 @@ def enrich(db_path: str, *, overrides_path: str = "data/overrides.json", max_art
     if os.environ.get("QIITA_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["QIITA_TOKEN"]
     with httpx.Client(headers=headers, timeout=35) as client, init_db(db_path) as db:
-        for article in db.query(Article, order_by="published"):
-            if db.get(Introduction, id=article.id) or article.url in manual:
+        articles = {article.id: article for article in db.query(Article)}
+        grouped = calendar_article_ids(list(db.query(Membership)))
+        displayed = [recent_article_ids(articles, ids)[:RECENT_ARTICLE_LIMIT]
+                     for ids in grouped.values()]
+        handled = {intro.article_id for intro in db.query(Introduction)}
+        # Walk the newest slot in each calendar first. A shared article costs one call.
+        queue = dict.fromkeys(aid for row in zip_longest(*displayed)
+                              for aid in row if aid is not None)
+        for aid in queue:
+            article = articles[aid]
+            if aid in handled or article.url in manual:
                 continue
             if result["processed"] >= max_articles:
                 break
