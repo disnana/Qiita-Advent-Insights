@@ -10,7 +10,8 @@ from advent_insights import ai
     "本記事では機能を紹介します。", "機能の使い方を紹介します。",
     "項目を変えた。次も変えた。さらに変えた。", "途中で\n改行した。",
     "長" * ai.INTRO_MAX_CHARS + "。", "記事タイトル。", ["別形式。"],
-    "衝撃の結果が待っている。", "記事タイトル。気になる。",
+    "衝撃の結果が待っている。", "記事タイトル。気になる。", "記事タイトル",
+    "機能の使い方を紹介する。", "記事タイトル? 別の話。",
     "[リンク](https://example.com)を参照した。",
 ])
 def test_teaser_rejects_bad_shape(bad):
@@ -23,7 +24,10 @@ def test_generate_checks_only_final_visible_text(monkeypatch):
     reviews = []
 
     def complete(**kwargs):
-        assert "書店で本を手に取ってもらう" in kwargs["messages"][0]["content"]
+        prompt = kwargs["messages"][0]["content"]
+        assert "タイトルからもうわかる事柄は言い直さない" in prompt
+        assert "読むと何がわかるか" in prompt
+        assert "質問形、二文構成、結びの決まり文句を使い回さない" in prompt
         value = json.dumps({"teaser": next(response_texts)})
         return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=value))])
 
@@ -43,3 +47,11 @@ def test_generate_checks_only_final_visible_text(monkeypatch):
         "summary": teaser, "highlight": "", "audience": "",
     }
     assert reviews == [("原文", {"teaser": teaser})]
+
+
+@pytest.mark.parametrize("copy", [
+    "『一万千』と『一万一千』を分ける、桁ごとの「一」の扱い",
+    "Python 3.13に上げたら、音声処理の結果まで変わる？ 7通りの処理で出力を比べた。",
+])
+def test_teaser_accepts_different_editorial_shapes(copy):
+    assert ai._teaser(copy, "記事タイトル") == copy
