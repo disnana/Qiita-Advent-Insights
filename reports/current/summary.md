@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/16 21:14（日本時間）
+集計：2026/12/16 23:16（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,9 +8,9 @@
 
 ## 集計対象
 
-Qiita記事：延べ **161件**（重複除外：161件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+Qiita記事：延べ **162件**（重複除外：162件）。予約枠・外部サイト記事・取得不能記事とは異なります。
 - [Python](https://qiita.com/advent-calendar/2026/python)：58件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：71件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：72件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：32件
 
 ## Python（58記事）
@@ -75,7 +75,7 @@ Qiita記事：延べ **161件**（重複除外：161件）。予約枠・外部�
 - [X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】](https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122)（[@kassemmuriel](https://qiita.com/kassemmuriel)）
 - [Pythonのライブラリ作る](https://qiita.com/tynkou/items/7e55e2a949304d644272)（[@tynkou](https://qiita.com/tynkou)）
 
-## 個人開発・OSS・運用のリアル（71記事）
+## 個人開発・OSS・運用のリアル（72記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -124,6 +124,7 @@ Qiita記事：延べ **161件**（重複除外：161件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界](https://qiita.com/ronniehey/items/ba596214adf7a1a7ecf9)（[@ronniehey](https://qiita.com/ronniehey)）
 - [外部ライブラリなしで、複利シミュレーションのSVG折れ線グラフ＋ホバーTooltipを実装した話](https://qiita.com/keisanmaster/items/b315e9d1ee8d65536a86)（[@keisanmaster](https://qiita.com/keisanmaster)）
 - [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)）
 - [自分のコードを毎日チェックして、新しく見つかった弱点だけ知らせる ── secpatrol を OSS で公開しました](https://qiita.com/chooser/items/896fcd181f1ab47df25d)（[@chooser](https://qiita.com/chooser)）
@@ -135,7 +136,6 @@ Qiita記事：延べ **161件**（重複除外：161件）。予約枠・外部�
 - [個人開発を続けてきた僕が、GitHub リポジトリをアーカイブするようになった理由](https://qiita.com/minagishl/items/27b87595a257c7dd836a)（[@minagishl](https://qiita.com/minagishl)）
 - [スマホアプリをストアに出してみて気づいたこと](https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9)（[@Sin9_Ha](https://qiita.com/Sin9_Ha)）
 - [コレクション管理アプリで、何を記録するかまで決めてしまってよいのか考えた話](https://qiita.com/bbt-dev/items/0a5f8166f94029a81b04)（[@bbt-dev](https://qiita.com/bbt-dev)）
-- [14問の診断を7軸ベクトルにして16タイプに落とす個人開発メモ ― Cloud Run運用で踏んだ落とし穴つき](https://qiita.com/saka8812/items/d0c995423e45a75220bb)（[@saka8812](https://qiita.com/saka8812)）
 
 ## 逆張りセキュリティ講座（32記事）
 
