@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/16 07:59（日本時間）
+集計：2026/12/16 09:13（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：57件
+Qiita記事：延べ **158件**（重複除外：158件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：58件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：68件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：32件
 
-## Python（57記事）
+## Python（58記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：77 / ストック合計：49
+いいね合計：77 / ストック合計：50
 
 ### 累計いいね
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [新しい Mac で pydub が動かない：Python 3.13 で消えた audioop を、3.12 固定か audioop-lts で補う](https://qiita.com/xiemen_dowaki/items/152ccf5dea660b71afa0)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)）
 - [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
 - [【Python】型ヒントのすすめ【type annotation】](https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2)（[@ryojio2k](https://qiita.com/ryojio2k)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部�
 - [PythonでG20加盟国のCO₂排出量を比較・可視化してみた](https://qiita.com/tftigers/items/eafca4e60c10dd10867a)（[@tftigers](https://qiita.com/tftigers)）
 - [X（Twitter）の日付検索 since:/until: は日本時間で9時間ずれる──since_time: で正確に区切る方法【2026年12月検証】](https://qiita.com/kassemmuriel/items/710e69255bf8e20b2122)（[@kassemmuriel](https://qiita.com/kassemmuriel)）
 - [Pythonのライブラリ作る](https://qiita.com/tynkou/items/7e55e2a949304d644272)（[@tynkou](https://qiita.com/tynkou)）
-- [PythonとNext.jsで同じことが起きる前に](https://qiita.com/ryuji_kokawa_otori-eng/items/cb9ecf32964239ef823e)（[@ryuji_kokawa_otori-eng](https://qiita.com/ryuji_kokawa_otori-eng)）
 
 ## 個人開発・OSS・運用のリアル（68記事）
 
@@ -81,7 +81,7 @@ Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：30 / ストック合計：24
+いいね合計：32 / ストック合計：24
 
 ### 累計いいね
 
@@ -92,9 +92,9 @@ Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部�
 5. [個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI](https://qiita.com/heki-dm/items/eba19ee8af362a609e0d)（[@heki-dm](https://qiita.com/heki-dm)） — 2
 6. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 1
 7. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 1
-8. [Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った](https://qiita.com/Rio_se/items/9f7a625f401206501f14)（[@Rio_se](https://qiita.com/Rio_se)） — 1
-9. [AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発](https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d)（[@Tachiuo](https://qiita.com/Tachiuo)） — 1
-10. [Vitestのテスト10万件を実行せずに約1分で解析した（VitestDedup v0.11）](https://qiita.com/figueiredoluiz/items/ba558bc062c2a40b78da)（[@figueiredoluiz](https://qiita.com/figueiredoluiz)） — 1
+8. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 1
+9. [Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った](https://qiita.com/Rio_se/items/9f7a625f401206501f14)（[@Rio_se](https://qiita.com/Rio_se)） — 1
+10. [AIを切り替えるたびに仕様を説明し直さない。ObsidianとGitHubでつなぐ開発](https://qiita.com/Tachiuo/items/20cc586c63ef9752de4d)（[@Tachiuo](https://qiita.com/Tachiuo)） — 1
 
 ### 累計ストック
 
@@ -201,11 +201,11 @@ Qiita記事：延べ **157件**（重複除外：157件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 77 / ストック 49
+いいね 77 / ストック 50
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 30 / ストック 24
+いいね 32 / ストック 24
 
 ## 逆張りセキュリティ講座 — 合計
 
