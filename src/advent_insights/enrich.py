@@ -1,4 +1,4 @@
-"""Enrich unreviewed Qiita articles with verified, one-time introductions.
+"""Enrich unreviewed Qiita articles with verified introductions.
 
 Generation and Jev review happen only after required secrets are available.
 A manual override suppresses generation permanently until manually removed.
@@ -14,7 +14,7 @@ from pathlib import Path
 
 import httpx
 
-from .ai import generate
+from .ai import INTRO_REVIEW, generate
 from .core import (
     RECENT_ARTICLE_LIMIT, Article, Introduction, Membership,
     calendar_article_ids, init_db, qiita_get, recent_article_ids,
@@ -39,13 +39,21 @@ def enrich(db_path: str, *, overrides_path: str = "data/overrides.json", max_art
         grouped = calendar_article_ids(list(db.query(Membership)))
         displayed = [recent_article_ids(articles, ids)[:RECENT_ARTICLE_LIMIT]
                      for ids in grouped.values()]
-        handled = {intro.article_id for intro in db.query(Introduction)}
+        existing = {intro.article_id: intro for intro in db.query(Introduction)}
         # Walk the newest slot in each calendar first. A shared article costs one call.
         queue = dict.fromkeys(aid for row in zip_longest(*displayed)
                               for aid in row if aid is not None)
-        for aid in queue:
+        # New articles first; refresh old automatically generated blurbs with
+        # the remaining budget. Keep the old text if review fails.
+        for aid in sorted(queue, key=lambda aid: aid in existing):
             article = articles[aid]
-            if aid in handled or article.url in manual:
+            previous = existing.get(aid)
+            if article.url in manual or (
+                previous and (
+                    previous.locked or previous.status != "approved"
+                    or previous.review != "Jev Noul checks passed"
+                )
+            ):
                 continue
             if result["processed"] >= max_articles:
                 break
@@ -59,11 +67,15 @@ def enrich(db_path: str, *, overrides_path: str = "data/overrides.json", max_art
                 if intro is None:
                     result["rejected"] += 1
                     continue
-                db.insert(Introduction(id=article.id, article_id=article.id,
-                                       summary=intro["summary"], highlight=intro["highlight"],
-                                       audience=intro["audience"],
-                                       source_hash=article.body_hash, status="approved",
-                                       review="Jev Noul checks passed"))
+                fields = dict(
+                    summary=intro["summary"], highlight=intro["highlight"],
+                    audience=intro["audience"], source_hash=article.body_hash,
+                    status="approved", review=INTRO_REVIEW,
+                )
+                if previous:
+                    db.update(Introduction, where={"id": previous.id}, **fields)
+                else:
+                    db.insert(Introduction(id=article.id, article_id=article.id, **fields))
                 result["approved"] += 1
             except (ValueError, KeyError, httpx.HTTPError) as exc:
                 # Do not persist an unverified result and do not stop the whole queue.
