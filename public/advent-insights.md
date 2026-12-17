@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/17 06:42（日本時間）
+集計：2026/12/17 11:17（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -23,18 +23,18 @@ agreed_posting_campaign_term: false
 
 ## 集計対象
 
-Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：62件
+Qiita記事：延べ **171件**（重複除外：171件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：63件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：75件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：33件
 
-## Python（62記事）
+## Python（63記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：81 / ストック合計：51
+いいね合計：81 / ストック合計：52
 
 ### 累計いいね
 
@@ -64,16 +64,16 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
-2. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
-3. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
-4. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
-5. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
-6. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-7. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-8. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
-9. [Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる](https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a)（[@coolandsmartrr](https://qiita.com/coolandsmartrr)） — 0
-10. [f27: telegram bot api で 外部へメッセージ送信](https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47)（[@cxfgp](https://qiita.com/cxfgp)） — 0
+1. [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)） — 2
+2. [PyYAML の safe_load() は何が Safe なのか？](https://qiita.com/k2-gc/items/6fdc03c8e659746cb09e)（[@k2-gc](https://qiita.com/k2-gc)） — 1
+3. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
+4. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
+5. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
+6. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
+7. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
+8. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+9. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+10. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -93,6 +93,8 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 ・実例として《ボルメテウス・ホワイト・ドラゴン》の共採用カードを分析
 - [【Python】型ヒントのすすめ【type annotation】](https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2)（[@ryojio2k](https://qiita.com/ryojio2k)）
   - Pythonは動的型付け言語であり、変数や関数の型指定が不要な一方で、型の不一致によるバグが発生しやすい課題があります。Python3.5から導入された型ヒント（型アノテーション）は、変数や関数の型を明示的に記述でき、Python3.10以降でより充実した機能が利用可能です。本記事では、基本的な型ヒントの書き方から、ユーザー独自の型定義（型エイリアスやNewType）、さらに静的型チェッカーツールの活用方法までを具体例とともに解説します。型ヒントはPythonランタイム単体では効果を持たず、Pylanceやmypyなどのサードパーティツールと組み合わせて使用することが推奨されます。 Pythonの型ヒントは、動的型付けの柔軟性を維持しつつ、コードの安全性と可読性を高めるための標準機能です。型エイリアスやNewTypeを用いた独自型の定義により、ドメイン固有の意味を持つ型を表現でき、静的型チェッカーを活用することで実行前に型の不整合を検出可能です。特にVisual Studio CodeのPylance拡張はリアルタイムで型エラーを表示し、効率的な開発を支援します。
+- [MQTTのQoS 0/1/2の違いを、Pythonで書いたブローカーで比べる](https://qiita.com/k-keita/items/4465bbce6d384bd82c2a)（[@k-keita](https://qiita.com/k-keita)）
+  - 本記事では、IoT分野で広く利用される軽量メッセージングプロトコルMQTTのQoS（Quality of Service）レベル0、1、2の違いを、Pythonの標準ライブラリasyncioのみで実装したミニブローカーを用いて比較検証します。MQTTは最小2バイトの固定ヘッダと可変長整数によるバイナリパケット構造を持ち、Pub/Subモデルと柔軟なTopicワイルドカード機能を備えています。QoSレベルごとに異なるメッセージ配送保証とハンドシェイク手順を理解し、20%のパケット欠損環境下での到達率、重複率、遅延の実測結果を示すことで、実運用における適切なQoS選択の指針を提供します。 PythonのasyncioだけでMQTT 3.1.1のバイナリ仕様をゼロから実装し、パケット欠損を20%注入した環境でQoS 0/1/2の到達率・重複率・遅延を詳細に比較。QoS 1は再送による重複が発生しやすく、QoS 2は複雑な4段階ハンドシェイクで重複排除を実現するが遅延が増加することを実測で明示。これにより、センサーの定期計測や通知、制御コマンドなど用途に応じたQoS選択の根拠を示す。
 - [QUICとHTTP/2の違いをPythonで再現して、パケット欠損時の遅れを測る](https://qiita.com/k-keita/items/701c80c523352968d01e)（[@k-keita](https://qiita.com/k-keita)）
   - 本記事では、Web通信プロトコルの進化過程におけるHTTP/2とHTTP/3（QUIC）の違いを技術的に解説し、Pythonの標準ソケットライブラリを用いたミニ実装でパケット欠損時の遅延挙動を実測しています。HTTP/2はTCPの単一順序バイトストリーム上で複数ストリームを多重化するため、1パケットの欠損が全ストリームの遅延を引き起こすHead-of-Line（HoL）ブロッキング問題を抱えています。一方、HTTP/3はUDP上にQUICを実装し、ストリームごとに独立した順序制御と再送を行うことでHoLブロッキングを解消。さらにQUICはTLS 1.3を統合し、初回接続のRTT削減やネットワーク切替時の接続維持（Connection Migration）も実現しています。記事ではこれらの仕組みを図解し、PythonによるTCP多重化とQUIC型独立ストリームの動作を比較。実測結果から、パケット欠損時にQUICがTCPに比べて最大約52%の遅延短縮を達成することを示しています。加えて、実験環境や本番準拠のHTTP/3サーバー構築例も紹介し、技術理解と実践の両面からQUICの優位性を明確にしています。 ・HTTP/2のTCP多重化は1パケット欠損で全ストリームが遅延するHoLブロッキングを発生させる
 ・HTTP/3のQUICはUDP上でストリームごとに独立した順序制御を行いHoLブロッキングを解消
@@ -111,7 +113,7 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 - [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)）
   - 日本の業務現場では、Shift_JIS（正確にはWindowsのcp932）とUTF-8が混在するCSVファイルやExcelファイルを結合する際に、文字化けや先頭ゼロの消失、空行や重複行の混入といった問題が頻発しています。特にExcelでの保存や読み込み時には、社員番号などのコードが数値化されてしまうことや、CSVインジェクションによるセキュリティリスクも無視できません。本記事では、Pythonのpandasを用いてこれらの課題を解決する具体的な方法を紹介します。文字コードの自動判別、区切り文字の自動検出、空行・重複行の一括削除、先頭ゼロの保持、Excelでの文字化け防止やCSVインジェクション対策まで、実務で直面しやすいポイントを踏まえた実装例を示します。さらに、コマンドラインツールとしての利用方法や、Python未導入環境向けのGUIアプリ開発のヒントも提供し、幅広い業務ニーズに対応可能なソリューションを提案します。 Shift_JISとUTF-8が混在するCSV・Excelファイルの文字化け問題を、Pythonで文字コードと区切り文字を自動判別しながら解決。pandasのdtype=str指定で先頭ゼロを保持し、空行・重複行を一括削除。さらに、Excelでの文字化け防止にBOM付きUTF-8保存や、CSVインジェクション対策として数式開始文字に'を付加する安全処理を実装。実務での手作業を大幅に効率化するコマンドラインスクリプトと、Python未導入環境向けGUIアプリの開発ノウハウも紹介。
 - [f27: telegram bot api で 外部へメッセージ送信](https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47)（[@cxfgp](https://qiita.com/cxfgp)）
-- [PythonでG20加盟国のCO₂排出量を比較・可視化してみた](https://qiita.com/tftigers/items/eafca4e60c10dd10867a)（[@tftigers](https://qiita.com/tftigers)）
+  - 本記事では、Telegram Bot APIを用いてTelegramグループ内の投稿を外部サーバーに送信し、ログとして記録する仕組みの構築方法を解説します。従来のSlackやTwistのAPI連携と異なるTelegram特有の用語や設定、Bot作成からWebhook登録、PythonスクリプトによるPOSTデータの受信・重複排除・ログ保存までの具体的な手順を詳細に紹介。TelegramのBot APIを活用した外部連携の実装例として、実用的かつ再現性の高い内容を提供します。 TelegramのBot APIを使い、グループ内のメッセージ投稿を検知して外部PythonサーバーにPOSTし、ログに記録する仕組みを構築。Bot作成時の正規BotFatherの見分け方やプライバシー設定の無効化、Webhookの登録方法、CGIモードで動作するPythonスクリプトの設計ポイント（重複検知、レスポンス制御、ログ出力）を具体的に解説。Slackとの用語対応表も示し、Telegram特有の運用上の注意点も網羅。
 
 ## 個人開発・OSS・運用のリアル（75記事）
 
@@ -149,16 +151,16 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-2. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
-3. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
-4. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
-5. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
-6. [Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った](https://qiita.com/Nekorock/items/dc687054a515e377ddf7)（[@Nekorock](https://qiita.com/Nekorock)） — 0
-7. [Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った](https://qiita.com/Rio_se/items/9f7a625f401206501f14)（[@Rio_se](https://qiita.com/Rio_se)） — 0
-8. [【個人セキュリティ】メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】](https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d)（[@SeikiTakahashi_ZoNdarg](https://qiita.com/SeikiTakahashi_ZoNdarg)） — 0
-9. [テクスチャも3Dモデルも0個。C++ Windows API + DirectX 12のみで街並みからDXR＆ソフトBVHまでEXE単体で動かした話](https://qiita.com/SilkHat4177/items/4459de3ab3f08b0b3083)（[@SilkHat4177](https://qiita.com/SilkHat4177)） — 0
-10. [スマホアプリをストアに出してみて気づいたこと](https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9)（[@Sin9_Ha](https://qiita.com/Sin9_Ha)） — 0
+1. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 1
+2. [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)） — 1
+3. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+4. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
+5. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
+6. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+7. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+8. [Evernote の代わりに、録音や写真の中身まで探せる Mac アプリを作った](https://qiita.com/Nekorock/items/dc687054a515e377ddf7)（[@Nekorock](https://qiita.com/Nekorock)） — 0
+9. [Cドライブの容量チェックが52秒かかるので、160万ファイルを7秒で調べられるファイラーを作った](https://qiita.com/Rio_se/items/9f7a625f401206501f14)（[@Rio_se](https://qiita.com/Rio_se)） — 0
+10. [【個人セキュリティ】メールアドレスが流出したので、セキュリティを見直していたら独自ドメインまで取得していた話【第1回／全8回】](https://qiita.com/SeikiTakahashi_ZoNdarg/items/4cc807765abad60d055d)（[@SeikiTakahashi_ZoNdarg](https://qiita.com/SeikiTakahashi_ZoNdarg)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -186,8 +188,15 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 - [営業時代の「見積書の打ち直し」をなくしたくて、Claude には下書きだけ任せる仕組みを作った](https://qiita.com/matt_cheegyuu/items/98d6741deed8a6c59c71)（[@matt_cheegyuu](https://qiita.com/matt_cheegyuu)）
   - 本記事では、営業時代に経験した見積書作成の手間とミスを減らすために開発した見積書アプリ「Estimate Manager」の設計と技術的工夫を紹介します。特に、AnthropicのClaudeを用いたStructured Outputs（Zodスキーマ）による必ず読めるJSON形式のAI応答の取得、AIの推測をそのまま信じずにフォームの受け付け値に丸めるガードレール、明細ごとにメールの根拠を引用させてサーバー側で検証する仕組み、そして有料APIを使わずにCIやデモを回すための工夫に焦点を当てています。これらの技術により、AIが下書きを作成しつつも最終的な保存は人間が行うことで、業務上のミスを減らし効率化を図る実践的なシステムを構築しました。 営業時代の見積書作成で繰り返される「打ち直し」の非効率とミスを解消するため、メールを貼り付けるだけでAIが見積書の下書きを生成。ClaudeのZodスキーマを活用し、必ず正しいJSON形式で返答を得る技術的工夫や、AIの推測を丸めて安全な値に変換するガードレール、明細の根拠をメール本文から引用しサーバー側で検証する仕組みを導入。さらに、有料APIを使わずに動作検証可能なデモモードやローカルモデル対応により、開発・テストの効率化も実現しています。
 - [NotebookLM×AIエージェントで作るクリーンルーム開発：WZ Editor 10の仕様資料からRust製VZクローン「lz-editor v0.7.0」を設計・実装するワークフロー](https://qiita.com/Tamane/items/a3d499f7c285382d1df0)（[@Tamane](https://qiita.com/Tamane)）
+  - 本記事では、MS-DOS時代の名作テキストエディタ「VZ Editor」の操作感を現代のLinux（ARM64）環境で再現するため、Rustとeguiを用いて開発中の軽量ネイティブGUIエディタ「lz-editor」の次期バージョンv0.7.0に向けた設計・実装ワークフローを紹介する。特に、VZの生みの親がWindows時代に開発した「WZ EDITOR 10」の仕様資料をNotebookLMでクリーンルーム的に解析し、AIエージェントを活用してマルチバッファ・タブUIや検索機能の強化を実現した点に焦点を当てる。一次資料の文字コード変換や仕様抽出の工夫、AIによる設計レビュー・実装・テスト・ドキュメント更新・Git管理までの一連の流れを具体的に解説し、レガシーソフトの現代的再構築におけるAI活用の可能性を示す。 ・VZ Editorの操作感をRust+eguiで再現する軽量GUIエディタ「lz-editor」を個人開発中
+・WZ EDITOR 10の一次資料をNotebookLMでクリーンルーム解析し、仕様エッセンスを抽出
+・AIエージェントによる設計支援と実装自動化でマルチバッファ・タブUIや検索強化を実現
+・Shift_JIS（cp932）資料のUTF-8変換にPythonスクリプトを活用し文字化けを回避
+・Gitコミット・プッシュまで含む一気通貫のAIコーディングワークフローを確立
 - [個人開発を続けてきた僕が、GitHub リポジトリをアーカイブするようになった理由](https://qiita.com/minagishl/items/27b87595a257c7dd836a)（[@minagishl](https://qiita.com/minagishl)）
+  - 本記事では、個人開発者として多様なプロジェクトを手掛けてきた筆者が、開発終了後にGitHubリポジトリをアーカイブする理由とその意義について解説する。個人開発では新規作成と維持管理が異なる課題であり、依存パッケージの更新や脆弱性対応、外部APIの仕様変更など継続的なメンテナンスが必要となる。GitHubのアーカイブ機能を活用することで、ソースコードやコミット履歴を残しつつ読み取り専用化し、開発終了を明示できる点が重要である。また、過去のコードは技術的な再利用だけでなく、開発の記録としても価値があり、OSSとして公開したプロジェクトの維持終了時の配慮点も示されている。 GitHubのアーカイブ機能は、個人開発におけるプロジェクトの終わらせ方として有効であり、ソースコードやコミット履歴を保持しつつ読み取り専用化できるため、開発終了の状態を外部に明確に伝えられる。これにより、過去の開発履歴を振り返ることが可能となり、単なるコードの保存以上の価値を持つ。また、アーカイブ前にはREADMEの整備や未対応Issueの確認、セキュリティ情報の記載など、利用者への配慮が必要である。
 - [スマホアプリをストアに出してみて気づいたこと](https://qiita.com/Sin9_Ha/items/708d4672c5c3bda0d8e9)（[@Sin9_Ha](https://qiita.com/Sin9_Ha)）
+  - 本記事では、筆者が今年リリースした3本のスマホアプリ（地図アプリ2本とボードゲーム1本）を通じて得た実体験をもとに、開発からストア申請、審査対応、ネイティブとWebの違い、AI活用、費用と収益に関する気づきを紹介します。特に、Web技術を活かしたアプリ化手法やAppleとGoogleの審査プロセスの違い、AIエージェントとの役割分担など、実践的な知見を具体的に解説しています。 地図アプリはWeb版をそのまま包む形でCapacitorを利用し、チーム開発で運用。Appleの審査は指摘が多いものの結果は早く返ってくる。ボードゲームは企画からApp Store公開まで約1週間で、ほぼAIエージェントに実装と申請を任せた。ネイティブアプリ化では画面ノッチ対応や広告表示の調整などWebとの違いに苦労しつつ、Web更新が即反映される利便性もあった。収益化はまだ課題で、軽量なゲームの方がランニングコスト面で有利と感じている。
 
 ## 逆張りセキュリティ講座（33記事）
 
@@ -195,12 +204,12 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：222 / ストック合計：185
+いいね合計：223 / ストック合計：187
 
 ### 累計いいね
 
 1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 139
-2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 21
+2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 22
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 4. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 6
 5. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 4
@@ -212,7 +221,7 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 
 ### 累計ストック
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 131
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 132
 2. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 15
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 15
 4. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
@@ -225,16 +234,16 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 6
-2. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 1
-3. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction](https://qiita.com/jri_narita/items/f4cdd39e127615a96d50)（[@jri_narita](https://qiita.com/jri_narita)） — 1
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 5
+2. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 1
+3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 1
 4. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
 5. [Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる](https://qiita.com/chooser/items/786b993607968597b74b)（[@chooser](https://qiita.com/chooser)） — 0
 6. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
-7. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2](https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f)（[@jri_narita](https://qiita.com/jri_narita)） — 0
-8. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3](https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce)（[@jri_narita](https://qiita.com/jri_narita)） — 0
-9. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 0
-10. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2](https://qiita.com/jri_narita/items/9529818be90cc83df8be)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+7. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 0
+8. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2](https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+9. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3](https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+10. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -259,10 +268,16 @@ Qiita記事：延べ **170件**（重複除外：170件）。予約枠・外部�
 ・TWSNMP FK/NEOはTLS通信のPQC対応状況を自動で監視・可視化可能で、鍵交換方式や証明書署名アルゴリズムの対応状況を詳細に把握できる。
 ・AI連携機能により、環境全体のPQC対応状況を要約・分析し、運用管理の効率化を支援。
 - [不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果](https://qiita.com/manhnv/items/865423f2635a127abb68)（[@manhnv](https://qiita.com/manhnv)）
+  - 近年、不正アクセスや情報漏えいの原因として、認可チェック漏れによる脆弱性が多く報告されている。特に、OWASP API Security Top 10（2023）で最上位に挙げられたBOLA（Broken Object Level Authorization）やIDORは、認証は通っているものの、適切な認可が行われずに他人のデータにアクセスできてしまう問題である。しかし、一般的な静的解析ツール（SAST）では、認可チェック漏れを検出することが難しい。これは、認可漏れが「チェックが存在しないこと自体がバグ」であり、検出対象となるコードパターンが存在しにくいためである。本稿では、認可チェック漏れに特化したオープンソースツール「AuthWarden」を用い、OWASP Juice ShopやcrAPIなどの脆弱なサンプルアプリケーションをスキャンした結果を紹介し、ツールの有効性と課題を検証する。 AuthWardenは、Next.js、Express、FastAPI、Springなど複数の主要フレームワークに対応し、ルートごとの認証・認可保護状況を一覧化。認証なしの管理系ルートやIDORの可能性があるクエリを検出できる。OWASP Juice ShopではSQLインジェクションやBOLA、JWT秘密鍵の直書きなど複数の既知脆弱性を検出し、crAPIでも他ユーザーのデータアクセスに関わる脆弱性を発見した。一方で、スペックファーストなConnexionベースのVAmPIではルート検出ができず、認可漏れ検出の限界も示された。検証を通じてツールの弱点を把握し、既存のSASTと併用する運用が推奨される。
 - [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)）
   - 本記事は、2026年12月時点における日米欧の政府機関や重要インフラ事業者の公開Webサーバ856ホストを対象に、耐量子計算機暗号（PQC）対応状況をTLS 1.3の鍵交換ハンドシェイク実測で評価した結果を報告する。NSAや各国当局のPQC移行加速の呼びかけを背景に、宣言と実際の対応状況を分けて検証。測定ではML-KEM（旧Kyber）を用いたハイブリッド鍵交換が主流で、TLS鍵交換は69.0%のホストで成立したが、署名や証明書のPQC対応は未確認であった。地域や業種による対応率の差異や、実測と宣言の乖離も詳細に分析している。 856ホストのTLS接続試行で69.0%がPQC鍵交換ハンドシェイクを完了し、米国78.6%、日本61.5%、欧州59.0%と地域差が明確に現れた。成立したほぼ全てがX25519とML-KEMを組み合わせたハイブリッド方式を採用し、Pure PQC鍵交換は極めて稀。署名・証明書のPQC対応は一件も観測されず、TLS全体としての完全移行は未達成であることが判明。宣言資料と実測結果の乖離も示し、PQC移行の現状を多角的に把握できる貴重な実証データを提供する。
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction](https://qiita.com/jri_narita/items/f4cdd39e127615a96d50)（[@jri_narita](https://qiita.com/jri_narita)）
 - [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)）
+  - 本記事は、学習用に意図的に脆弱化されたWebアプリケーション「EasyBuggy Boot」を舞台に、100文字以内の短いコードで実現できる多彩なXSS（クロスサイトスクリプティング）攻撃を紹介します。見た目のインパクトや操作妨害の度合いを「イライラ度」としてランキング化し、無害なデモを通じてXSSの多様な攻撃手法とその危険性をわかりやすく解説。さらに、XSSの本質である「入力をエスケープせずにHTMLとして出力すること」の問題点や、効果的な防御策についても詳述します。実際にDockerやJava環境で手軽に試せる環境も提供し、社内勉強会や新人研修にも活用可能な内容です。 ・100文字以内の短いコードで実現する多様なXSS攻撃をランキング形式で紹介
+・`<script>`タグを使わずともJavaScriptやCSSを駆使した攻撃が多数存在することを実証
+・攻撃例は見た目の変化や操作妨害など無害なデモに限定しつつ、XSSの本質的な危険性を解説
+・学習用の脆弱アプリ「EasyBuggy Boot」を使い、実際に攻撃を試せる環境を提供
+・XSS対策の基本は「出力時のエスケープ」であり、ブラックリスト方式の対策は不十分であることを強調
 - [シリアルログインの無効化だけでは足りなかった、残された操作経路](https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3)（[@sc-sato](https://qiita.com/sc-sato)）
 
 ## グラフ
