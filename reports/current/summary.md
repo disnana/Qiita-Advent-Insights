@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/17 18:40（日本時間）
+集計：2026/12/17 19:55（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：63件
+Qiita記事：延べ **173件**（重複除外：173件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：64件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：76件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：33件
 
-## Python（63記事）
+## Python（64記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
 - [アラビア数字を漢数字に変換する](https://qiita.com/masayasviel/items/d70d31b78473b55c12a9)（[@masayasviel](https://qiita.com/masayasviel)）
 - [新しい Mac で pydub が動かない：Python 3.13 で消えた audioop を、3.12 固定か audioop-lts で補う](https://qiita.com/xiemen_dowaki/items/152ccf5dea660b71afa0)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [Python 3.15の新機能 sentinel をGoogle Colabで試してみた](https://qiita.com/yuuuka/items/e3c4ada73a9ac4b5f27e)（[@yuuuka](https://qiita.com/yuuuka)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 - [再帰モデルで autocast と no_grad を組み合わせたら、Linear の重みに勾配が届いていなかった（エラーも警告も出ない）](https://qiita.com/nakatada-lab/items/18cc3a59c7bc430e66f5)（[@nakatada-lab](https://qiita.com/nakatada-lab)）
 - [標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う](https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8)（[@prelude_op28](https://qiita.com/prelude_op28)）
 - [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)）
-- [f27: telegram bot api で 外部へメッセージ送信](https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47)（[@cxfgp](https://qiita.com/cxfgp)）
 
 ## 個人開発・OSS・運用のリアル（76記事）
 
@@ -81,7 +81,7 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：41 / ストック合計：28
+いいね合計：42 / ストック合計：28
 
 ### 累計いいね
 
@@ -143,11 +143,11 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：225 / ストック合計：188
+いいね合計：226 / ストック合計：189
 
 ### 累計いいね
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 139
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 140
 2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 22
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 4. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 6
@@ -160,7 +160,7 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ### 累計ストック
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 133
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 134
 2. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 15
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 15
 4. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
@@ -173,7 +173,7 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 2
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 3
 2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 1
 3. [認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する](https://qiita.com/todotodo/items/aaddd06704c9693a9187)（[@todotodo](https://qiita.com/todotodo)） — 1
 4. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
@@ -205,8 +205,8 @@ Qiita記事：延べ **172件**（重複除外：172件）。予約枠・外部�
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 41 / ストック 28
+いいね 42 / ストック 28
 
 ## 逆張りセキュリティ講座 — 合計
 
-いいね 225 / ストック 188
+いいね 226 / ストック 189
