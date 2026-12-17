@@ -12,7 +12,10 @@ def write_draft(db_path: str, output: str, overrides_path: str) -> bool:
         raise ValueError("overrides must be an object")
     with init_db(db_path) as db:
         urls = {a.id: a.url for a in db.query(Article)}
-        descriptions = {urls[x.article_id]: x.summary + " " + x.highlight for x in db.query(Introduction) if x.status == "approved" and x.article_id in urls}
+        descriptions = {
+            urls[x.article_id]: " ".join(part for part in (x.summary, x.highlight) if part)
+            for x in db.query(Introduction) if x.status == "approved" and x.article_id in urls
+        }
         descriptions.update(manual)
         coverage_path = Path(db_path).with_name("coverage.json")
         coverage = json.loads(coverage_path.read_text("utf-8")) if coverage_path.exists() else {}

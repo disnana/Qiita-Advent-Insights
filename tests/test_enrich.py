@@ -82,3 +82,58 @@ def test_enrich_prioritizes_displayed_articles_without_reprocessing(tmp_path, mo
     assert rendered.count("Article 53 の紹介") == 2
     assert rendered.count("検証済み") == 12
     assert "Article 10 の紹介" not in rendered
+
+
+def test_enrich_replaces_only_approved_legacy_auto_intro(tmp_path, monkeypatch):
+    db_path = str(tmp_path / "advent.sqlite3")
+    overrides = tmp_path / "overrides.json"
+    ids = {}
+    with init_db(db_path) as db:
+        for n, name in enumerate(("旧版", "手動", "固定", "短文", "再審査", "新着"), 1):
+            qid = f"{n:020x}"
+            key = stable_id(qid)
+            ids[name] = key
+            date = f"2026-12-{n:02d}T00:00:00Z"
+            db.insert(Article(id=key, qiita_id=qid, title=name, author="user",
+                              url=f"https://qiita.com/user/items/{qid}",
+                              published=date, updated=date, likes=0, stocks=0))
+            db.insert(Membership(id=key, article_id=key, calendar="cal"))
+            if name != "新着":
+                db.insert(Introduction(
+                    id=key, article_id=key, summary=f"{name}の紹介",
+                    highlight="続き", audience="", source_hash="", locked=name == "固定",
+                    review=(service.INTRO_REVIEW if name == "短文" else "Jev Noul checks passed"),
+                ))
+    overrides.write_text(json.dumps({
+        "https://qiita.com/user/items/00000000000000000002": "手動で書いた紹介",
+    }))
+    for name in ("OPENAI_API_KEY", "JEV_API_KEY"):
+        monkeypatch.setenv(name, "test-only")
+    monkeypatch.setattr(service, "qiita_get", lambda *_: {"body": "原文"})
+    client = httpx.Client
+    monkeypatch.setattr(service.httpx, "Client", lambda **kw: client(trust_env=False, **kw))
+    monkeypatch.setattr(service.time, "sleep", lambda _: None)
+    calls = []
+
+    def generate(_, title):
+        calls.append(title)
+        return None if title == "再審査" else {
+            "summary": f"{title}の見どころ。", "highlight": "", "audience": "",
+        }
+
+    monkeypatch.setattr(service, "generate", generate)
+    assert service.enrich(db_path, overrides_path=str(overrides)) == {
+        "processed": 3, "approved": 2, "rejected": 1,
+    }
+    assert calls == ["新着", "再審査", "旧版"]
+    with init_db(db_path) as db:
+        old = db.get(Introduction, id=ids["旧版"])
+        assert (old.summary, old.highlight, old.review) == ("旧版の見どころ。", "", service.INTRO_REVIEW)
+        failed = db.get(Introduction, id=ids["再審査"])
+        assert failed.summary == "再審査の紹介"
+    out = tmp_path / "advent.md"
+    write_draft(db_path, str(out), str(overrides))
+    rendered = out.read_text("utf-8")
+    assert "  - 旧版の見どころ。\n" in rendered
+    assert "  - 新着の見どころ。\n" in rendered
+    assert "手動で書いた紹介" in rendered
