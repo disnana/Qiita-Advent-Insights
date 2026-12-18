@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/19 04:40（日本時間）
+集計：2026/12/19 08:32（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：71件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：85件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：35件
+Qiita記事：延べ **194件**（重複除外：194件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：72件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：86件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：36件
 
-## Python（71記事）
+## Python（72記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：82 / ストック合計：54
+いいね合計：82 / ストック合計：56
 
 ### 累計いいね
 
@@ -40,12 +40,12 @@ Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部�
 2. [【Python】match case や := など、もう新機能じゃなくて標準でした](https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b)（[@koichi_baseball](https://qiita.com/koichi_baseball)） — 4
 3. [ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】](https://qiita.com/ishi720/items/8e108332ffed2b833587)（[@ishi720](https://qiita.com/ishi720)） — 3
 4. [最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域](https://qiita.com/tftigers/items/0c35c628176ad82804cb)（[@tftigers](https://qiita.com/tftigers)） — 3
-5. [Museと作ったハロウィン動画の制作記録](https://qiita.com/mryo0826/items/c9cdb9f55702a9440250)（[@mryo0826](https://qiita.com/mryo0826)） — 2
-6. [Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較](https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb)（[@toolstudio22](https://qiita.com/toolstudio22)） — 2
-7. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 1
-8. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 1
-9. [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)） — 1
-10. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 1
+5. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
+6. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
+7. [Museと作ったハロウィン動画の制作記録](https://qiita.com/mryo0826/items/c9cdb9f55702a9440250)（[@mryo0826](https://qiita.com/mryo0826)） — 2
+8. [Parquetとは？列指向の仕組みとPythonでの使い方、CSVとの実測比較](https://qiita.com/toolstudio22/items/25295763d3e1e5df00cb)（[@toolstudio22](https://qiita.com/toolstudio22)） — 2
+9. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 1
+10. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 1
 
 ### 急上昇：直近24時間
 
@@ -65,6 +65,7 @@ Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部�
 - [Pythonが嫌い過ぎてTypeScript Likeのトランスパイラ、「Tython Strict」を作ってみた。](https://qiita.com/mihix9375/items/6c9c3b52e9d216ab36dc)（[@mihix9375](https://qiita.com/mihix9375)）
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
 - [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
+- [LangGraph入門、状態管理と条件分岐を最小コードで動かして理解する](https://qiita.com/kai_kou/items/f89c5eaeabdd23df8e17)（[@kai_kou](https://qiita.com/kai_kou)）
 - [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
 - [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
 - [アラビア数字を漢数字に変換する](https://qiita.com/masayasviel/items/d70d31b78473b55c12a9)（[@masayasviel](https://qiita.com/masayasviel)）
@@ -73,9 +74,8 @@ Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部�
 - [Python 3.15の新機能 sentinel をGoogle Colabで試してみた](https://qiita.com/yuuuka/items/e3c4ada73a9ac4b5f27e)（[@yuuuka](https://qiita.com/yuuuka)）
 - [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)）
 - [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
-- [【Python】型ヒントのすすめ【type annotation】](https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2)（[@ryojio2k](https://qiita.com/ryojio2k)）
 
-## 個人開発・OSS・運用のリアル（85記事）
+## 個人開発・OSS・運用のリアル（86記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -137,7 +137,7 @@ Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部�
 - [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)）
 - [ローカル AI を自分のスマホで試して測るアプリ「Hibana」を作った](https://qiita.com/votepurchase/items/6a2fac42cdda6828cc80)（[@votepurchase](https://qiita.com/votepurchase)）
 
-## 逆張りセキュリティ講座（35記事）
+## 逆張りセキュリティ講座（36記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
@@ -201,7 +201,7 @@ Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 82 / ストック 54
+いいね 82 / ストック 56
 
 ## 個人開発・OSS・運用のリアル — 合計
 
