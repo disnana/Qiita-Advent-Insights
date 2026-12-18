@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/18 06:59（日本時間）
+集計：2026/12/18 10:27（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：65件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：78件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：33件
+Qiita記事：延べ **183件**（重複除外：183件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：67件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：82件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：34件
 
-## Python（65記事）
+## Python（67記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
 - [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
 - [アラビア数字を漢数字に変換する](https://qiita.com/masayasviel/items/d70d31b78473b55c12a9)（[@masayasviel](https://qiita.com/masayasviel)）
 - [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)）
@@ -72,10 +73,9 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 - [【Python】型ヒントのすすめ【type annotation】](https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2)（[@ryojio2k](https://qiita.com/ryojio2k)）
 - [MQTTのQoS 0/1/2の違いを、Pythonで書いたブローカーで比べる](https://qiita.com/k-keita/items/4465bbce6d384bd82c2a)（[@k-keita](https://qiita.com/k-keita)）
 - [QUICとHTTP/2の違いをPythonで再現して、パケット欠損時の遅れを測る](https://qiita.com/k-keita/items/701c80c523352968d01e)（[@k-keita](https://qiita.com/k-keita)）
-- [再帰モデルで autocast と no_grad を組み合わせたら、Linear の重みに勾配が届いていなかった（エラーも警告も出ない）](https://qiita.com/nakatada-lab/items/18cc3a59c7bc430e66f5)（[@nakatada-lab](https://qiita.com/nakatada-lab)）
-- [標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う](https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8)（[@prelude_op28](https://qiita.com/prelude_op28)）
+- [O-RANのNear-RT RICとxAppをPythonで小さく作ってみた](https://qiita.com/k-keita/items/64d49a006af66d92e4f4)（[@k-keita](https://qiita.com/k-keita)）
 
-## 個人開発・OSS・運用のリアル（78記事）
+## 個人開発・OSS・運用のリアル（82記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -124,6 +124,8 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [WinGetの初回PR 3,603件を分析し、レビューの指摘をバリデーションツールに変えた](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
+- [巨大OSSのレビュー待ち行列を観測する「WinGet Observatory」を作った](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
 - [ブログごとの載せ直しが面倒で、手間を減らす拡張機能「フミポス」を作りました](https://qiita.com/minipenn/items/769800c0b1571317aad2)（[@minipenn](https://qiita.com/minipenn)）
 - [iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界](https://qiita.com/ronniehey/items/ba596214adf7a1a7ecf9)（[@ronniehey](https://qiita.com/ronniehey)）
@@ -134,10 +136,8 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 - [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)）
 - [ローカル AI を自分のスマホで試して測るアプリ「Hibana」を作った](https://qiita.com/votepurchase/items/6a2fac42cdda6828cc80)（[@votepurchase](https://qiita.com/votepurchase)）
 - [「メールを送信しました」の先まで、Playwrightで確かめる](https://qiita.com/figueiredoluiz/items/0d0cf8607d57811d2d28)（[@figueiredoluiz](https://qiita.com/figueiredoluiz)）
-- [営業時代の「見積書の打ち直し」をなくしたくて、Claude には下書きだけ任せる仕組みを作った](https://qiita.com/matt_cheegyuu/items/98d6741deed8a6c59c71)（[@matt_cheegyuu](https://qiita.com/matt_cheegyuu)）
-- [NotebookLM×AIエージェントで作るクリーンルーム開発：WZ Editor 10の仕様資料からRust製VZクローン「lz-editor v0.7.0」を設計・実装するワークフロー](https://qiita.com/Tamane/items/a3d499f7c285382d1df0)（[@Tamane](https://qiita.com/Tamane)）
 
-## 逆張りセキュリティ講座（33記事）
+## 逆張りセキュリティ講座（34記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
@@ -186,6 +186,7 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)）
 - [セキュリティ製品を全部導入すれば安全なのか？主要なセキュリティ対策を機能別に整理してみた](https://qiita.com/kawbow/items/8e47e41f7052fd5366f9)（[@kawbow](https://qiita.com/kawbow)）
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2](https://qiita.com/jri_narita/items/9529818be90cc83df8be)（[@jri_narita](https://qiita.com/jri_narita)）
 - [「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた](https://qiita.com/songchong/items/28df042095bbc8261a91)（[@songchong](https://qiita.com/songchong)）
@@ -197,7 +198,6 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 - [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)）
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction](https://qiita.com/jri_narita/items/f4cdd39e127615a96d50)（[@jri_narita](https://qiita.com/jri_narita)）
 - [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)）
-- [シリアルログインの無効化だけでは足りなかった、残された操作経路](https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3)（[@sc-sato](https://qiita.com/sc-sato)）
 
 ## Python — 合計
 

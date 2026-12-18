@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/18 03:22（日本時間）
+集計：2026/12/18 10:27（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -23,12 +23,12 @@ agreed_posting_campaign_term: false
 
 ## 集計対象
 
-Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：65件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：78件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：33件
+Qiita記事：延べ **183件**（重複除外：183件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：67件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：82件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：34件
 
-## Python（65記事）
+## Python（67記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -77,7 +77,9 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
 - [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
+  - 法人番号のチェックデジットで入力ミスを早期検出し、都道府県別に正規化キーで候補を絞ることで効率的な名寄せを実現します。
 - [アラビア数字を漢数字に変換する](https://qiita.com/masayasviel/items/d70d31b78473b55c12a9)（[@masayasviel](https://qiita.com/masayasviel)）
   - 漢数字の大きな単位は4桁ごとに区切る万進法を採用。72桁まで対応し、節ごとの『千百十』の使い分けや「一」の省略ルールを具体的に実装しています。
 - [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)）
@@ -105,16 +107,10 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 ・Python標準ライブラリで両プロトコルの動作をミニ実装し、パケット欠損時の遅延をローカルで実測
 ・実測ではQUICがTCPに比べ最大約52%遅延を短縮し、Connection Migrationも再ハンドシェイクなしで成功
 ・本番環境向けにPythonのaioquicライブラリを使ったHTTP/3サーバー構築例も紹介
-- [再帰モデルで autocast と no_grad を組み合わせたら、Linear の重みに勾配が届いていなかった（エラーも警告も出ない）](https://qiita.com/nakatada-lab/items/18cc3a59c7bc430e66f5)（[@nakatada-lab](https://qiita.com/nakatada-lab)）
-  - PyTorchの再帰モデルにおいて、torch.autocastとtorch.no_gradを組み合わせて使用すると、Linear層の重みに勾配が届かない問題が発生することが報告されています。これはautocastの重みキャッシュ機能が原因で、no_grad内で作成されたbfloat16の重み複製が勾配計算の経路を持たず、その複製が勾配あり計算時にも使い回されるためです。LayerNormはfp32で計算されキャッシュされないため勾配は届きますが、Linear層は勾配がNoneとなり、エラーや警告が出ないため発見が遅れがちです。実際の大規模再帰モデルの学習でも性能に大きな影響があり、キャッシュを無効化するか、重みをbfloat16に変換するか、no_gradと勾配ありのautocast区間を分けることで対処可能です。 再帰モデルでtorch.autocastの重みキャッシュとtorch.no_gradを組み合わせると、Linear層の重みに勾配が届かず、エラーも警告も出ないため気づきにくい問題が発生。LayerNormは影響を受けず損失は下がるため誤認されやすい。キャッシュ無効化や重みの型変更、autocast区間の分割で解決可能。
-- [標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う](https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8)（[@prelude_op28](https://qiita.com/prelude_op28)）
-  - 本記事では、Pythonの標準ライブラリのみを用いて、ショアのアルゴリズムの基本的な仕組みを小さな数値例で丁寧に追い、量子計算機がRSA暗号を破る理論的背景を解説します。さらに、量子耐性暗号として注目されるML-KEMの多項式環における掛け算処理に使われる負巡回畳み込みとNTT（数論的変換）について、位数（周期）という共通の数学的概念を軸に比較検討します。量子計算機の離散フーリエ変換と古典計算機上のNTTの違いを明確にし、暗号の破壊と防御の双方における「位数」の役割を具体的な数値例とコードで示します。なお、本記事は量子計算機の実機実験やML-KEMの安全性の証明を目的とせず、あくまで理論的理解と古典計算機での再現を主眼としています。 ・Python標準ライブラリのみでショアのアルゴリズムの周期探索を手計算と照合しながら解説
-・量子計算機の離散フーリエ変換と古典計算機のNTTを「位数」の観点から比較
-・ML-KEMの多項式環における負巡回畳み込みの数学的構造を具体例で示す
-・RSAの因数分解とML-KEMの掛け算処理に共通する「位数」の重要性を明示
-・量子計算機の理論的役割と現状の限界、耐量子暗号の信頼性の現状を正確に記述
+- [O-RANのNear-RT RICとxAppをPythonで小さく作ってみた](https://qiita.com/k-keita/items/64d49a006af66d92e4f4)（[@k-keita](https://qiita.com/k-keita)）
+  - PythonだけでO-RANのNear-RT RICとxAppの制御ループを3プロセスで再現し、負荷分散によるスループット改善と制御遅延の実測手法を示します。
 
-## 個人開発・OSS・運用のリアル（78記事）
+## 個人開発・OSS・運用のリアル（82記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -163,6 +159,10 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [WinGetの初回PR 3,603件を分析し、レビューの指摘をバリデーションツールに変えた](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
+  - 3,600件超の初回PRレビュー指摘を分析し、繰り返しミスを自動検出する検証ツールを開発。静的解析やSandbox検証で提出前の問題を減らす具体的手順を解説。
+- [巨大OSSのレビュー待ち行列を観測する「WinGet Observatory」を作った](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
+  - レビュー待ちPRの状態を複数の境界で分類し、古いPRの滞留と実際のレビュー進行を可視化。初回提出者向けの待機時間統計も提供します。
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
   - GRDBとCKSyncEngineを組み合わせ、巨大な生音声ファイルを独立管理しつつ、暗号化テキストと声紋データを安全にiCloud同期する設計の具体策を解説。
 - [ブログごとの載せ直しが面倒で、手間を減らす拡張機能「フミポス」を作りました](https://qiita.com/minipenn/items/769800c0b1571317aad2)（[@minipenn](https://qiita.com/minipenn)）
@@ -183,16 +183,8 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
   - スマホ内で動く複数AIモデルを使い分け、検索や計算を繰り返す調べものエージェントを高速かつプライバシー重視で実現。
 - [「メールを送信しました」の先まで、Playwrightで確かめる](https://qiita.com/figueiredoluiz/items/0d0cf8607d57811d2d28)（[@figueiredoluiz](https://qiita.com/figueiredoluiz)）
   - Webアプリケーションのメール送信テストにおいて、「メールを送信しました」と画面に表示されても、実際にメールが受信箱に届いているかは別途確認が必要です。本記事では、Playwrightと公開されたばかりのsimple-maildrop 1.0.0を用いて、送信完了表示の後にメール受信を確実に検証する手法を紹介します。受信箱のAPIをポーリングし、件名の完全一致でメール到着を判定することで、画面表示と受信状況を明確に分離し、テストの信頼性を向上させます。さらに、APIのエラー応答もテスト結果に反映し、問題の切り分けを容易にします。 Playwrightによる画面操作の後、simple-maildropのGraphQL APIを使って受信箱を直接確認し、送信したメールの件名を完全一致で検出する方法を解説。Node.js 24以降の環境で導入可能なsimple-maildrop 1.0.0は、型安全なAPIとエラー処理を備え、HTTPリダイレクト拒否やレスポンスサイズ制限など安定版としての改良が加えられています。テスト中にAPIがHTTP 503を返すケースも考慮し、画面表示、メール受信、API応答の三段階で結果を判別可能です。
-- [営業時代の「見積書の打ち直し」をなくしたくて、Claude には下書きだけ任せる仕組みを作った](https://qiita.com/matt_cheegyuu/items/98d6741deed8a6c59c71)（[@matt_cheegyuu](https://qiita.com/matt_cheegyuu)）
-  - 本記事では、営業時代に経験した見積書作成の手間とミスを減らすために開発した見積書アプリ「Estimate Manager」の設計と技術的工夫を紹介します。特に、AnthropicのClaudeを用いたStructured Outputs（Zodスキーマ）による必ず読めるJSON形式のAI応答の取得、AIの推測をそのまま信じずにフォームの受け付け値に丸めるガードレール、明細ごとにメールの根拠を引用させてサーバー側で検証する仕組み、そして有料APIを使わずにCIやデモを回すための工夫に焦点を当てています。これらの技術により、AIが下書きを作成しつつも最終的な保存は人間が行うことで、業務上のミスを減らし効率化を図る実践的なシステムを構築しました。 営業時代の見積書作成で繰り返される「打ち直し」の非効率とミスを解消するため、メールを貼り付けるだけでAIが見積書の下書きを生成。ClaudeのZodスキーマを活用し、必ず正しいJSON形式で返答を得る技術的工夫や、AIの推測を丸めて安全な値に変換するガードレール、明細の根拠をメール本文から引用しサーバー側で検証する仕組みを導入。さらに、有料APIを使わずに動作検証可能なデモモードやローカルモデル対応により、開発・テストの効率化も実現しています。
-- [NotebookLM×AIエージェントで作るクリーンルーム開発：WZ Editor 10の仕様資料からRust製VZクローン「lz-editor v0.7.0」を設計・実装するワークフロー](https://qiita.com/Tamane/items/a3d499f7c285382d1df0)（[@Tamane](https://qiita.com/Tamane)）
-  - 本記事では、MS-DOS時代の名作テキストエディタ「VZ Editor」の操作感を現代のLinux（ARM64）環境で再現するため、Rustとeguiを用いて開発中の軽量ネイティブGUIエディタ「lz-editor」の次期バージョンv0.7.0に向けた設計・実装ワークフローを紹介する。特に、VZの生みの親がWindows時代に開発した「WZ EDITOR 10」の仕様資料をNotebookLMでクリーンルーム的に解析し、AIエージェントを活用してマルチバッファ・タブUIや検索機能の強化を実現した点に焦点を当てる。一次資料の文字コード変換や仕様抽出の工夫、AIによる設計レビュー・実装・テスト・ドキュメント更新・Git管理までの一連の流れを具体的に解説し、レガシーソフトの現代的再構築におけるAI活用の可能性を示す。 ・VZ Editorの操作感をRust+eguiで再現する軽量GUIエディタ「lz-editor」を個人開発中
-・WZ EDITOR 10の一次資料をNotebookLMでクリーンルーム解析し、仕様エッセンスを抽出
-・AIエージェントによる設計支援と実装自動化でマルチバッファ・タブUIや検索強化を実現
-・Shift_JIS（cp932）資料のUTF-8変換にPythonスクリプトを活用し文字化けを回避
-・Gitコミット・プッシュまで含む一気通貫のAIコーディングワークフローを確立
 
-## 逆張りセキュリティ講座（33記事）
+## 逆張りセキュリティ講座（34記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
@@ -241,12 +233,14 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)）
+  - SSLインスペクションは企業の通信検査で使われる技術ですが、攻撃者が偽の証明書を信頼させると通信内容を盗み見される危険があります。証明書の信頼設定が安全の鍵です。
 - [セキュリティ製品を全部導入すれば安全なのか？主要なセキュリティ対策を機能別に整理してみた](https://qiita.com/kawbow/items/8e47e41f7052fd5366f9)（[@kawbow](https://qiita.com/kawbow)）
   - 複数のセキュリティ製品を導入しても安全とは限らない理由を、検知・防御・対応の役割分担から具体的に解説。運用体制や重複コストの見極め方も学べます。
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2](https://qiita.com/jri_narita/items/9529818be90cc83df8be)（[@jri_narita](https://qiita.com/jri_narita)）
   - Oracle Data Redactionの動作検証で、マスク列をWHERE句に使っても正しく行が絞れる一方、権限なしユーザが推測可能な点に注意が必要です。
 - [「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた](https://qiita.com/songchong/items/28df042095bbc8261a91)（[@songchong](https://qiita.com/songchong)）
-  - 本記事は、Webブラウザの代表的な保存先であるlocalStorage、sessionStorage、IndexedDB、Cache Storage、OPFS、Cookie（HttpOnly付き含む）、およびChrome拡張機能のchrome.storageの7種類について、XSS攻撃を模した実験を通じて機密情報の保護状況を検証したものである。実験はChrome 156、Edge 156、Safari 26.6.2の各ブラウザで行い、同一オリジン内で動作する攻撃スクリプトが保存先のデータにアクセス可能かを調査した。結果として、保存先を変えたり暗号化を施したりしても、XSSにより同一ページ内で動作するスクリプトからはデータの読み取りや悪用を防げないことが明らかになった。HttpOnly属性付きCookieはスクリプトから値を読み取れないが、リクエストには自動付与されるため、XSSによるなりすまし操作は防げない。これらの知見から、機密情報のブラウザ保存は「localStorageに置くな」という単純な指摘に留まらず、XSSの防止と被害を最小化するための多層的な対策が必要であることを示している。 同一オリジン内で動作するXSS攻撃スクリプトは、localStorageやIndexedDBをはじめとする主要なブラウザ保存先のデータを読み取れる。暗号化しても、復号処理が同一ページ内で可能なため防御にはならない。HttpOnly属性付きCookieは値の窃取を防ぐが、攻撃スクリプトによるなりすまし操作は防げない。chrome.storageはページスクリプトからはアクセス不可であり、拡張機能の秘密管理に有効。したがって、機密情報の保護にはXSSを防ぐことが最優先であり、被害軽減のためにデータの種類ごとに適切な保存先を選択する二段階防御が必要である。
+  - localStorageやIndexedDB、暗号化やCookieの違いを実験で検証。XSS対策の本質や、被害を最小限に抑える保存先の選び方・具体例がわかります。
 - [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)）
 - [鍵をDBの外に置く「面談メモ帳」をつくって、権限の説明を直した](https://qiita.com/tomozilla/items/82f3795d0629a055e1b1)（[@tomozilla](https://qiita.com/tomozilla)）
   - 本記事では、前回の記事で紹介した「データベースの外で暗号化する」仕組みを実際の利用画面として実装した「面談メモ帳」について解説します。講師が担当生徒の面談メモを安全に記録・閲覧できる一方で、事務局は全生徒のメモを閲覧可能とし、暗号化と行レベルセキュリティ（RLS）を組み合わせた運用の実際と課題を示します。特に、画面上の権限説明と実際のアクセス権限のズレに気づき、説明の修正やUIの改善を行った経験を共有します。また、鍵の入れ替え機能を画面から操作する方法や運用上の注意点も紹介します。 ・ブラウザは公開鍵のみ保持し、暗号化・復号はSupabaseのEdge Functionで実行。  
@@ -273,8 +267,6 @@ Qiita記事：延べ **176件**（重複除外：176件）。予約枠・外部�
 ・攻撃例は見た目の変化や操作妨害など無害なデモに限定しつつ、XSSの本質的な危険性を解説
 ・学習用の脆弱アプリ「EasyBuggy Boot」を使い、実際に攻撃を試せる環境を提供
 ・XSS対策の基本は「出力時のエスケープ」であり、ブラックリスト方式の対策は不十分であることを強調
-- [シリアルログインの無効化だけでは足りなかった、残された操作経路](https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3)（[@sc-sato](https://qiita.com/sc-sato)）
-  - U-Bootの認証なし操作経路が残る問題を実体験から解説。Linuxのserial-getty無効化だけでなく、ブートローダー段階の認証設定も必要な理由と具体的な設定例を示します。
 
 ## グラフ
 
