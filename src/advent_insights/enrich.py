@@ -14,7 +14,7 @@ from pathlib import Path
 
 import httpx
 
-from .ai import INTRO_REVIEW, generate
+from .ai import INTRO_REVIEW, auto_teaser_needs_refresh, generate
 from .core import (
     RECENT_ARTICLE_LIMIT, Article, Introduction, Membership,
     calendar_article_ids, init_db, qiita_get, recent_article_ids,
@@ -43,15 +43,17 @@ def enrich(db_path: str, *, overrides_path: str = "data/overrides.json", max_art
         # Walk the newest slot in each calendar first. A shared article costs one call.
         queue = dict.fromkeys(aid for row in zip_longest(*displayed)
                               for aid in row if aid is not None)
-        # New articles first; refresh old automatically generated blurbs with
-        # the remaining budget. Keep the old text if review fails.
+        # New articles first; use the rest of the budget for stale or invalid
+        # generated teasers. Retain failed replacements in storage for retry.
         for aid in sorted(queue, key=lambda aid: aid in existing):
             article = articles[aid]
             previous = existing.get(aid)
             if article.url in manual or (
                 previous and (
                     previous.locked or previous.status != "approved"
-                    or previous.review != "Jev Noul checks passed"
+                    or not auto_teaser_needs_refresh(
+                        previous.review, previous.summary, previous.highlight, article.title
+                    )
                 )
             ):
                 continue

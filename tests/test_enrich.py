@@ -60,7 +60,7 @@ def test_enrich_prioritizes_displayed_articles_without_reprocessing(tmp_path, mo
     monkeypatch.setenv("JEV_API_KEY", "test-only")
     monkeypatch.delenv("QIITA_TOKEN", raising=False)
     monkeypatch.setattr(service, "generate", lambda body, title: {
-        "summary": f"{title} の紹介", "highlight": "検証済み", "audience": "",
+        "summary": f"{title} の紹介", "highlight": "", "audience": "",
     })
     monkeypatch.setattr(service.time, "sleep", lambda _: None)
 
@@ -80,7 +80,7 @@ def test_enrich_prioritizes_displayed_articles_without_reprocessing(tmp_path, mo
                          out.read_text("utf-8").split("### 最近公開されたQiita記事")[1:])
     assert "手動の紹介文" in rendered and "既存紹介" in rendered
     assert rendered.count("Article 53 の紹介") == 2
-    assert rendered.count("検証済み") == 12
+    assert rendered.count(" の紹介") == 12
     assert "Article 10 の紹介" not in rendered
 
 
@@ -89,7 +89,7 @@ def test_enrich_replaces_only_approved_legacy_auto_intro(tmp_path, monkeypatch):
     overrides = tmp_path / "overrides.json"
     ids = {}
     with init_db(db_path) as db:
-        for n, name in enumerate(("旧版", "手動", "固定", "短文", "再審査", "新着"), 1):
+        for n, name in enumerate(("旧版", "手動", "固定", "短文", "再審査", "新着", "長いv4"), 1):
             qid = f"{n:020x}"
             key = stable_id(qid)
             ids[name] = key
@@ -100,9 +100,9 @@ def test_enrich_replaces_only_approved_legacy_auto_intro(tmp_path, monkeypatch):
             db.insert(Membership(id=key, article_id=key, calendar="cal"))
             if name != "新着":
                 db.insert(Introduction(
-                    id=key, article_id=key, summary=f"{name}の紹介",
-                    highlight="続き", audience="", source_hash="", locked=name == "固定",
-                    review=(service.INTRO_REVIEW if name == "短文" else "Jev Noul checks passed"),
+                    id=key, article_id=key, summary=("長" * 77 if name == "長いv4" else f"{name}の紹介"),
+                    highlight="" if name in ("短文", "長いv4") else "続き", audience="", source_hash="", locked=name == "固定",
+                    review=(service.INTRO_REVIEW if name in ("短文", "長いv4") else "Jev Noul checks passed"),
                 ))
     overrides.write_text(json.dumps({
         "https://qiita.com/user/items/00000000000000000002": "手動で書いた紹介",
@@ -123,9 +123,9 @@ def test_enrich_replaces_only_approved_legacy_auto_intro(tmp_path, monkeypatch):
 
     monkeypatch.setattr(service, "generate", generate)
     assert service.enrich(db_path, overrides_path=str(overrides)) == {
-        "processed": 3, "approved": 2, "rejected": 1,
+        "processed": 4, "approved": 3, "rejected": 1,
     }
-    assert calls == ["新着", "再審査", "旧版"]
+    assert calls == ["新着", "長いv4", "再審査", "旧版"]
     with init_db(db_path) as db:
         old = db.get(Introduction, id=ids["旧版"])
         assert (old.summary, old.highlight, old.review) == ("旧版の見どころ。", "", service.INTRO_REVIEW)
@@ -137,3 +137,7 @@ def test_enrich_replaces_only_approved_legacy_auto_intro(tmp_path, monkeypatch):
     assert "  - 旧版の見どころ。\n" in rendered
     assert "  - 新着の見どころ。\n" in rendered
     assert "手動で書いた紹介" in rendered
+    assert "  - 長いv4の見どころ。\n" in rendered
+    assert "  - 短文の紹介\n" in rendered
+    assert "  - 固定の紹介 続き\n" in rendered
+    assert "再審査の紹介" not in rendered
