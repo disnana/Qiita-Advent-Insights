@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/18 23:14（日本時間）
+集計：2026/12/19 03:06（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -23,12 +23,12 @@ agreed_posting_campaign_term: false
 
 ## 集計対象
 
-Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：70件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：82件
+Qiita記事：延べ **191件**（重複除外：191件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：71件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：85件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：35件
 
-## Python（70記事）
+## Python（71記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -68,12 +68,12 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 2. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
 3. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
 4. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
-5. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
-6. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-7. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-8. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
-9. [Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる](https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a)（[@coolandsmartrr](https://qiita.com/coolandsmartrr)） — 0
-10. [f27: telegram bot api で 外部へメッセージ送信](https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47)（[@cxfgp](https://qiita.com/cxfgp)） — 0
+5. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 0
+6. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
+7. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+8. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+9. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
+10. [Pythonで「Hello World」が表示されるまで：CPythonのコンパイルと仮想マシンをたどる](https://qiita.com/coolandsmartrr/items/8f25415d1ad3be97341a)（[@coolandsmartrr](https://qiita.com/coolandsmartrr)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -82,6 +82,7 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
   - 要素を削除せず、値を“強化”して昇順にする独自アルゴリズムを解説。元データがどう変化するか、連続した違反で値がどこまで膨らむかも実例で確かめられます。
 - [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
+  - SLXモデルで周辺地域の人口を加味した回帰分析を実施。近隣4市町村の人口平均が推定値に与える影響を具体的に比較し、地域間の関係性を数値で理解できます。
 - [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
   - MuMuPlayerの画面をPythonで撮影する環境構築手順を詳細に解説。接続先設定や仮想環境の作成方法も学べます。
 - [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
@@ -99,14 +100,15 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 - [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
   - 4,511デッキ全体では目立たないのに、あるカードと組むと採用率は約11倍。共採用件数と採用率の比を使い分ける集計の実例。
 - [【Python】型ヒントのすすめ【type annotation】](https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2)（[@ryojio2k](https://qiita.com/ryojio2k)）
+  - 型ヒントはPythonの動的型付けの弱点を補い、静的型チェッカーで誤りを事前発見できる実践的な技術です。
 
-## 個人開発・OSS・運用のリアル（82記事）
+## 個人開発・OSS・運用のリアル（85記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：44 / ストック合計：33
+いいね合計：46 / ストック合計：34
 
 ### 累計いいね
 
@@ -149,6 +151,8 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [動的で静的なテスト駆動開発](https://qiita.com/usudonsdev/items/92388d72e62596163544)（[@usudonsdev](https://qiita.com/usudonsdev)）
+  - AIが生成する家具設計コードを静的な品質ゲートで検査し、数値的な異常を特定して自動修正する運用ループの工夫を解説。
 - [WinGetの初回PR 3,603件を分析し、レビューの指摘をバリデーションツールに変えた](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
   - 3,603件の初回PRレビュー指摘を分析し、繰り返し起きる問題を自動検証ツールに変換。提出前に静的検査やSandbox検証で問題を減らす具体手順を解説。
 - [巨大OSSのレビュー待ち行列を観測する「WinGet Observatory」を作った](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
@@ -168,9 +172,9 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 - [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)）
   - NanoVecはトークン消費を91%削減し待ち時間も短縮。APIキー不要で即導入可能な軽量設計が特徴です。
 - [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)）
+  - AIを活用して2年かけた個人開発の教材販売プラットフォーム。実際の利用者の声を反映しながら改善した過程が学べます。
 - [ローカル AI を自分のスマホで試して測るアプリ「Hibana」を作った](https://qiita.com/votepurchase/items/6a2fac42cdda6828cc80)（[@votepurchase](https://qiita.com/votepurchase)）
   - スマホ内で動く複数AIモデルを使い分け、検索や計算を繰り返す調べものエージェントを高速かつプライバシー重視で実現。
-- [「メールを送信しました」の先まで、Playwrightで確かめる](https://qiita.com/figueiredoluiz/items/0d0cf8607d57811d2d28)（[@figueiredoluiz](https://qiita.com/figueiredoluiz)）
 
 ## 逆張りセキュリティ講座（35記事）
 
@@ -178,7 +182,7 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：229 / ストック合計：191
+いいね合計：229 / ストック合計：193
 
 ### 累計いいね
 
@@ -201,10 +205,10 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 4. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
 5. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 5
 6. [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)） — 3
-7. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 2
-8. [会社携帯が支給されない会社でMFAをどう導入するか考えてみた](https://qiita.com/naunari/items/125a50cb833aceceb87c)（[@naunari](https://qiita.com/naunari)） — 2
-9. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 1
-10. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 1
+7. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 2
+8. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 2
+9. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 2
+10. [会社携帯が支給されない会社でMFAをどう導入するか考えてみた](https://qiita.com/naunari/items/125a50cb833aceceb87c)（[@naunari](https://qiita.com/naunari)） — 2
 
 ### 急上昇：直近24時間
 
@@ -239,7 +243,9 @@ Qiita記事：延べ **187件**（重複除外：187件）。予約枠・外部�
 - [【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう](https://qiita.com/twsnmp/items/bea44ab4064439c8ca57)（[@twsnmp](https://qiita.com/twsnmp)）
   - TWSNMP FK/NEOでTLSの耐量子暗号対応状況を自動監視。特定鍵交換グループのネゴシエーション可否も検証でき、移行の進捗管理に役立ちます。
 - [不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果](https://qiita.com/manhnv/items/865423f2635a127abb68)（[@manhnv](https://qiita.com/manhnv)）
+  - 認可チェック漏れを特化解析するAuthWardenで、複数フレームワークのAPIルート保護状況を高速に把握し、脆弱性の見逃しや誤検知の実態も理解できる。
 - [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)）
+  - 856ホストのTLS接続を実測し、69%がPQC鍵交換に成功。地域差や業種差、鍵交換方式の実態と署名・証明書の未対応状況が具体的にわかります。
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction](https://qiita.com/jri_narita/items/f4cdd39e127615a96d50)（[@jri_narita](https://qiita.com/jri_narita)）
 
 ## グラフ
