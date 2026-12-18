@@ -10,7 +10,8 @@ from openai import OpenAI
 
 
 INTRO_REVIEW = "Jev Noul checks passed (editorial teaser v4)"
-INTRO_MAX_CHARS = 90
+LEGACY_INTRO_REVIEW = "Jev Noul checks passed"
+INTRO_MAX_CHARS = 76
 SOURCE_LIMIT = 18000
 
 
@@ -25,6 +26,13 @@ def _teaser(value: object, title: str) -> str | None:
             or re.split(r"[。！？!?]", text, maxsplit=1)[0].strip() == title.strip().rstrip("。？?!！")):
         return None
     return text
+
+
+def auto_teaser_needs_refresh(review: str, summary: str, highlight: str, title: str) -> bool:
+    """Old auto-generated copy must pass the same checks as new copy."""
+    if review == LEGACY_INTRO_REVIEW:
+        return True
+    return review == INTRO_REVIEW and (bool(highlight.strip()) or _teaser(summary, title) is None)
 
 
 def _review(client: httpx.Client, body: str, summary: dict) -> tuple[bool, dict]:
