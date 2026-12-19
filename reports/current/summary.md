@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/19 20:00（日本時間）
+集計：2026/12/19 22:29（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -127,8 +127,8 @@ Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部�
 - [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)）
 - [英語の卒論アブストラクトをChatGPTに書かせたらAIっぽすぎて焦った話（改善ワークフローまとめ）](https://qiita.com/davis43131/items/a018c5a9eccf1306f72b)（[@davis43131](https://qiita.com/davis43131)）
 - [動的で静的なテスト駆動開発](https://qiita.com/usudonsdev/items/92388d72e62596163544)（[@usudonsdev](https://qiita.com/usudonsdev)）
-- [WinGetの初回PR 3,603件を分析し、レビューの指摘をバリデーションツールに変えた](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
-- [巨大OSSのレビュー待ち行列を観測する「WinGet Observatory」を作った](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
+- [WinGet初回登録の事前チェック手順と自動検証CLI｜3,603件のPR分析](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
+- [WinGetのPRはいつレビューされる？待ち行列の現在地を調べる方法](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
 - [ブログごとの載せ直しが面倒で、手間を減らす拡張機能「フミポス」を作りました](https://qiita.com/minipenn/items/769800c0b1571317aad2)（[@minipenn](https://qiita.com/minipenn)）
 - [iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界](https://qiita.com/ronniehey/items/ba596214adf7a1a7ecf9)（[@ronniehey](https://qiita.com/ronniehey)）

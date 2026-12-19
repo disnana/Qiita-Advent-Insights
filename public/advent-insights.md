@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/19 20:00（日本時間）
+集計：2026/12/19 22:29（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -157,9 +157,9 @@ Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部�
   - ChatGPTが作る英語アブストラクト特有のリズムや語彙の偏りを、AI Humanizerツールで自然な表現に変える具体的手順を紹介。
 - [動的で静的なテスト駆動開発](https://qiita.com/usudonsdev/items/92388d72e62596163544)（[@usudonsdev](https://qiita.com/usudonsdev)）
   - AIが生成する家具設計コードを静的な品質ゲートで検査し、数値的な異常を特定して自動修正する運用ループの工夫を解説。
-- [WinGetの初回PR 3,603件を分析し、レビューの指摘をバリデーションツールに変えた](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
+- [WinGet初回登録の事前チェック手順と自動検証CLI｜3,603件のPR分析](https://qiita.com/scottlz0310/items/676bd9381403b444278d)（[@scottlz0310](https://qiita.com/scottlz0310)）
   - 3,603件の初回PRレビュー指摘を分析し、繰り返し起きる問題を自動検証ツールに変換。提出前に静的検査やSandbox検証で問題を減らす具体手順を解説。
-- [巨大OSSのレビュー待ち行列を観測する「WinGet Observatory」を作った](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
+- [WinGetのPRはいつレビューされる？待ち行列の現在地を調べる方法](https://qiita.com/scottlz0310/items/42945685137b3456fb52)（[@scottlz0310](https://qiita.com/scottlz0310)）
   - レビュー待ちPRの状態を複数の境界で分類し、古いPRの滞留と実際のレビュー進行を可視化。初回提出者向けの待機時間統計も提供します。
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
   - GRDBとCKSyncEngineを組み合わせ、テキストと音声を別管理してiCloud無料5GBの容量超過と同期フリーズを防ぐ具体的設計を解説。
