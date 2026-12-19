@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/20 04:44（日本時間）
+集計：2026/12/20 07:57（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **204件**（重複除外：204件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：73件
+Qiita記事：延べ **205件**（重複除外：205件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：74件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：92件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：39件
 
-## Python（73記事）
+## Python（74記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
