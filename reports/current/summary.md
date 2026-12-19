@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/20 00:48（日本時間）
+集計：2026/12/20 02:34（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,10 +8,10 @@
 
 ## 集計対象
 
-Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+Qiita記事：延べ **204件**（重複除外：204件）。予約枠・外部サイト記事・取得不能記事とは異なります。
 - [Python](https://qiita.com/advent-calendar/2026/python)：73件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：90件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：38件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：92件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：39件
 
 ## Python（73記事）
 
@@ -75,13 +75,13 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 - [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)）
 - [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
 
-## 個人開発・OSS・運用のリアル（90記事）
+## 個人開発・OSS・運用のリアル（92記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：47 / ストック合計：35
+いいね合計：48 / ストック合計：35
 
 ### 累計いいね
 
@@ -124,6 +124,8 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [ブラウザゲームの声 451 本を HE-AAC にして 15MB → 6.7MB：開けない端末は mp3 に戻し、出だしの遅れは変換の道具で減らす](https://qiita.com/xiemen_dowaki/items/f157a88573df08b91086)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
+- [Claude Code と 7 か月で動画を 149 本、87 時間ぶん作った：人が見るのは 3 か所、あとは検査で止める](https://qiita.com/xiemen_dowaki/items/c5cdc04971760e99a0da)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)）
 - [英語の卒論アブストラクトをChatGPTに書かせたらAIっぽすぎて焦った話（改善ワークフローまとめ）](https://qiita.com/davis43131/items/a018c5a9eccf1306f72b)（[@davis43131](https://qiita.com/davis43131)）
 - [動的で静的なテスト駆動開発](https://qiita.com/usudonsdev/items/92388d72e62596163544)（[@usudonsdev](https://qiita.com/usudonsdev)）
@@ -134,16 +136,14 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 - [iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界](https://qiita.com/ronniehey/items/ba596214adf7a1a7ecf9)（[@ronniehey](https://qiita.com/ronniehey)）
 - [外部ライブラリなしで、複利シミュレーションのSVG折れ線グラフ＋ホバーTooltipを実装した話](https://qiita.com/keisanmaster/items/b315e9d1ee8d65536a86)（[@keisanmaster](https://qiita.com/keisanmaster)）
 - [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)）
-- [自分のコードを毎日チェックして、新しく見つかった弱点だけ知らせる ── secpatrol を OSS で公開しました](https://qiita.com/chooser/items/896fcd181f1ab47df25d)（[@chooser](https://qiita.com/chooser)）
-- [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)）
 
-## 逆張りセキュリティ講座（38記事）
+## 逆張りセキュリティ講座（39記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：232 / ストック合計：193
+いいね合計：237 / ストック合計：198
 
 ### 累計いいね
 
@@ -154,9 +154,9 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 5. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 4
 6. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 4
 7. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 4
-8. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 3
-9. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 3
-10. [【実測】CVE-2026-98432、CVSSよりもまず「先に対象かどうか」を確認すべし](https://qiita.com/phibi-soon/items/2471691cb1b32eafe5be)（[@phibi-soon](https://qiita.com/phibi-soon)） — 3
+8. [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 4
+9. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 3
+10. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 3
 
 ### 累計ストック
 
@@ -165,11 +165,11 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 15
 4. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
 5. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 5
-6. [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)） — 3
-7. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 2
-8. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 2
-9. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 2
-10. [会社携帯が支給されない会社でMFAをどう導入するか考えてみた](https://qiita.com/naunari/items/125a50cb833aceceb87c)（[@naunari](https://qiita.com/naunari)） — 2
+6. [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 5
+7. [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)） — 3
+8. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 2
+9. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 2
+10. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 2
 
 ### 急上昇：直近24時間
 
@@ -186,6 +186,7 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)）
 - [サイバー攻撃は「侵入される前提」で考える。被害を最小限に抑えるセキュリティ対策](https://qiita.com/kawbow/items/38a4694823c9094faa73)（[@kawbow](https://qiita.com/kawbow)）
 - [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)）
 - [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)）
@@ -197,7 +198,6 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 - [面談メモをSupabaseで暗号化して保存し、DBを見られても読めなくする](https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d)（[@tomozilla](https://qiita.com/tomozilla)）
 - [【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう](https://qiita.com/twsnmp/items/bea44ab4064439c8ca57)（[@twsnmp](https://qiita.com/twsnmp)）
 - [不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果](https://qiita.com/manhnv/items/865423f2635a127abb68)（[@manhnv](https://qiita.com/manhnv)）
-- [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)）
 
 ## Python — 合計
 
@@ -205,8 +205,8 @@ Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部�
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 47 / ストック 35
+いいね 48 / ストック 35
 
 ## 逆張りセキュリティ講座 — 合計
 
-いいね 232 / ストック 193
+いいね 237 / ストック 198
