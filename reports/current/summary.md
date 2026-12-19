@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/19 22:29（日本時間）
+集計：2026/12/20 00:48（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：72件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：88件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：37件
+Qiita記事：延べ **201件**（重複除外：201件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：73件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：90件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：38件
 
-## Python（72記事）
+## Python（73記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -75,13 +75,13 @@ Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部�
 - [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)）
 - [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
 
-## 個人開発・OSS・運用のリアル（88記事）
+## 個人開発・OSS・運用のリアル（90記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：47 / ストック合計：34
+いいね合計：47 / ストック合計：35
 
 ### 累計いいね
 
@@ -137,7 +137,7 @@ Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部�
 - [自分のコードを毎日チェックして、新しく見つかった弱点だけ知らせる ── secpatrol を OSS で公開しました](https://qiita.com/chooser/items/896fcd181f1ab47df25d)（[@chooser](https://qiita.com/chooser)）
 - [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)）
 
-## 逆張りセキュリティ講座（37記事）
+## 逆張りセキュリティ講座（38記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
@@ -205,7 +205,7 @@ Qiita記事：延べ **197件**（重複除外：197件）。予約枠・外部�
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 47 / ストック 34
+いいね 47 / ストック 35
 
 ## 逆張りセキュリティ講座 — 合計
 
