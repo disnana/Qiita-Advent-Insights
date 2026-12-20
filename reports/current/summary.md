@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/21 04:16（日本時間）
+集計：2026/12/21 08:22（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：78件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：97件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：40件
+Qiita記事：延べ **219件**（重複除外：219件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：80件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：98件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：41件
 
-## Python（78記事）
+## Python（80記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -49,22 +49,24 @@ Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 1
-2. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
-3. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
-4. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
-5. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
-6. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
-7. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
-8. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-9. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-10. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
+1. [ポケモン151匹で一番長くなるしりとりを見つけたい④【整数計画法編】](https://qiita.com/ishi720/items/f49fe32ec07f288cdc92)（[@ishi720](https://qiita.com/ishi720)） — 2
+2. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 1
+3. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
+4. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
+5. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
+6. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
+7. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
+8. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
+9. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+10. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
 
 ### 最近公開されたQiita記事
 
+- [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)）
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する](https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
 - [AIが書いたPythonのコード、どこがバグ？「ミエコード」で1行ずつ動かして探す7問](https://qiita.com/parunara01/items/1edd45e28d487a492fd3)（[@parunara01](https://qiita.com/parunara01)）
+- [Excel方眼紙の取り消し線を ~~ で残したら、別の表どうしがくっついた話](https://qiita.com/hyeonsang010716/items/cbbdab2c2ff73c1f5d77)（[@hyeonsang010716](https://qiita.com/hyeonsang010716)）
 - [Pythonが嫌い過ぎてTypeScript Likeのトランスパイラ、「Tython Strict」を作ってみた。](https://qiita.com/mihix9375/items/6c9c3b52e9d216ab36dc)（[@mihix9375](https://qiita.com/mihix9375)）
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
 - [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
@@ -72,10 +74,8 @@ Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部�
 - [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
 - [openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す](https://qiita.com/skrtk98/items/4acde806d25c4e623bd1)（[@skrtk98](https://qiita.com/skrtk98)）
 - [営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する](https://qiita.com/ikeponsu/items/5d2c89e63d4e4f39f095)（[@ikeponsu](https://qiita.com/ikeponsu)）
-- [アラビア数字を漢数字に変換する](https://qiita.com/masayasviel/items/d70d31b78473b55c12a9)（[@masayasviel](https://qiita.com/masayasviel)）
-- [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)）
 
-## 個人開発・OSS・運用のリアル（97記事）
+## 個人開発・OSS・運用のリアル（98記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -124,6 +124,7 @@ Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [個人開発Webアプリの公開前チェック：curlで見つかる「本番に残しがちな5つの罠」](https://qiita.com/kansoship/items/0e76a0e96bb9e5e4d614)（[@kansoship](https://qiita.com/kansoship)）
 - [50代社内SEが仕訳処理をAIで自動化するシステムをAIを使って自作した話](https://qiita.com/yoshi197/items/57c01c6fdd15207925e1)（[@yoshi197](https://qiita.com/yoshi197)）
 - [ブラウザゲームの声 451 本を HE-AAC にして 15MB → 6.7MB：開けない端末は mp3 に戻し、出だしの遅れは変換の道具で減らす](https://qiita.com/xiemen_dowaki/items/f157a88573df08b91086)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [Claude Code と 7 か月で動画を 149 本、87 時間ぶん作った：人が見るのは 3 か所、あとは検査で止める](https://qiita.com/xiemen_dowaki/items/c5cdc04971760e99a0da)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
@@ -135,9 +136,8 @@ Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部�
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
 - [ブログごとの載せ直しが面倒で、手間を減らす拡張機能「フミポス」を作りました](https://qiita.com/minipenn/items/769800c0b1571317aad2)（[@minipenn](https://qiita.com/minipenn)）
 - [ブラウザミニゲームをスマホ対応してハマった3つの罠（当たり判定・fixed全画面崩壊・動画プレビュー）](https://qiita.com/shuwebtools/items/05ed72324f3446705cd7)（[@shuwebtools](https://qiita.com/shuwebtools)）
-- [iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界](https://qiita.com/ronniehey/items/ba596214adf7a1a7ecf9)（[@ronniehey](https://qiita.com/ronniehey)）
 
-## 逆張りセキュリティ講座（40記事）
+## 逆張りセキュリティ講座（41記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
@@ -197,7 +197,7 @@ Qiita記事：延べ **215件**（重複除外：215件）。予約枠・外部�
 - [鍵をDBの外に置く「面談メモ帳」をつくって、権限の説明を直した](https://qiita.com/tomozilla/items/82f3795d0629a055e1b1)（[@tomozilla](https://qiita.com/tomozilla)）
 - [面談メモをSupabaseで暗号化して保存し、DBを見られても読めなくする](https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d)（[@tomozilla](https://qiita.com/tomozilla)）
 - [【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう](https://qiita.com/twsnmp/items/bea44ab4064439c8ca57)（[@twsnmp](https://qiita.com/twsnmp)）
-- [不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果](https://qiita.com/manhnv/items/865423f2635a127abb68)（[@manhnv](https://qiita.com/manhnv)）
+- [【初心者向け】消えた脆弱性と、残り続ける脆弱性 〜OWASP Top 10 の20年を振り返る〜](https://qiita.com/kei4eva4/items/2be979fae9fbdbe856d7)（[@kei4eva4](https://qiita.com/kei4eva4)）
 
 ## Python — 合計
 
