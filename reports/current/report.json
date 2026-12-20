@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T14:21:06.501905+00:00",
+  "generated_at": "2026-12-20T17:43:18.743020+00:00",
   "calendars": {
     "Python": {
-      "total": 76,
+      "total": 78,
       "likes": [
         {
           "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
@@ -253,6 +253,16 @@
           "stocks": 1,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す",
+          "url": "https://qiita.com/skrtk98/items/4acde806d25c4e623bd1",
+          "author": "skrtk98",
+          "published": "2026-12-17T20:15:49+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "「日豪貿易の主役は変わった？ Pythonで見る輸出品目の25年【2000〜2025年】」",
@@ -621,8 +631,8 @@
           "published": "2026-10-14T16:56:10+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "Linux版　ipmsgを作ってみた",
@@ -753,6 +763,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける",
+          "url": "https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c",
+          "author": "xiemen_dowaki",
+          "published": "2026-12-20T23:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "Python 3.15の新機能 sentinel をGoogle Colabで試してみた",
@@ -1363,8 +1383,8 @@
           "published": "2026-10-14T16:56:10+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "Linux版　ipmsgを作ってみた",
@@ -1405,6 +1425,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す",
+          "url": "https://qiita.com/skrtk98/items/4acde806d25c4e623bd1",
+          "author": "skrtk98",
+          "published": "2026-12-17T20:15:49+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける",
@@ -1525,6 +1555,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける",
+          "url": "https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c",
+          "author": "xiemen_dowaki",
+          "published": "2026-12-20T23:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         }
       ],
       "trending": [
@@ -1979,6 +2019,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "Slack Boltのlambdaでk=kindがNoneになる落とし穴",
+          "url": "https://qiita.com/phibi-soon/items/d8545e9354e3f276a808",
+          "author": "phibi-soon",
+          "published": "2026-10-14T16:56:10+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": 0,
+          "stocks_24h": 0
+        },
+        {
           "title": "Linux版　ipmsgを作ってみた",
           "url": "https://qiita.com/pokapokalinux/items/74efa7ad4104d4d50761",
           "author": "pokapokalinux",
@@ -2251,6 +2301,16 @@
       ],
       "new": [
         {
+          "title": "音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける",
+          "url": "https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c",
+          "author": "xiemen_dowaki",
+          "published": "2026-12-20T23:59:28+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する",
           "url": "https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84",
           "author": "ace2in5the6hole8",
@@ -2319,6 +2379,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す",
+          "url": "https://qiita.com/skrtk98/items/4acde806d25c4e623bd1",
+          "author": "skrtk98",
+          "published": "2026-12-17T20:15:49+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "営業のハウスリストを「データベース」として作り直す：表記ゆれの正規化と法人番号での名寄せをPythonで実装する",
@@ -3007,11 +3077,11 @@
           "published": "2026-10-14T16:56:10+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         }
       ],
-      "likes_total": 86,
+      "likes_total": 87,
       "stocks_total": 57,
       "period_growth": [
         {
@@ -3021,7 +3091,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3032,7 +3102,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3043,7 +3113,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3054,7 +3124,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3065,7 +3135,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3076,7 +3146,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3087,7 +3157,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3098,7 +3168,7 @@
           "likes": 4,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3109,7 +3179,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3120,7 +3190,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3131,7 +3201,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3142,7 +3212,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3153,7 +3223,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3164,7 +3234,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3175,7 +3245,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3186,7 +3256,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3197,7 +3267,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3208,7 +3278,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3219,7 +3289,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3230,7 +3300,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3241,7 +3311,7 @@
           "likes": 6,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3252,7 +3322,7 @@
           "likes": 2,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3263,7 +3333,7 @@
           "likes": 2,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3274,7 +3344,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3285,7 +3355,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3296,7 +3366,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3307,7 +3377,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3318,7 +3388,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3329,7 +3399,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3340,7 +3410,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3351,7 +3421,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3362,7 +3432,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3373,7 +3443,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3384,7 +3454,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3395,7 +3465,7 @@
           "likes": 3,
           "stocks": 4,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3406,7 +3476,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3417,7 +3487,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3428,7 +3498,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3439,7 +3509,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3450,7 +3520,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3461,7 +3531,7 @@
           "likes": 35,
           "stocks": 23,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3472,7 +3542,7 @@
           "likes": 2,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3483,7 +3553,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3494,7 +3564,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3505,7 +3575,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3516,7 +3586,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3527,7 +3597,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3538,7 +3608,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3549,7 +3619,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3560,7 +3630,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3571,7 +3641,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3582,7 +3652,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3593,7 +3663,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3604,7 +3674,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3615,7 +3685,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3626,7 +3696,18 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す",
+          "url": "https://qiita.com/skrtk98/items/4acde806d25c4e623bd1",
+          "author": "skrtk98",
+          "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3637,7 +3718,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3648,7 +3729,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3659,7 +3740,7 @@
           "likes": 0,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3670,7 +3751,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3681,7 +3762,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3692,7 +3773,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3703,7 +3784,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3714,7 +3795,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3725,7 +3806,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3736,7 +3817,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3747,7 +3828,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3758,7 +3839,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3769,7 +3850,7 @@
           "likes": 1,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3780,7 +3861,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3791,7 +3872,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3802,7 +3883,18 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける",
+          "url": "https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c",
+          "author": "xiemen_dowaki",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3813,7 +3905,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3824,7 +3916,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3835,7 +3927,7 @@
           "likes": 3,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -3846,14 +3938,14 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         }
       ]
     },
     "個人開発・OSS・運用のリアル": {
-      "total": 93,
+      "total": 97,
       "likes": [
         {
           "title": "GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話",
@@ -3942,8 +4034,8 @@
           "published": "2026-12-20T01:06:49+09:00",
           "likes": 2,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 1,
+          "stocks_24h": 0
         },
         {
           "title": "AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった",
@@ -4156,6 +4248,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話",
+          "url": "https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff",
+          "author": "skyblueao77",
+          "published": "2026-12-05T16:45:13+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "さらば Skitch！Claude Code と10日で、AI からも使えるスクショ注釈アプリを作って公開した",
           "url": "https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b",
           "author": "sumihiro3",
@@ -4362,8 +4464,8 @@
           "published": "2026-11-30T15:32:34+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "NotebookLM×AIエージェントで作るクリーンルーム開発：WZ Editor 10の仕様資料からRust製VZクローン「lz-editor v0.7.0」を設計・実装するワークフロー",
@@ -4384,6 +4486,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "全文はnoscriptの中にあった――個人開発の本屋で、演出より先に本文を届ける",
+          "url": "https://qiita.com/after6labo/items/238aab20b38744aab406",
+          "author": "after6labo",
+          "published": "2026-11-07T20:02:32+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
@@ -4542,8 +4654,8 @@
           "published": "2026-12-05T15:57:02+09:00",
           "likes": 0,
           "stocks": 1,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "暇なので自作言語使ってノーコードした",
@@ -4666,6 +4778,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "ブラウザミニゲームをスマホ対応してハマった3つの罠（当たり判定・fixed全画面崩壊・動画プレビュー）",
+          "url": "https://qiita.com/shuwebtools/items/05ed72324f3446705cd7",
+          "author": "shuwebtools",
+          "published": "2026-12-16T22:32:37+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "Android だけペイウォールが 5 人中 4 人スキップされていた原因は「設定の取得」が時間予算を食っていたこと",
           "url": "https://qiita.com/signumhq/items/b2b96a8ed62644f6198a",
           "author": "signumhq",
@@ -4736,6 +4858,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "「接続が足りません」と出たら：Supabaseで原因の見分け方から再発防止まで",
+          "url": "https://qiita.com/tomozilla/items/b3aa86507a7f24aa64bf",
+          "author": "tomozilla",
+          "published": "2026-11-04T12:52:58+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
           "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
           "author": "toru0408",
@@ -4762,8 +4894,8 @@
           "published": "2026-12-20T01:11:09+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "50代社内SEが仕訳処理をAIで自動化するシステムをAIを使って自作した話",
@@ -4944,8 +5076,8 @@
           "published": "2026-12-05T15:57:02+09:00",
           "likes": 0,
           "stocks": 1,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "暇なので自作言語使ってノーコードした",
@@ -4996,6 +5128,16 @@
           "stocks": 1,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話",
+          "url": "https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff",
+          "author": "skyblueao77",
+          "published": "2026-12-05T16:45:13+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "完全隔離（エアギャップ）環境に管理サーバを導入する#１【Kickstart環境の整備】",
@@ -5214,8 +5356,8 @@
           "published": "2026-11-30T15:32:34+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "NotebookLM×AIエージェントで作るクリーンルーム開発：WZ Editor 10の仕様資料からRust製VZクローン「lz-editor v0.7.0」を設計・実装するワークフロー",
@@ -5236,6 +5378,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "全文はnoscriptの中にあった――個人開発の本屋で、演出より先に本文を届ける",
+          "url": "https://qiita.com/after6labo/items/238aab20b38744aab406",
+          "author": "after6labo",
+          "published": "2026-11-07T20:02:32+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
@@ -5558,6 +5710,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "ブラウザミニゲームをスマホ対応してハマった3つの罠（当たり判定・fixed全画面崩壊・動画プレビュー）",
+          "url": "https://qiita.com/shuwebtools/items/05ed72324f3446705cd7",
+          "author": "shuwebtools",
+          "published": "2026-12-16T22:32:37+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "TypeScriptで自作したルビパーサが長文で固まる原因を調べたら、O(N²)が潜んでいた",
           "url": "https://qiita.com/shuwebtools/items/e5ddadd8fab890b35bcf",
           "author": "shuwebtools",
@@ -5638,6 +5800,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "「接続が足りません」と出たら：Supabaseで原因の見分け方から再発防止まで",
+          "url": "https://qiita.com/tomozilla/items/b3aa86507a7f24aa64bf",
+          "author": "tomozilla",
+          "published": "2026-11-04T12:52:58+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "Laskという自作タスクランナーでツールチェーン攻撃を防いだ話",
           "url": "https://qiita.com/toru0408/items/4fbc5d0f1e9391c98b3a",
           "author": "toru0408",
@@ -5684,8 +5856,8 @@
           "published": "2026-12-20T01:06:49+09:00",
           "likes": 2,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 1,
+          "stocks_24h": 0
         },
         {
           "title": "ブラウザゲームの声 451 本を HE-AAC にして 15MB → 6.7MB：開けない端末は mp3 に戻し、出だしの遅れは変換の道具で減らす",
@@ -5694,8 +5866,8 @@
           "published": "2026-12-20T01:11:09+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "50代社内SEが仕訳処理をAIで自動化するシステムをAIを使って自作した話",
@@ -5719,6 +5891,16 @@
         }
       ],
       "trending": [
+        {
+          "title": "Claude Code と 7 か月で動画を 149 本、87 時間ぶん作った：人が見るのは 3 か所、あとは検査で止める",
+          "url": "https://qiita.com/xiemen_dowaki/items/c5cdc04971760e99a0da",
+          "author": "xiemen_dowaki",
+          "published": "2026-12-20T01:06:49+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": 1,
+          "stocks_24h": 0
+        },
         {
           "title": "自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。",
           "url": "https://qiita.com/0ts_st/items/667617db0d7d730f1aa3",
@@ -5924,6 +6106,16 @@
           "url": "https://qiita.com/Tamane/items/092b50173f74a56dffd3",
           "author": "Tamane",
           "published": "2026-12-08T13:40:06+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": 0,
+          "stocks_24h": 0
+        },
+        {
+          "title": "単なるAI丸投げから卒業する！対話型AI（Gemini）で設計図を編み、エージェント型AI（Antigravity）で実装・テストを回す役割分担術",
+          "url": "https://qiita.com/Tamane/items/9dee566e80064905add1",
+          "author": "Tamane",
+          "published": "2026-11-30T15:32:34+09:00",
           "likes": 0,
           "stocks": 0,
           "likes_24h": 0,
@@ -6184,6 +6376,16 @@
           "url": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
           "author": "kinop3",
           "published": "2026-11-29T09:48:13+09:00",
+          "likes": 0,
+          "stocks": 1,
+          "likes_24h": 0,
+          "stocks_24h": 0
+        },
+        {
+          "title": "二次創作から生まれた自作言語「PG」で自律型科学研究エージェントを構築してみた",
+          "url": "https://qiita.com/masamunekunmaxpower/items/32f4374d1d39a06631ab",
+          "author": "masamunekunmaxpower",
+          "published": "2026-12-05T15:57:02+09:00",
           "likes": 0,
           "stocks": 1,
           "likes_24h": 0,
@@ -6565,6 +6767,16 @@
           "author": "votepurchase",
           "published": "2026-12-15T23:04:50+09:00",
           "likes": 1,
+          "stocks": 0,
+          "likes_24h": 0,
+          "stocks_24h": 0
+        },
+        {
+          "title": "ブラウザゲームの声 451 本を HE-AAC にして 15MB → 6.7MB：開けない端末は mp3 に戻し、出だしの遅れは変換の道具で減らす",
+          "url": "https://qiita.com/xiemen_dowaki/items/f157a88573df08b91086",
+          "author": "xiemen_dowaki",
+          "published": "2026-12-20T01:11:09+09:00",
+          "likes": 0,
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
@@ -6618,8 +6830,8 @@
           "published": "2026-12-20T01:11:09+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "Claude Code と 7 か月で動画を 149 本、87 時間ぶん作った：人が見るのは 3 か所、あとは検査で止める",
@@ -6628,8 +6840,8 @@
           "published": "2026-12-20T01:06:49+09:00",
           "likes": 2,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 1,
+          "stocks_24h": 0
         },
         {
           "title": "登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）",
@@ -6700,6 +6912,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "ブラウザミニゲームをスマホ対応してハマった3つの罠（当たり判定・fixed全画面崩壊・動画プレビュー）",
+          "url": "https://qiita.com/shuwebtools/items/05ed72324f3446705cd7",
+          "author": "shuwebtools",
+          "published": "2026-12-16T22:32:37+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "iPhone 完全オフライン話者分離（話者声紋 ID）の実装設計：Apple ボイスメモ・クラウド型との構造比較とプライバシー境界",
@@ -7102,14 +7324,24 @@
           "stocks_24h": 0
         },
         {
+          "title": "GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話",
+          "url": "https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff",
+          "author": "skyblueao77",
+          "published": "2026-12-05T16:45:13+09:00",
+          "likes": 1,
+          "stocks": 1,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "二次創作から生まれた自作言語「PG」で自律型科学研究エージェントを構築してみた",
           "url": "https://qiita.com/masamunekunmaxpower/items/32f4374d1d39a06631ab",
           "author": "masamunekunmaxpower",
           "published": "2026-12-05T15:57:02+09:00",
           "likes": 0,
           "stocks": 1,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "デザイナーがFigmaを捨てて最初からコードでUIを作るようになった話",
@@ -7238,8 +7470,8 @@
           "published": "2026-11-30T15:32:34+09:00",
           "likes": 0,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "技術選定で考えていること",
@@ -7492,6 +7724,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "全文はnoscriptの中にあった――個人開発の本屋で、演出より先に本文を届ける",
+          "url": "https://qiita.com/after6labo/items/238aab20b38744aab406",
+          "author": "after6labo",
+          "published": "2026-11-07T20:02:32+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "新規アプリの審査で「2.1 Information Needed」が2回来た：画面録画の6項目と顔データの質問に答えて公開するまで（2026年秋）",
           "url": "https://qiita.com/after6labo/items/594e65848225ec22c15e",
           "author": "after6labo",
@@ -7522,6 +7764,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "「接続が足りません」と出たら：Supabaseで原因の見分け方から再発防止まで",
+          "url": "https://qiita.com/tomozilla/items/b3aa86507a7f24aa64bf",
+          "author": "tomozilla",
+          "published": "2026-11-04T12:52:58+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "PDF横断検索ソフトを作っていたら、私の方が教えられた",
           "url": "https://qiita.com/Hasei_log/items/2a59659e34dd71293d09",
           "author": "Hasei_log",
@@ -7532,8 +7784,8 @@
           "stocks_24h": 0
         }
       ],
-      "likes_total": 49,
-      "stocks_total": 35,
+      "likes_total": 50,
+      "stocks_total": 36,
       "period_growth": [
         {
           "title": "自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。",
@@ -7542,7 +7794,7 @@
           "likes": 0,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7553,7 +7805,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7564,7 +7816,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7575,7 +7827,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7586,7 +7838,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7597,7 +7849,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7608,7 +7860,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7619,7 +7871,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7630,7 +7882,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7641,7 +7893,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7652,7 +7904,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7663,7 +7915,7 @@
           "likes": 0,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7674,7 +7926,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7685,7 +7937,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7696,7 +7948,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7707,7 +7959,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7718,7 +7970,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7729,7 +7981,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7740,7 +7992,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7751,7 +8003,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7762,7 +8014,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7773,7 +8025,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7784,7 +8036,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7795,7 +8047,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7806,7 +8058,18 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "全文はnoscriptの中にあった――個人開発の本屋で、演出より先に本文を届ける",
+          "url": "https://qiita.com/after6labo/items/238aab20b38744aab406",
+          "author": "after6labo",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7817,7 +8080,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7828,7 +8091,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7839,7 +8102,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7850,7 +8113,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7861,7 +8124,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7872,7 +8135,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7883,7 +8146,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7894,7 +8157,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7905,7 +8168,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7916,7 +8179,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7927,7 +8190,7 @@
           "likes": 1,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7938,7 +8201,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7949,7 +8212,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7960,7 +8223,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7971,7 +8234,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7982,7 +8245,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -7993,7 +8256,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8004,7 +8267,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8015,7 +8278,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8026,7 +8289,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8037,7 +8300,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8048,7 +8311,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8059,7 +8322,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8070,7 +8333,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8081,7 +8344,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8092,7 +8355,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8103,7 +8366,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8114,7 +8377,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8125,7 +8388,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8136,7 +8399,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8147,7 +8410,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8158,7 +8421,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8169,7 +8432,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8180,7 +8443,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8191,7 +8454,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8202,7 +8465,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8213,7 +8476,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8224,7 +8487,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8235,7 +8498,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8246,7 +8509,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8257,7 +8520,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8268,7 +8531,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8279,7 +8542,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8290,7 +8553,7 @@
           "likes": 3,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8301,7 +8564,18 @@
           "likes": 1,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "ブラウザミニゲームをスマホ対応してハマった3つの罠（当たり判定・fixed全画面崩壊・動画プレビュー）",
+          "url": "https://qiita.com/shuwebtools/items/05ed72324f3446705cd7",
+          "author": "shuwebtools",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8312,7 +8586,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8323,7 +8597,18 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話",
+          "url": "https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff",
+          "author": "skyblueao77",
+          "likes": 1,
+          "stocks": 1,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8334,7 +8619,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8345,7 +8630,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8356,7 +8641,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8367,7 +8652,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8378,7 +8663,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8389,7 +8674,7 @@
           "likes": 3,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8400,7 +8685,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8411,7 +8696,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8422,7 +8707,18 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "「接続が足りません」と出たら：Supabaseで原因の見分け方から再発防止まで",
+          "url": "https://qiita.com/tomozilla/items/b3aa86507a7f24aa64bf",
+          "author": "tomozilla",
+          "likes": 0,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8433,7 +8729,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8444,7 +8740,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8455,7 +8751,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8466,7 +8762,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8477,7 +8773,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8488,7 +8784,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8499,7 +8795,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8510,7 +8806,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8521,7 +8817,7 @@
           "likes": 3,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8532,7 +8828,7 @@
           "likes": 3,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8543,7 +8839,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -8554,24 +8850,24 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         }
       ]
     },
     "逆張りセキュリティ講座": {
-      "total": 39,
+      "total": 40,
       "likes": [
         {
           "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
           "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
           "author": "tamura__246",
           "published": "2026-12-03T17:31:57+09:00",
-          "likes": 141,
-          "stocks": 136,
-          "likes_24h": 0,
-          "stocks_24h": 1
+          "likes": 142,
+          "stocks": 137,
+          "likes_24h": 1,
+          "stocks_24h": 2
         },
         {
           "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
@@ -8610,8 +8906,8 @@
           "published": "2026-12-20T01:29:33+09:00",
           "likes": 6,
           "stocks": 7,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 2,
+          "stocks_24h": 2
         },
         {
           "title": "SQLで絶対?（不正）アクセス不可なデータベースを構築する",
@@ -8704,6 +9000,16 @@
           "stocks_24h": 0
         },
         {
+          "title": "家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した",
+          "url": "https://qiita.com/Yu-muimi/items/9ed058ed915564e670df",
+          "author": "Yu-muimi",
+          "published": "2026-11-20T16:20:42+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
           "url": "https://qiita.com/chooser/items/786b993607968597b74b",
           "author": "chooser",
@@ -8760,8 +9066,8 @@
           "published": "2026-11-19T23:28:11+09:00",
           "likes": 1,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴",
@@ -8960,10 +9266,10 @@
           "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
           "author": "tamura__246",
           "published": "2026-12-03T17:31:57+09:00",
-          "likes": 141,
-          "stocks": 136,
-          "likes_24h": 0,
-          "stocks_24h": 1
+          "likes": 142,
+          "stocks": 137,
+          "likes_24h": 1,
+          "stocks_24h": 2
         },
         {
           "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
@@ -8992,8 +9298,8 @@
           "published": "2026-12-20T01:29:33+09:00",
           "likes": 6,
           "stocks": 7,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 2,
+          "stocks_24h": 2
         },
         {
           "title": "各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する",
@@ -9151,6 +9457,16 @@
           "author": "Yu-muimi",
           "published": "2026-11-19T23:28:11+09:00",
           "likes": 1,
+          "stocks": 0,
+          "likes_24h": 0,
+          "stocks_24h": 0
+        },
+        {
+          "title": "家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した",
+          "url": "https://qiita.com/Yu-muimi/items/9ed058ed915564e670df",
+          "author": "Yu-muimi",
+          "published": "2026-11-20T16:20:42+09:00",
+          "likes": 2,
           "stocks": 0,
           "likes_24h": null,
           "stocks_24h": null
@@ -9348,6 +9664,26 @@
       ],
       "trending": [
         {
+          "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+          "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3",
+          "author": "tamura__246",
+          "published": "2026-12-20T01:29:33+09:00",
+          "likes": 6,
+          "stocks": 7,
+          "likes_24h": 2,
+          "stocks_24h": 2
+        },
+        {
+          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+          "author": "tamura__246",
+          "published": "2026-12-03T17:31:57+09:00",
+          "likes": 142,
+          "stocks": 137,
+          "likes_24h": 1,
+          "stocks_24h": 2
+        },
+        {
           "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
           "url": "https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2",
           "author": "Nekorock",
@@ -9366,6 +9702,16 @@
           "stocks": 3,
           "likes_24h": 0,
           "stocks_24h": 1
+        },
+        {
+          "title": "パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装",
+          "url": "https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da",
+          "author": "Yu-muimi",
+          "published": "2026-11-19T23:28:11+09:00",
+          "likes": 1,
+          "stocks": 0,
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる",
@@ -9646,16 +9992,6 @@
           "stocks": 5,
           "likes_24h": 0,
           "stocks_24h": 0
-        },
-        {
-          "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
-          "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
-          "author": "tamura__246",
-          "published": "2026-12-03T17:31:57+09:00",
-          "likes": 141,
-          "stocks": 136,
-          "likes_24h": 0,
-          "stocks_24h": 1
         },
         {
           "title": "新しい認可方法を考えた",
@@ -9726,8 +10062,8 @@
           "published": "2026-12-20T01:29:33+09:00",
           "likes": 6,
           "stocks": 7,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 2,
+          "stocks_24h": 2
         },
         {
           "title": "サイバー攻撃は「侵入される前提」で考える。被害を最小限に抑えるセキュリティ対策",
@@ -9904,10 +10240,10 @@
           "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
           "author": "tamura__246",
           "published": "2026-12-03T17:31:57+09:00",
-          "likes": 141,
-          "stocks": 136,
-          "likes_24h": 0,
-          "stocks_24h": 1
+          "likes": 142,
+          "stocks": 137,
+          "likes_24h": 1,
+          "stocks_24h": 2
         },
         {
           "title": "対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴",
@@ -9990,14 +10326,24 @@
           "stocks_24h": 1
         },
         {
+          "title": "家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した",
+          "url": "https://qiita.com/Yu-muimi/items/9ed058ed915564e670df",
+          "author": "Yu-muimi",
+          "published": "2026-11-20T16:20:42+09:00",
+          "likes": 2,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
+        {
           "title": "パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装",
           "url": "https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da",
           "author": "Yu-muimi",
           "published": "2026-11-19T23:28:11+09:00",
           "likes": 1,
           "stocks": 0,
-          "likes_24h": null,
-          "stocks_24h": null
+          "likes_24h": 0,
+          "stocks_24h": 0
         },
         {
           "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3",
@@ -10110,8 +10456,8 @@
           "stocks_24h": 0
         }
       ],
-      "likes_total": 239,
-      "stocks_total": 203,
+      "likes_total": 242,
+      "stocks_total": 204,
       "period_growth": [
         {
           "title": "「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない",
@@ -10120,7 +10466,7 @@
           "likes": 3,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10131,7 +10477,7 @@
           "likes": 1,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10142,7 +10488,18 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した",
+          "url": "https://qiita.com/Yu-muimi/items/9ed058ed915564e670df",
+          "author": "Yu-muimi",
+          "likes": 2,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10153,7 +10510,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10164,7 +10521,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10175,7 +10532,7 @@
           "likes": 4,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10186,7 +10543,7 @@
           "likes": 6,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10197,7 +10554,7 @@
           "likes": 2,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10208,7 +10565,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10219,7 +10576,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10230,7 +10587,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10241,7 +10598,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10252,7 +10609,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10263,7 +10620,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10274,7 +10631,7 @@
           "likes": 2,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10285,7 +10642,7 @@
           "likes": 3,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10296,7 +10653,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10307,7 +10664,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10318,7 +10675,7 @@
           "likes": 2,
           "stocks": 2,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10329,7 +10686,7 @@
           "likes": 3,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10340,7 +10697,7 @@
           "likes": 3,
           "stocks": 3,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10351,7 +10708,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10362,7 +10719,7 @@
           "likes": 4,
           "stocks": 5,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10373,7 +10730,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10384,7 +10741,7 @@
           "likes": 1,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10395,7 +10752,7 @@
           "likes": 13,
           "stocks": 15,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10406,7 +10763,7 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10417,7 +10774,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10428,7 +10785,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10439,7 +10796,7 @@
           "likes": 22,
           "stocks": 15,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10458,10 +10815,10 @@
           "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
           "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
           "author": "tamura__246",
-          "likes": 141,
-          "stocks": 136,
+          "likes": 142,
+          "stocks": 137,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10472,7 +10829,7 @@
           "likes": 6,
           "stocks": 7,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10483,7 +10840,7 @@
           "likes": 0,
           "stocks": 1,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10494,7 +10851,7 @@
           "likes": 3,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10505,7 +10862,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10516,7 +10873,7 @@
           "likes": 0,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10527,7 +10884,7 @@
           "likes": 3,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         },
@@ -10538,14 +10895,14 @@
           "likes": 1,
           "stocks": 0,
           "observed_from": null,
-          "observed_to": "2026-12-20T14:00:00+00:00",
+          "observed_to": "2026-12-20T17:00:00+00:00",
           "likes_delta": null,
           "stocks_delta": null
         }
       ]
     }
   },
-  "unique_articles": 208,
+  "unique_articles": 215,
   "kind": "daily",
   "coverage": {
     "個人開発・OSS・運用のリアル": {
