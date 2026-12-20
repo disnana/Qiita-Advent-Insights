@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/20 09:48（日本時間）
+集計：2026/12/20 18:16（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -23,18 +23,18 @@ agreed_posting_campaign_term: false
 
 ## 集計対象
 
-Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：74件
+Qiita記事：延べ **208件**（重複除外：208件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：76件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：93件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：39件
 
-## Python（74記事）
+## Python（76記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：84 / ストック合計：57
+いいね合計：85 / ストック合計：57
 
 ### 累計いいね
 
@@ -47,7 +47,7 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 7. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 2
 8. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
 9. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
-10. [Museと作ったハロウィン動画の制作記録](https://qiita.com/mryo0826/items/c9cdb9f55702a9440250)（[@mryo0826](https://qiita.com/mryo0826)） — 2
+10. [ポケモン151匹で一番長くなるしりとりを見つけたい④【整数計画法編】](https://qiita.com/ishi720/items/f49fe32ec07f288cdc92)（[@ishi720](https://qiita.com/ishi720)） — 2
 
 ### 累計ストック
 
@@ -64,19 +64,23 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [LangGraph入門、状態管理と条件分岐を最小コードで動かして理解する](https://qiita.com/kai_kou/items/f89c5eaeabdd23df8e17)（[@kai_kou](https://qiita.com/kai_kou)） — 1
-2. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
-3. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
-4. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
-5. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
-6. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
-7. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 0
-8. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
-9. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-10. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+1. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
+2. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
+3. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
+4. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
+5. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
+6. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 0
+7. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
+8. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+9. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+10. [地図で見る経営指標](https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088)（[@Yuta_Nakamura_](https://qiita.com/Yuta_Nakamura_)） — 0
 
 ### 最近公開されたQiita記事
 
+- [検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する](https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
+  - OCRで読み取った検査票の値を即確定せず、票ID・版・状態の正規化で候補を絞り込み重複や誤認識を防ぐ方法を解説。
+- [AIが書いたPythonのコード、どこがバグ？「ミエコード」で1行ずつ動かして探す7問](https://qiita.com/parunara01/items/1edd45e28d487a492fd3)（[@parunara01](https://qiita.com/parunara01)）
+  - AIが書いたPythonコードの微妙な誤りを、変数の中身や実行の流れを1行ずつ追って見つける練習問題7問を紹介。
 - [Pythonが嫌い過ぎてTypeScript Likeのトランスパイラ、「Tython Strict」を作ってみた。](https://qiita.com/mihix9375/items/6c9c3b52e9d216ab36dc)（[@mihix9375](https://qiita.com/mihix9375)）
   - Pythonの型検査の盲点を解消し、Rust製トランスパイラで厳密な型安全とプライベート制御を実現する手法を解説。
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
@@ -97,10 +101,6 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
   - Pythonを上げる前に、消える標準ライブラリを使っている依存先を洗い出す。手元の21パッケージで引っかかったのは1つだけ。
 - [Python 3.15の新機能 sentinel をGoogle Colabで試してみた](https://qiita.com/yuuuka/items/e3c4ada73a9ac4b5f27e)（[@yuuuka](https://qiita.com/yuuuka)）
   - Python 3.15のsentinelは、引数省略とNone渡しを厳密に区別でき、pickleや型ヒントでも扱いやすい目印オブジェクトです。
-- [Ollama + ollama-ocrで、日本語の画像・PDFをローカルだけでOCRする手順](https://qiita.com/qiitarium/items/a7403f767f10b23e1cf6)（[@qiitarium](https://qiita.com/qiitarium)）
-  - 日本語OCRで誤認識を減らすには、標準の画像前処理を切るのが効果的。モデル選びと前処理設定の違いで文字誤り率が大きく変わる点に注目。
-- [デュエマクラシック08のデッキから、PythonとSQLiteで「よく一緒に使われるカード」を見つける](https://qiita.com/t1k2a/items/445e5c2fe0b99b58f6d0)（[@t1k2a](https://qiita.com/t1k2a)）
-  - 4,511デッキ全体では目立たないのに、あるカードと組むと採用率は約11倍。共採用件数と採用率の比を使い分ける集計の実例。
 
 ## 個人開発・OSS・運用のリアル（93記事）
 
@@ -138,9 +138,9 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [動的で静的なテスト駆動開発](https://qiita.com/usudonsdev/items/92388d72e62596163544)（[@usudonsdev](https://qiita.com/usudonsdev)） — 1
-2. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-3. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+1. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+2. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+3. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
 4. [AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった](https://qiita.com/Archie_notes/items/fd4b400d23b2800b60b8)（[@Archie_notes](https://qiita.com/Archie_notes)） — 0
 5. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
 6. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
@@ -181,7 +181,7 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：238 / ストック合計：198
+いいね合計：239 / ストック合計：202
 
 ### 累計いいね
 
@@ -189,7 +189,7 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 22
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 4. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 6
-5. [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 5
+5. [「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 6
 6. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 4
 7. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 4
 8. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 4
@@ -201,30 +201,30 @@ Qiita記事：延べ **206件**（重複除外：206件）。予約枠・外部�
 1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 135
 2. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 15
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 15
-4. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
-5. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 5
-6. [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 5
-7. [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)） — 3
-8. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 2
+4. [「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 7
+5. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 5
+6. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 5
+7. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 3
+8. [日米欧856ホストのTLS接続を実測：PQC移行の現在地](https://qiita.com/satokan3/items/52a35c586aa8982dc35e)（[@satokan3](https://qiita.com/satokan3)） — 3
 9. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 2
 10. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 2
 
 ### 急上昇：直近24時間
 
-1. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 2
-2. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
-3. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
-4. [Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる](https://qiita.com/chooser/items/786b993607968597b74b)（[@chooser](https://qiita.com/chooser)） — 0
-5. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 0
-6. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
-7. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 0
-8. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2](https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f)（[@jri_narita](https://qiita.com/jri_narita)） — 0
-9. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3](https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce)（[@jri_narita](https://qiita.com/jri_narita)） — 0
-10. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+1. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
+2. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
+3. [Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる](https://qiita.com/chooser/items/786b993607968597b74b)（[@chooser](https://qiita.com/chooser)） — 0
+4. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 0
+5. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
+6. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 0
+7. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2](https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+8. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3](https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+9. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 0
+10. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2](https://qiita.com/jri_narita/items/9529818be90cc83df8be)（[@jri_narita](https://qiita.com/jri_narita)） — 0
 
 ### 最近公開されたQiita記事
 
-- [「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)）
+- [「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)）
   - 正規表現の曖昧な繰り返しが原因で、特定の入力がCPUを独占しサーバーダウンを招くReDoS攻撃の仕組みと対策を解説。
 - [サイバー攻撃は「侵入される前提」で考える。被害を最小限に抑えるセキュリティ対策](https://qiita.com/kawbow/items/38a4694823c9094faa73)（[@kawbow](https://qiita.com/kawbow)）
   - 侵入前提の対策で重要なのは、最小権限設定やバックアップの分離と復旧訓練。被害拡大を防ぐ具体策が学べます。
