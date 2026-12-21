@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/22 02:04（日本時間）
+集計：2026/12/22 06:40（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **231件**（重複除外：231件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：85件
+Qiita記事：延べ **232件**（重複除外：232件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：86件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：102件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：44件
 
-## Python（85記事）
+## Python（86記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：89 / ストック合計：58
+いいね合計：89 / ストック合計：59
 
 ### 累計いいね
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **231件**（重複除外：231件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [Python内包表記フレンズ](https://qiita.com/orekira/items/17f4df65f1d780179f28)（[@orekira](https://qiita.com/orekira)）
 - [僕が考えた最強のUIフォント](https://qiita.com/ssvp003/items/5847d344baf5da05dc03)（[@ssvp003](https://qiita.com/ssvp003)）
 - [Pythonで英語Readme・論文草稿の「AIっぽさ」を自動チェック＆リライトする簡易パイプラインを作ってみた](https://qiita.com/davis43131/items/4e495feceebcfa07e6e7)（[@davis43131](https://qiita.com/davis43131)）
 - [PyTorchについて初めて学んでみた話 Pt.1](https://qiita.com/arrow-program/items/76366eea04a01dbe5041)（[@arrow-program](https://qiita.com/arrow-program)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **231件**（重複除外：231件）。予約枠・外部�
 - [Pythonが嫌い過ぎてTypeScript Likeのトランスパイラ、「Tython Strict」を作ってみた。](https://qiita.com/mihix9375/items/6c9c3b52e9d216ab36dc)（[@mihix9375](https://qiita.com/mihix9375)）
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
 - [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
-- [LangGraph入門、状態管理と条件分岐を最小コードで動かして理解する](https://qiita.com/kai_kou/items/f89c5eaeabdd23df8e17)（[@kai_kou](https://qiita.com/kai_kou)）
 
 ## 個人開発・OSS・運用のリアル（102記事）
 
@@ -201,7 +201,7 @@ Qiita記事：延べ **231件**（重複除外：231件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 89 / ストック 58
+いいね 89 / ストック 59
 
 ## 個人開発・OSS・運用のリアル — 合計
 
