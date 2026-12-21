@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/21 10:10（日本時間）
+集計：2026/12/21 14:13（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：81件
+Qiita記事：延べ **223件**（重複除外：223件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：82件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：99件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：41件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：42件
 
-## Python（81記事）
+## Python（82記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：88 / ストック合計：57
+いいね合計：89 / ストック合計：58
 
 ### 累計いいね
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [Pythonで英語Readme・論文草稿の「AIっぽさ」を自動チェック＆リライトする簡易パイプラインを作ってみた](https://qiita.com/davis43131/items/4e495feceebcfa07e6e7)（[@davis43131](https://qiita.com/davis43131)）
 - [PyTorchについて初めて学んでみた話 Pt.1](https://qiita.com/arrow-program/items/76366eea04a01dbe5041)（[@arrow-program](https://qiita.com/arrow-program)）
 - [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)）
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 - [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
 - [LangGraph入門、状態管理と条件分岐を最小コードで動かして理解する](https://qiita.com/kai_kou/items/f89c5eaeabdd23df8e17)（[@kai_kou](https://qiita.com/kai_kou)）
 - [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)）
-- [openpyxlでセル以外の情報（図形のテキスト・フォームコントロール・画像）を取り出す](https://qiita.com/skrtk98/items/4acde806d25c4e623bd1)（[@skrtk98](https://qiita.com/skrtk98)）
 
 ## 個人開発・OSS・運用のリアル（99記事）
 
@@ -137,13 +137,13 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 - [iOS 18 個人開発の E2EE iCloud 同期設計：GRDB ＋ CKSyncEngine ＋ encryptedValues で 5GB 爆死と同期フリーズを防ぐ](https://qiita.com/ronniehey/items/94adbe78753eef2bb24e)（[@ronniehey](https://qiita.com/ronniehey)）
 - [ブログごとの載せ直しが面倒で、手間を減らす拡張機能「フミポス」を作りました](https://qiita.com/minipenn/items/769800c0b1571317aad2)（[@minipenn](https://qiita.com/minipenn)）
 
-## 逆張りセキュリティ講座（41記事）
+## 逆張りセキュリティ講座（42記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：244 / ストック合計：205
+いいね合計：250 / ストック合計：205
 
 ### 累計いいね
 
@@ -152,11 +152,11 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 4. [「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)） — 7
 5. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 6
-6. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 4
-7. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 4
-8. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 4
-9. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 3
-10. [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)） — 3
+6. [【初心者向け】消えた脆弱性と、残り続ける脆弱性 〜OWASP Top 10 の20年を振り返る〜](https://qiita.com/kei4eva4/items/2be979fae9fbdbe856d7)（[@kei4eva4](https://qiita.com/kei4eva4)） — 6
+7. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 4
+8. [各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する](https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9)（[@segfo](https://qiita.com/segfo)） — 4
+9. [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)） — 4
+10. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 3
 
 ### 累計ストック
 
@@ -191,17 +191,17 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 - [IP制限していれば安全なのか？「IP制限神話」と見落としがちなセキュリティリスク](https://qiita.com/kawbow/items/96b95b769b9dd3e520f5)（[@kawbow](https://qiita.com/kawbow)）
 - [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)）
 - [セキュリティ製品を全部導入すれば安全なのか？主要なセキュリティ対策を機能別に整理してみた](https://qiita.com/kawbow/items/8e47e41f7052fd5366f9)（[@kawbow](https://qiita.com/kawbow)）
+- [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #3](https://qiita.com/jri_narita/items/da1d1ab57e2c5f1d595b)（[@jri_narita](https://qiita.com/jri_narita)）
 - [このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2](https://qiita.com/jri_narita/items/9529818be90cc83df8be)（[@jri_narita](https://qiita.com/jri_narita)）
 - [「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた](https://qiita.com/songchong/items/28df042095bbc8261a91)（[@songchong](https://qiita.com/songchong)）
 - [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)）
 - [鍵をDBの外に置く「面談メモ帳」をつくって、権限の説明を直した](https://qiita.com/tomozilla/items/82f3795d0629a055e1b1)（[@tomozilla](https://qiita.com/tomozilla)）
 - [面談メモをSupabaseで暗号化して保存し、DBを見られても読めなくする](https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d)（[@tomozilla](https://qiita.com/tomozilla)）
 - [【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう](https://qiita.com/twsnmp/items/bea44ab4064439c8ca57)（[@twsnmp](https://qiita.com/twsnmp)）
-- [【初心者向け】消えた脆弱性と、残り続ける脆弱性 〜OWASP Top 10 の20年を振り返る〜](https://qiita.com/kei4eva4/items/2be979fae9fbdbe856d7)（[@kei4eva4](https://qiita.com/kei4eva4)）
 
 ## Python — 合計
 
-いいね 88 / ストック 57
+いいね 89 / ストック 58
 
 ## 個人開発・OSS・運用のリアル — 合計
 
@@ -209,4 +209,4 @@ Qiita記事：延べ **221件**（重複除外：221件）。予約枠・外部�
 
 ## 逆張りセキュリティ講座 — 合計
 
-いいね 244 / ストック 205
+いいね 250 / ストック 205
