@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/22 06:40（日本時間）
+集計：2026/12/22 07:30（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **232件**（重複除外：232件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：86件
+Qiita記事：延べ **233件**（重複除外：233件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：87件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：102件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：44件
 
-## Python（86記事）
+## Python（87記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -64,6 +64,7 @@ Qiita記事：延べ **232件**（重複除外：232件）。予約枠・外部�
 
 - [Python内包表記フレンズ](https://qiita.com/orekira/items/17f4df65f1d780179f28)（[@orekira](https://qiita.com/orekira)）
 - [僕が考えた最強のUIフォント](https://qiita.com/ssvp003/items/5847d344baf5da05dc03)（[@ssvp003](https://qiita.com/ssvp003)）
+- [漢数字をアラビア数字に変換する](https://qiita.com/masayasviel/items/50a0689f1420bbee179e)（[@masayasviel](https://qiita.com/masayasviel)）
 - [Pythonで英語Readme・論文草稿の「AIっぽさ」を自動チェック＆リライトする簡易パイプラインを作ってみた](https://qiita.com/davis43131/items/4e495feceebcfa07e6e7)（[@davis43131](https://qiita.com/davis43131)）
 - [PyTorchについて初めて学んでみた話 Pt.1](https://qiita.com/arrow-program/items/76366eea04a01dbe5041)（[@arrow-program](https://qiita.com/arrow-program)）
 - [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **232件**（重複除外：232件）。予約枠・外部�
 - [Excel方眼紙の取り消し線を ~~ で残したら、別の表どうしがくっついた話](https://qiita.com/hyeonsang010716/items/cbbdab2c2ff73c1f5d77)（[@hyeonsang010716](https://qiita.com/hyeonsang010716)）
 - [Pythonが嫌い過ぎてTypeScript Likeのトランスパイラ、「Tython Strict」を作ってみた。](https://qiita.com/mihix9375/items/6c9c3b52e9d216ab36dc)（[@mihix9375](https://qiita.com/mihix9375)）
 - [ジョークソート「サイヤ人ソート」](https://qiita.com/lindoll/items/7e84e84b57863ac0168a)（[@lindoll](https://qiita.com/lindoll)）
-- [第2回　Pythonで周辺地域の人口を考慮した小売業の分析をしてみる](https://qiita.com/nakamura-k/items/b50370aececb9ee3673e)（[@nakamura-k](https://qiita.com/nakamura-k)）
 
 ## 個人開発・OSS・運用のリアル（102記事）
 
