@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/23 00:15（日本時間）
+集計：2026/12/23 04:08（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -57,8 +57,8 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 6. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 0
 7. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
 8. [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)） — 0
-9. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
-10. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+9. [pandasの結合で出席記録が増えた？重複キーを検出して集計を守る](https://qiita.com/Wenlo/items/fb1f4ebf1d0f23db410b)（[@Wenlo](https://qiita.com/Wenlo)） — 0
+10. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
 
 ### 最近公開されたQiita記事
 
