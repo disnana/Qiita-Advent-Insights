@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:17:35.957667+00:00",
+  "generated_at": "2026-12-22T03:49:30.595038+00:00",
   "calendars": {
     "Python": {
       "total": 87,
@@ -4394,7 +4394,7 @@
       ]
     },
     "個人開発・OSS・運用のリアル": {
-      "total": 103,
+      "total": 104,
       "likes": [
         {
           "title": "Fable 5.2でPHPファイルマネージャー作った",
@@ -5035,6 +5035,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える",
+          "url": "https://qiita.com/comty/items/e82cfe56a15132314f29",
+          "author": "comty",
+          "published": "2026-12-22T12:15:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "英語の卒論アブストラクトをChatGPTに書かせたらAIっぽすぎて焦った話（改善ワークフローまとめ）",
@@ -5987,6 +5997,16 @@
           "stocks": 0,
           "likes_24h": 0,
           "stocks_24h": 0
+        },
+        {
+          "title": "GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える",
+          "url": "https://qiita.com/comty/items/e82cfe56a15132314f29",
+          "author": "comty",
+          "published": "2026-12-22T12:15:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
         },
         {
           "title": "英語の卒論アブストラクトをChatGPTに書かせたらAIっぽすぎて焦った話（改善ワークフローまとめ）",
@@ -7452,6 +7472,16 @@
         }
       ],
       "new": [
+        {
+          "title": "GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える",
+          "url": "https://qiita.com/comty/items/e82cfe56a15132314f29",
+          "author": "comty",
+          "published": "2026-12-22T12:15:51+09:00",
+          "likes": 0,
+          "stocks": 0,
+          "likes_24h": null,
+          "stocks_24h": null
+        },
         {
           "title": "損益無視で６年半競馬予想を個人開発している話",
           "url": "https://qiita.com/philosophy_note/items/afb1b3ae39ac7754f889",
@@ -9283,6 +9313,17 @@
           "url": "https://qiita.com/chooser/items/896fcd181f1ab47df25d",
           "author": "chooser",
           "likes": 1,
+          "stocks": 0,
+          "observed_from": null,
+          "observed_to": "2026-12-22T03:00:00+00:00",
+          "likes_delta": null,
+          "stocks_delta": null
+        },
+        {
+          "title": "GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える",
+          "url": "https://qiita.com/comty/items/e82cfe56a15132314f29",
+          "author": "comty",
+          "likes": 0,
           "stocks": 0,
           "observed_from": null,
           "observed_to": "2026-12-22T03:00:00+00:00",
@@ -11851,7 +11892,7 @@
       ]
     }
   },
-  "unique_articles": 234,
+  "unique_articles": 235,
   "kind": "daily",
   "coverage": {
     "個人開発・OSS・運用のリアル": {
