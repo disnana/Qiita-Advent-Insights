@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/23 04:55（日本時間）
+集計：2026/12/23 08:49（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,9 +8,9 @@
 
 ## 集計対象
 
-Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+Qiita記事：延べ **248件**（重複除外：248件）。予約枠・外部サイト記事・取得不能記事とは異なります。
 - [Python](https://qiita.com/advent-calendar/2026/python)：90件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：110件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：113件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：45件
 
 ## Python（90記事）
@@ -75,7 +75,7 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 - [AIが書いたPythonのコード、どこがバグ？「ミエコード」で1行ずつ動かして探す7問](https://qiita.com/parunara01/items/1edd45e28d487a492fd3)（[@parunara01](https://qiita.com/parunara01)）
 - [Excel方眼紙の取り消し線を ~~ で残したら、別の表どうしがくっついた話](https://qiita.com/hyeonsang010716/items/cbbdab2c2ff73c1f5d77)（[@hyeonsang010716](https://qiita.com/hyeonsang010716)）
 
-## 個人開発・OSS・運用のリアル（110記事）
+## 個人開発・OSS・運用のリアル（113記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
@@ -124,7 +124,9 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)）
 - [全国約1万駅がステージになるミニゲーム「駅どん」を個人で作って公開しました（Next.js + Hono + PostgreSQL）](https://qiita.com/ekidon/items/cd03decaffe5dfd770ef)（[@ekidon](https://qiita.com/ekidon)）
+- [おまえはapt installが失敗したことがあるか](https://qiita.com/kotauchisunsun/items/8611258bf03712f76caf)（[@kotauchisunsun](https://qiita.com/kotauchisunsun)）
 - [Tauri × RustでWindowsアプリをMicrosoft Storeに公開して学んだこと](https://qiita.com/kkot543/items/0fa0382e786c6e94ec91)（[@kkot543](https://qiita.com/kkot543)）
 - [GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える](https://qiita.com/comty/items/e82cfe56a15132314f29)（[@comty](https://qiita.com/comty)）
 - [損益無視で６年半競馬予想を個人開発している話](https://qiita.com/philosophy_note/items/afb1b3ae39ac7754f889)（[@philosophy_note](https://qiita.com/philosophy_note)）
@@ -134,8 +136,6 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 - [AI動画スタジオ「Nereo」で自社サービスのX広告動画を作ってみた（ナレーション生成・自動チェック検証）](https://qiita.com/ryuji_kokawa_otori-eng/items/e6a9cc0333ca7a0a7f8c)（[@ryuji_kokawa_otori-eng](https://qiita.com/ryuji_kokawa_otori-eng)）
 - [個人開発Webアプリの公開前チェック：curlで見つかる「本番に残しがちな5つの罠」](https://qiita.com/kansoship/items/0e76a0e96bb9e5e4d614)（[@kansoship](https://qiita.com/kansoship)）
 - [50代社内SEが仕訳処理をAIで自動化するシステムをAIを使って自作した話](https://qiita.com/yoshi197/items/57c01c6fdd15207925e1)（[@yoshi197](https://qiita.com/yoshi197)）
-- [ブラウザゲームの声 451 本を HE-AAC にして 15MB → 6.7MB：開けない端末は mp3 に戻し、出だしの遅れは変換の道具で減らす](https://qiita.com/xiemen_dowaki/items/f157a88573df08b91086)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
-- [Claude Code と 7 か月で動画を 149 本、87 時間ぶん作った：人が見るのは 3 か所、あとは検査で止める](https://qiita.com/xiemen_dowaki/items/c5cdc04971760e99a0da)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 
 ## 逆張りセキュリティ講座（45記事）
 
@@ -143,12 +143,12 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：359 / ストック合計：274
+いいね合計：360 / ストック合計：274
 
 ### 累計いいね
 
 1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 143
-2. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 103
+2. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 104
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 23
 4. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
 5. [【初心者向け】消えた脆弱性と、残り続ける脆弱性 〜OWASP Top 10 の20年を振り返る〜](https://qiita.com/kei4eva4/items/2be979fae9fbdbe856d7)（[@kei4eva4](https://qiita.com/kei4eva4)） — 7
@@ -209,4 +209,4 @@ Qiita記事：延べ **245件**（重複除外：245件）。予約枠・外部�
 
 ## 逆張りセキュリティ講座 — 合計
 
-いいね 359 / ストック 274
+いいね 360 / ストック 274
