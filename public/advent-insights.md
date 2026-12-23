@@ -4,7 +4,7 @@ tags:
   - Qiita
   - AdventCalendar
 private: false
-updated_at: '2026-12-23T11:12:02+09:00'
+updated_at: '2026-12-23T19:02:58+09:00'
 id: 287caaf7a1008d87b45c
 organization_url_name: null
 slide: false
