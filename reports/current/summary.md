@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/24 00:05（日本時間）
+集計：2026/12/24 04:35（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **258件**（重複除外：258件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：95件
+Qiita記事：延べ **259件**（重複除外：259件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：96件
 - [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：118件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：45件
 
-## Python（95記事）
+## Python（96記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -62,6 +62,7 @@ Qiita記事：延べ **258件**（重複除外：258件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [【CC0公開】メガドライブ実機対応FM/PCMシンセ＆音楽理論ワークステーションROM『12-Tone Torus (v429)』と40Mb SSF2逆アセンブルツール](https://qiita.com/assembly_lke/items/e0986edcb0c50ace5b2d)（[@assembly_lke](https://qiita.com/assembly_lke)）
 - [4種の編み図ジェネレータを実装して編んでみた](https://qiita.com/tomato_juice/items/7da674a56fdfb2fd705c)（[@tomato_juice](https://qiita.com/tomato_juice)）
 - [日本語の出題文のアクセントを Python で下調べする](https://qiita.com/Asakura-DolphinVoice/items/2c670e05523c96d96be7)（[@Asakura-DolphinVoice](https://qiita.com/Asakura-DolphinVoice)）
 - [検査台帳の異表記を安全に扱う：部署別の定義と全行のID検査を分ける](https://qiita.com/ace2in5the6hole8/items/7b573a7fab4fadd44bf8)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
@@ -73,7 +74,6 @@ Qiita記事：延べ **258件**（重複除外：258件）。予約枠・外部�
 - [PyTorchについて初めて学んでみた話 Pt.1](https://qiita.com/arrow-program/items/76366eea04a01dbe5041)（[@arrow-program](https://qiita.com/arrow-program)）
 - [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)）
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
-- [検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する](https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
 
 ## 個人開発・OSS・運用のリアル（118記事）
 
