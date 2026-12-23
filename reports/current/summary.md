@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/23 22:34（日本時間）
+集計：2026/12/24 00:05（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **255件**（重複除外：255件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：94件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：116件
+Qiita記事：延べ **258件**（重複除外：258件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：95件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：118件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：45件
 
-## Python（94記事）
+## Python（95記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：95 / ストック合計：67
+いいね合計：96 / ストック合計：67
 
 ### 累計いいね
 
@@ -75,13 +75,13 @@ Qiita記事：延べ **255件**（重複除外：255件）。予約枠・外部�
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する](https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
 
-## 個人開発・OSS・運用のリアル（116記事）
+## 個人開発・OSS・運用のリアル（118記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：67 / ストック合計：43
+いいね合計：68 / ストック合計：43
 
 ### 累計いいね
 
@@ -111,7 +111,7 @@ Qiita記事：延べ **255件**（重複除外：255件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [Tauri × RustでWindowsアプリをMicrosoft Storeに公開して学んだこと](https://qiita.com/kkot543/items/0fa0382e786c6e94ec91)（[@kkot543](https://qiita.com/kkot543)） — 1
+1. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 2
 2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 1
 3. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
 4. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
@@ -173,8 +173,8 @@ Qiita記事：延べ **255件**（重複除外：255件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 1
-2. [新しい認可方法を考えた](https://qiita.com/tekka/items/3a329c9111d48252c1e6)（[@tekka](https://qiita.com/tekka)） — 1
+1. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 2
+2. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 1
 3. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
 4. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
 5. [パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装](https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
@@ -201,11 +201,11 @@ Qiita記事：延べ **255件**（重複除外：255件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 95 / ストック 67
+いいね 96 / ストック 67
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 67 / ストック 43
+いいね 68 / ストック 43
 
 ## 逆張りセキュリティ講座 — 合計
 
