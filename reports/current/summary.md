@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/23 14:48（日本時間）
+集計：2026/12/23 19:02（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,18 +8,18 @@
 
 ## 集計対象
 
-Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：92件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：113件
+Qiita記事：延べ **253件**（重複除外：253件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：94件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：114件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：45件
 
-## Python（92記事）
+## Python（94記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：91 / ストック合計：65
+いいね合計：95 / ストック合計：67
 
 ### 累計いいね
 
@@ -27,12 +27,12 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 2. [ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】](https://qiita.com/ishi720/items/8e108332ffed2b833587)（[@ishi720](https://qiita.com/ishi720)） — 6
 3. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 4
 4. [【Python】match case や := など、もう新機能じゃなくて標準でした](https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b)（[@koichi_baseball](https://qiita.com/koichi_baseball)） — 3
-5. [【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた](https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d)（[@yoshi_iwt](https://qiita.com/yoshi_iwt)） — 3
-6. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 2
-7. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 2
-8. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
-9. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
-10. [ポケモン151匹で一番長くなるしりとりを見つけたい④【整数計画法編】](https://qiita.com/ishi720/items/f49fe32ec07f288cdc92)（[@ishi720](https://qiita.com/ishi720)） — 2
+5. [4種の編み図ジェネレータを実装して編んでみた](https://qiita.com/tomato_juice/items/7da674a56fdfb2fd705c)（[@tomato_juice](https://qiita.com/tomato_juice)） — 3
+6. [【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた](https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d)（[@yoshi_iwt](https://qiita.com/yoshi_iwt)） — 3
+7. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 2
+8. [Cythonで最小値演算を高速化する ― fminの置き換えとNaN判定による処理速度の変化](https://qiita.com/YASUHARA-Wataru/items/d5a677ea2db87974a7cc)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 2
+9. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
+10. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
 
 ### 累計ストック
 
@@ -75,26 +75,26 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 - [検査票OCRの値をそのまま確定しない：票ID・版・状態をPythonで照合する](https://qiita.com/ace2in5the6hole8/items/81614e1ddbfb323cff84)（[@ace2in5the6hole8](https://qiita.com/ace2in5the6hole8)）
 
-## 個人開発・OSS・運用のリアル（113記事）
+## 個人開発・OSS・運用のリアル（114記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：63 / ストック合計：41
+いいね合計：66 / ストック合計：43
 
 ### 累計いいね
 
 1. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
-2. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
-3. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 3
-4. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 3
+2. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 4
+3. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
+4. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 3
 5. [GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話](https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a)（[@shu15511551](https://qiita.com/shu15511551)） — 3
 6. [Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策](https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf)（[@tgc_stack_log](https://qiita.com/tgc_stack_log)） — 3
 7. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 2
 8. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 2
 9. [個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI](https://qiita.com/heki-dm/items/eba19ee8af362a609e0d)（[@heki-dm](https://qiita.com/heki-dm)） — 2
-10. [【個人開発】「おしえば」という教材販売プラットフォームを作ってみて](https://qiita.com/oshieba/items/9164304867d1663a4a68)（[@oshieba](https://qiita.com/oshieba)） — 2
+10. [Codex・Claude Code など 11 種以上のローカル AI コーディングエージェントを並列オーケストレーションできる OSS ワークベンチ「TBoat」を公開しました（日本語 UI・Zero-LLM-Server・MCP 対応）](https://qiita.com/imcnny/items/a4dd7a098c6f98636e56)（[@imcnny](https://qiita.com/imcnny)） — 2
 
 ### 累計ストック
 
@@ -111,16 +111,16 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 2
-2. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-3. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-4. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
-5. [AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった](https://qiita.com/Archie_notes/items/fd4b400d23b2800b60b8)（[@Archie_notes](https://qiita.com/Archie_notes)） — 0
-6. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
-7. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
-8. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
-9. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
-10. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 0
+1. [Tauri × RustでWindowsアプリをMicrosoft Storeに公開して学んだこと](https://qiita.com/kkot543/items/0fa0382e786c6e94ec91)（[@kkot543](https://qiita.com/kkot543)） — 1
+2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 1
+3. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+4. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+5. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
+6. [AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった](https://qiita.com/Archie_notes/items/fd4b400d23b2800b60b8)（[@Archie_notes](https://qiita.com/Archie_notes)） — 0
+7. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
+8. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
+9. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+10. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -134,8 +134,8 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 - [SNSを開く瞬間に、そのSNSそっくりの画面でクイズを出す「ドパガキ門番」を作った](https://qiita.com/haruhiro907/items/b3a90d390394c22f2ab1)（[@haruhiro907](https://qiita.com/haruhiro907)）
 - [XREAL AURAを拡張モニタにしたくて「Desk2XR」を自作したら、Win・Mac・Ubuntu同時操作まで育った話](https://qiita.com/sleeptree_jp/items/006d6ee55061bc0af504)（[@sleeptree_jp](https://qiita.com/sleeptree_jp)）
 - [AI動画スタジオ「Nereo」で自社サービスのX広告動画を作ってみた（ナレーション生成・自動チェック検証）](https://qiita.com/ryuji_kokawa_otori-eng/items/e6a9cc0333ca7a0a7f8c)（[@ryuji_kokawa_otori-eng](https://qiita.com/ryuji_kokawa_otori-eng)）
+- [Codex・Claude Code など 11 種以上のローカル AI コーディングエージェントを並列オーケストレーションできる OSS ワークベンチ「TBoat」を公開しました（日本語 UI・Zero-LLM-Server・MCP 対応）](https://qiita.com/imcnny/items/a4dd7a098c6f98636e56)（[@imcnny](https://qiita.com/imcnny)）
 - [個人開発Webアプリの公開前チェック：curlで見つかる「本番に残しがちな5つの罠」](https://qiita.com/kansoship/items/0e76a0e96bb9e5e4d614)（[@kansoship](https://qiita.com/kansoship)）
-- [50代社内SEが仕訳処理をAIで自動化するシステムをAIを使って自作した話](https://qiita.com/yoshi197/items/57c01c6fdd15207925e1)（[@yoshi197](https://qiita.com/yoshi197)）
 
 ## 逆張りセキュリティ講座（45記事）
 
@@ -174,15 +174,15 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 ### 急上昇：直近24時間
 
 1. [このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall](https://qiita.com/jri_narita/items/93b482ef40f9260499ed)（[@jri_narita](https://qiita.com/jri_narita)） — 1
-2. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 1
-3. [新しい認可方法を考えた](https://qiita.com/tekka/items/3a329c9111d48252c1e6)（[@tekka](https://qiita.com/tekka)） — 1
-4. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
-5. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
-6. [パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装](https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
-7. [家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した](https://qiita.com/Yu-muimi/items/9ed058ed915564e670df)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
-8. [Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる](https://qiita.com/chooser/items/786b993607968597b74b)（[@chooser](https://qiita.com/chooser)） — 0
-9. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 0
-10. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
+2. [新しい認可方法を考えた](https://qiita.com/tekka/items/3a329c9111d48252c1e6)（[@tekka](https://qiita.com/tekka)） — 1
+3. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
+4. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
+5. [パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装](https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
+6. [家のPull型世代バックアップをランサム想定で攻撃シミュレーションして、1行直した](https://qiita.com/Yu-muimi/items/9ed058ed915564e670df)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
+7. [Ubuntu で入れた PHP は、php -v の番号が古くても直っていることがある ── 直ったかは OS の提供元の告知で確かめる](https://qiita.com/chooser/items/786b993607968597b74b)（[@chooser](https://qiita.com/chooser)） — 0
+8. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 0
+9. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
+10. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -201,11 +201,11 @@ Qiita記事：延べ **250件**（重複除外：250件）。予約枠・外部�
 
 ## Python — 合計
 
-いいね 91 / ストック 65
+いいね 95 / ストック 67
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 63 / ストック 41
+いいね 66 / ストック 43
 
 ## 逆張りセキュリティ講座 — 合計
 
