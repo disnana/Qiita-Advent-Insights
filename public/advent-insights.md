@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/24 11:28（日本時間）
+集計：2026/12/24 19:11（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -23,10 +23,10 @@ agreed_posting_campaign_term: false
 
 ## 集計対象
 
-Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部サイト記事・取得不能記事とは異なります。
 - [Python](https://qiita.com/advent-calendar/2026/python)：96件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：123件
-- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：45件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：126件
+- [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：46件
 
 ## Python（96記事）
 
@@ -34,14 +34,14 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：97 / ストック合計：67
+いいね合計：99 / ストック合計：68
 
 ### 累計いいね
 
 1. [Muse の VM は約2時間で入れ替わる（実測と対策）](https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44)（[@mryo0826](https://qiita.com/mryo0826)） — 35
 2. [ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】](https://qiita.com/ishi720/items/8e108332ffed2b833587)（[@ishi720](https://qiita.com/ishi720)） — 6
-3. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 4
-4. [4種の編み図ジェネレータを実装して編んでみた](https://qiita.com/tomato_juice/items/7da674a56fdfb2fd705c)（[@tomato_juice](https://qiita.com/tomato_juice)） — 4
+3. [4種の編み図ジェネレータを実装して編んでみた](https://qiita.com/tomato_juice/items/7da674a56fdfb2fd705c)（[@tomato_juice](https://qiita.com/tomato_juice)） — 5
+4. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 4
 5. [【Python】match case や := など、もう新機能じゃなくて標準でした](https://qiita.com/koichi_baseball/items/289e4d1964d1555f725b)（[@koichi_baseball](https://qiita.com/koichi_baseball)） — 3
 6. [【波形切り出し編】自分がほしかった生産現場データ活用のコードとコンセプトつくってみた](https://qiita.com/yoshi_iwt/items/c78179e1f1e705c7c78d)（[@yoshi_iwt](https://qiita.com/yoshi_iwt)） — 3
 7. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 2
@@ -64,16 +64,16 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
-2. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
-3. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
-4. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
-5. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
-6. [【Python】Z3 Solverで元画像を見ずに復元してみた！](https://qiita.com/Sakecha/items/f467f39c18316124d0d4)（[@Sakecha](https://qiita.com/Sakecha)） — 0
-7. [lazy importでモジュールimport時の副作用に備える](https://qiita.com/Syuparn/items/ce61214ec09da2247be6)（[@Syuparn](https://qiita.com/Syuparn)） — 0
-8. [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)） — 0
-9. [pandasの結合で出席記録が増えた？重複キーを検出して集計を守る](https://qiita.com/Wenlo/items/fb1f4ebf1d0f23db410b)（[@Wenlo](https://qiita.com/Wenlo)） — 0
-10. [t検定はサンプル数が少なくても使える？ Pythonで分布とサンプル数の影響を検証してみた](https://qiita.com/YASUHARA-Wataru/items/546e83d6a15365747145)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)） — 0
+1. [4種の編み図ジェネレータを実装して編んでみた](https://qiita.com/tomato_juice/items/7da674a56fdfb2fd705c)（[@tomato_juice](https://qiita.com/tomato_juice)） — 2
+2. [Python内包表記フレンズ](https://qiita.com/orekira/items/17f4df65f1d780179f28)（[@orekira](https://qiita.com/orekira)） — 1
+3. [日本語の出題文のアクセントを Python で下調べする](https://qiita.com/Asakura-DolphinVoice/items/2c670e05523c96d96be7)（[@Asakura-DolphinVoice](https://qiita.com/Asakura-DolphinVoice)） — 0
+4. [日本語の音声認識APIを5分で試す：録音ファイルをcurlとPythonで文字起こしする最小コード](https://qiita.com/Asakura-DolphinVoice/items/3354100f16246cf9f178)（[@Asakura-DolphinVoice](https://qiita.com/Asakura-DolphinVoice)） — 0
+5. [英語の発音評価APIの結果JSONを読む：強勢・上昇調・リエゾンの項目は0と1で返る](https://qiita.com/Asakura-DolphinVoice/items/49482c1256d24dc595fe)（[@Asakura-DolphinVoice](https://qiita.com/Asakura-DolphinVoice)） — 0
+6. [【muplay入門①】MuMuPlayerとVS Codeの環境構築から、Pythonで最初の1枚を撮るまで](https://qiita.com/B1bou6/items/240efd196639b827523b)（[@B1bou6](https://qiita.com/B1bou6)） — 0
+7. [【ニュースリーダー】⚡ドパ⚡モードを搭載した、RSSから記事を集積、表示するアプリケーションをリリースしました。](https://qiita.com/ItsukiYokoyama/items/f71a2fff228f3e609af0)（[@ItsukiYokoyama](https://qiita.com/ItsukiYokoyama)） — 0
+8. [決算カードにガチギレして全国1,741市町村の決算データを収集・検証するパイプラインを作った話](https://qiita.com/Melnus_/items/1a9764160f36d02fe38e)（[@Melnus_](https://qiita.com/Melnus_)） — 0
+9. [【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す](https://qiita.com/Niwa980/items/7ee6b157db70593ea60e)（[@Niwa980](https://qiita.com/Niwa980)） — 0
+10. [PythonでMリーグを仮想的に実行するツールを作ってみた](https://qiita.com/Ogimatsu/items/a2e45b23428e415ee673)（[@Ogimatsu](https://qiita.com/Ogimatsu)） — 0
 
 ### 最近公開されたQiita記事
 
@@ -100,26 +100,26 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
   - Whisperの文字起こしは読み間違いを漢字に直して隠すため、かなだけ出力させる工夫で誤読検出の精度を上げる方法を解説。
 
-## 個人開発・OSS・運用のリアル（123記事）
+## 個人開発・OSS・運用のリアル（126記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：73 / ストック合計：43
+いいね合計：88 / ストック合計：43
 
 ### 累計いいね
 
-1. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
-2. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
-3. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
-4. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 3
-5. [GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話](https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a)（[@shu15511551](https://qiita.com/shu15511551)） — 3
-6. [Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策](https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf)（[@tgc_stack_log](https://qiita.com/tgc_stack_log)） — 3
-7. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 2
-8. [写真AIの提案で、手入力とバーコード照合を上書きしないようにした話](https://qiita.com/Kazeneko/items/90ba7b9979ebd00c2fb3)（[@Kazeneko](https://qiita.com/Kazeneko)） — 2
-9. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 2
-10. [個人開発のすゝめ ― 題材探し、技術選定、Git、mise、インフラ、そして AI](https://qiita.com/heki-dm/items/eba19ee8af362a609e0d)（[@heki-dm](https://qiita.com/heki-dm)） — 2
+1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 12
+2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
+3. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
+4. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
+5. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 3
+6. [GAS が遅いのは「計算」ではなかった ── ブラウザと node に SpreadsheetApp の代わりを置いたら、3〜4 秒が 0.28 秒になった話](https://qiita.com/shu15511551/items/27a4ff34b69da4ab421a)（[@shu15511551](https://qiita.com/shu15511551)） — 3
+7. [Spring Boot 4系で国土地理院API（住所検索）をRestClientで叩くときにハマった罠と解決策](https://qiita.com/tgc_stack_log/items/885ed559856c2ff985bf)（[@tgc_stack_log](https://qiita.com/tgc_stack_log)） — 3
+8. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 2
+9. [写真AIの提案で、手入力とバーコード照合を上書きしないようにした話](https://qiita.com/Kazeneko/items/90ba7b9979ebd00c2fb3)（[@Kazeneko](https://qiita.com/Kazeneko)） — 2
+10. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 2
 
 ### 累計ストック
 
@@ -136,20 +136,24 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
-2. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 1
-3. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-4. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
-5. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
-6. [AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった](https://qiita.com/Archie_notes/items/fd4b400d23b2800b60b8)（[@Archie_notes](https://qiita.com/Archie_notes)） — 0
-7. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
-8. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
-9. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
-10. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+1. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 1
+2. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+3. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
+4. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
+5. [AIで数理最適化モデルを改善する：数式が変わっていないのに、結果が良くなった](https://qiita.com/Archie_notes/items/fd4b400d23b2800b60b8)（[@Archie_notes](https://qiita.com/Archie_notes)） — 0
+6. [webアプリの運用手順書（個人的な備忘録）](https://qiita.com/Haruki-dev-97/items/319c5d21bbd9c1c49825)（[@Haruki-dev-97](https://qiita.com/Haruki-dev-97)） — 0
+7. [PDF横断検索ソフトを作っていたら、私の方が教えられた](https://qiita.com/Hasei_log/items/2a59659e34dd71293d09)（[@Hasei_log](https://qiita.com/Hasei_log)） — 0
+8. [社内ポータル SPH の紹介と v0.9.0 の新機能](https://qiita.com/HidekiMorisaki/items/06c1d53e81f4a90edc36)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+9. [社内ポータル SPH v0.10.0 を公開しました ― 個人 API キーで社内データを連携する](https://qiita.com/HidekiMorisaki/items/bd7f46a12c4acebfcea2)（[@HidekiMorisaki](https://qiita.com/HidekiMorisaki)） — 0
+10. [実測-91%、外部検証100点、利用者ほぼ0人。NanoVecはなぜ使われないのか分析してみた](https://qiita.com/NanoVec/items/5a04c8402347fb8e94a1)（[@NanoVec](https://qiita.com/NanoVec)） — 0
 
 ### 最近公開されたQiita記事
 
+- [2026年に作ったAI開発効率化ツール10選](https://qiita.com/takumi3488/items/dc48a4ab955e8b188a2d)（[@takumi3488](https://qiita.com/takumi3488)）
+  - AI開発効率化ツール10選を通じて、タスク自動割当や複数モデル比較など実践的な工夫が学べます。
+- [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)）
 - [推し色を選んでも、ボタンの文字が読めるようにした話](https://qiita.com/Kazeneko/items/8abaf9d768a8f73d0f3d)（[@Kazeneko](https://qiita.com/Kazeneko)）
+  - 推し色の背景に合わせて文字色を自動選定し、読みやすさを保つ具体的なコントラスト調整法を解説。
 - [Render無料枠のAPIを、ログイン直後だけ起こすようにした話](https://qiita.com/Kazeneko/items/b7c510ef88d5f7360c91)（[@Kazeneko](https://qiita.com/Kazeneko)）
   - Render無料枠のAPIは15分無通信でスリープ。ログイン直後だけ起こす工夫で無駄な稼働時間を節約し、待ち時間の表示も最適化しています。
 - [写真AIの提案で、手入力とバーコード照合を上書きしないようにした話](https://qiita.com/Kazeneko/items/90ba7b9979ebd00c2fb3)（[@Kazeneko](https://qiita.com/Kazeneko)）
@@ -160,25 +164,21 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
   - APIのOOM対策で見落としがちな大容量データ経路を特定し、読み込みながらZIP化する手法でメモリ使用を大幅削減した事例です。
 - [予約した技術記事が公開前に古くなっていないか、gitで確かめる](https://qiita.com/vietdevjapan/items/0b80ca0b08713245e6c3)（[@vietdevjapan](https://qiita.com/vietdevjapan)）
   - 記事公開前にコード修正を見逃さないため、特定コミット以降の変更をgitで検出する実践的スクリプトを紹介。
+- [IT資格の問題集サイトを個人で作った話（Cloudflare Workers と Stripe）](https://qiita.com/toinote/items/9d7657248205ab586e52)（[@toinote](https://qiita.com/toinote)）
+  - Cloudflare WorkersとStripeでデータベースなしの有料問題集を実現。問題の並び替えやSVG図の自動付与も工夫しています。
 - [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)）
   - AIが要件定義からテストまで自動生成。品質レポートで実機確認漏れも指摘され、自己満足と他者満足の差が浮き彫りに。
 - [全国約1万駅がステージになるミニゲーム「駅どん」を個人で作って公開しました（Next.js + Hono + PostgreSQL）](https://qiita.com/ekidon/items/cd03decaffe5dfd770ef)（[@ekidon](https://qiita.com/ekidon)）
   - 全国約1万駅を舞台に、駅ごとに変わる231種類のミニゲームを駅データから自動生成し、遊びながら駅のつながりや歴史を学べます。
 - [おまえはapt installが失敗したことがあるか](https://qiita.com/kotauchisunsun/items/8611258bf03712f76caf)（[@kotauchisunsun](https://qiita.com/kotauchisunsun)）
-- [Tauri × RustでWindowsアプリをMicrosoft Storeに公開して学んだこと](https://qiita.com/kkot543/items/0fa0382e786c6e94ec91)（[@kkot543](https://qiita.com/kkot543)）
-  - Windowsアプリの配布で、動作確認とStore提出用成果物の違いを明確に管理する重要性を解説。
-- [GPT-6.2 Sol Instantを深く考えさせるためのプロンプトエンジニアリングを考える](https://qiita.com/comty/items/e82cfe56a15132314f29)（[@comty](https://qiita.com/comty)）
-  - GPT-6.2 Sol Instantの迅速回答で起きる早期終了問題に対し、調査継続や多段階検証を促す新しい指示設計を提案。
-- [損益無視で６年半競馬予想を個人開発している話](https://qiita.com/philosophy_note/items/afb1b3ae39ac7754f889)（[@philosophy_note](https://qiita.com/philosophy_note)）
-  - 独自の機械学習モデルやOpenAI APIを組み合わせ、無料枠中心で月約1,250円に抑えた競馬予想システムの構成と運用工夫を解説。
 
-## 逆張りセキュリティ講座（45記事）
+## 逆張りセキュリティ講座（46記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/security)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：362 / ストック合計：275
+いいね合計：364 / ストック合計：276
 
 ### 累計いいね
 
@@ -221,6 +221,8 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 
 ### 最近公開されたQiita記事
 
+- [忍び込まれていないのに、行き先が書き換わる。DNSキャッシュポイズニングの話](https://qiita.com/i0li0/items/3e1d88160b4abc40dbe2)（[@i0li0](https://qiita.com/i0li0)）
+  - DNSキャッシュポイズニングは、攻撃者が本物より先に偽の返事を届ける手口。受付番号と送信ポートを毎回変える設定が効果的な防御策です。
 - [TailscaleライクなZTNAのNetBirdをProxmoxのLXCでセルフホストする](https://qiita.com/masa-555/items/07a4b24faaa8aa13470c)（[@masa-555](https://qiita.com/masa-555)）
   - NetBirdをProxmoxのLXCでセルフホストし、ルーターのポートを最小限に抑えつつ管理画面をLAN内限定に設定する具体手順を解説。
 - [「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編](https://qiita.com/tamura__246/items/95114ac9a66185aeaec3)（[@tamura__246](https://qiita.com/tamura__246)）
@@ -242,8 +244,6 @@ Qiita記事：延べ **264件**（重複除外：264件）。予約枠・外部�
 - [場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話](https://qiita.com/tamura__246/items/1ef3bb6257805a6de324)（[@tamura__246](https://qiita.com/tamura__246)）
 - [鍵をDBの外に置く「面談メモ帳」をつくって、権限の説明を直した](https://qiita.com/tomozilla/items/82f3795d0629a055e1b1)（[@tomozilla](https://qiita.com/tomozilla)）
   - 暗号化はEdge Functionで行い、講師と事務局の権限はRLSで管理。画面説明と実際の権限のズレに気づき、鍵の入れ替え手順も詳述しています。
-- [面談メモをSupabaseで暗号化して保存し、DBを見られても読めなくする](https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d)（[@tomozilla](https://qiita.com/tomozilla)）
-  - Supabaseで面談メモを暗号化する3つの方法を比較。鍵の置き場所やログへの平文記録など、実践的な注意点がわかります。
 
 ## グラフ
 
