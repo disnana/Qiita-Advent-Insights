@@ -15,7 +15,7 @@ agreed_posting_campaign_term: false
 
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/24 19:11（日本時間）
+集計：2026/12/25 00:03（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -34,7 +34,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：99 / ストック合計：68
+いいね合計：99 / ストック合計：69
 
 ### 累計いいね
 
@@ -56,11 +56,11 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 3. [ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】](https://qiita.com/ishi720/items/8e108332ffed2b833587)（[@ishi720](https://qiita.com/ishi720)） — 3
 4. [Python内包表記フレンズ](https://qiita.com/orekira/items/17f4df65f1d780179f28)（[@orekira](https://qiita.com/orekira)） — 3
 5. [最低賃金で家賃を払うには何時間？ Pythonで見る日本とオーストラリアの30地域](https://qiita.com/tftigers/items/0c35c628176ad82804cb)（[@tftigers](https://qiita.com/tftigers)） — 3
-6. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
-7. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
-8. [ポケモン151匹で一番長くなるしりとりを見つけたい④【整数計画法編】](https://qiita.com/ishi720/items/f49fe32ec07f288cdc92)（[@ishi720](https://qiita.com/ishi720)） — 2
-9. [Museと作ったハロウィン動画の制作記録](https://qiita.com/mryo0826/items/c9cdb9f55702a9440250)（[@mryo0826](https://qiita.com/mryo0826)） — 2
-10. [個人的に思う、えっちなPythonコード](https://qiita.com/orekira/items/5a36495abdbe31865162)（[@orekira](https://qiita.com/orekira)） — 2
+6. [日本語の出題文のアクセントを Python で下調べする](https://qiita.com/Asakura-DolphinVoice/items/2c670e05523c96d96be7)（[@Asakura-DolphinVoice](https://qiita.com/Asakura-DolphinVoice)） — 2
+7. [カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った](https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e)（[@ishi720](https://qiita.com/ishi720)） — 2
+8. [ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】](https://qiita.com/ishi720/items/e266275a11ec5d52072e)（[@ishi720](https://qiita.com/ishi720)） — 2
+9. [ポケモン151匹で一番長くなるしりとりを見つけたい④【整数計画法編】](https://qiita.com/ishi720/items/f49fe32ec07f288cdc92)（[@ishi720](https://qiita.com/ishi720)） — 2
+10. [Museと作ったハロウィン動画の制作記録](https://qiita.com/mryo0826/items/c9cdb9f55702a9440250)（[@mryo0826](https://qiita.com/mryo0826)） — 2
 
 ### 急上昇：直近24時間
 
@@ -106,11 +106,11 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：88 / ストック合計：43
+いいね合計：91 / ストック合計：43
 
 ### 累計いいね
 
-1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 12
+1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 15
 2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
 3. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
 4. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
@@ -136,7 +136,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 1
+1. [「直した」と「もう落ちない」を同じにしない：リリース後24時間に起きた2つ目のOOM](https://qiita.com/brandandface/items/e2793dc9acd78e8fe7c8)（[@brandandface](https://qiita.com/brandandface)） — 1
 2. [自分のドメインが消えた。個人開発の運用って、思ったよりめんどくさい。](https://qiita.com/0ts_st/items/667617db0d7d730f1aa3)（[@0ts_st](https://qiita.com/0ts_st)） — 0
 3. [技術選定で考えていること](https://qiita.com/0ts_st/items/9a775f6e3caab1973780)（[@0ts_st](https://qiita.com/0ts_st)） — 0
 4. [登録不要・銀行連携なしの無料家計簿 Web アプリを個人開発で作った（Vue 3 + Lambda + DynamoDB + Bedrock）](https://qiita.com/A-nkt/items/322d001ebe1286147b60)（[@A-nkt](https://qiita.com/A-nkt)） — 0
@@ -152,6 +152,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 - [2026年に作ったAI開発効率化ツール10選](https://qiita.com/takumi3488/items/dc48a4ab955e8b188a2d)（[@takumi3488](https://qiita.com/takumi3488)）
   - AI開発効率化ツール10選を通じて、タスク自動割当や複数モデル比較など実践的な工夫が学べます。
 - [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)）
+  - 犬図鑑の人気が思わぬ仮想通貨ミームコイン化を招き、作者が直面した勧誘の実態とリスクを具体的に解説。
 - [推し色を選んでも、ボタンの文字が読めるようにした話](https://qiita.com/Kazeneko/items/8abaf9d768a8f73d0f3d)（[@Kazeneko](https://qiita.com/Kazeneko)）
   - 推し色の背景に合わせて文字色を自動選定し、読みやすさを保つ具体的なコントラスト調整法を解説。
 - [Render無料枠のAPIを、ログイン直後だけ起こすようにした話](https://qiita.com/Kazeneko/items/b7c510ef88d5f7360c91)（[@Kazeneko](https://qiita.com/Kazeneko)）
@@ -178,11 +179,11 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：364 / ストック合計：276
+いいね合計：365 / ストック合計：275
 
 ### 累計いいね
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 143
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 144
 2. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 105
 3. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 23
 4. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 13
@@ -195,7 +196,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ### 累計ストック
 
-1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 137
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 136
 2. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 67
 3. [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090)（[@songchong](https://qiita.com/songchong)） — 15
 4. [【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？](https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c)（[@tamura__246](https://qiita.com/tamura__246)） — 15
@@ -208,7 +209,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 1
+1. [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a)（[@tamura__246](https://qiita.com/tamura__246)） — 1
 2. [「公開から7日待つ」設定だけではサプライチェーン攻撃は防げない](https://qiita.com/Nekorock/items/59fb9e0eb24eb3554be2)（[@Nekorock](https://qiita.com/Nekorock)） — 0
 3. [【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？](https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb)（[@PoodleMaster](https://qiita.com/PoodleMaster)） — 0
 4. [パスキーだけでログインし、中身は端末で暗号化する ― WebAuthn PRF＋AES-256-GCM の実装](https://qiita.com/Yu-muimi/items/805938e40b37fe98e2da)（[@Yu-muimi](https://qiita.com/Yu-muimi)） — 0
@@ -217,7 +218,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 7. [対策が形だけになる組織 ── 4 つの対策と陥りやすい組織の特徴](https://qiita.com/dkuro/items/daa6c617c898b0608756)（[@dkuro](https://qiita.com/dkuro)） — 0
 8. [SQLで絶対?（不正）アクセス不可なデータベースを構築する](https://qiita.com/gomAnomalocaris/items/6f5bb3f7cd4a44711b91)（[@gomAnomalocaris](https://qiita.com/gomAnomalocaris)） — 0
 9. [ユーザー入力は信じて実行しましょう:Goで作る穴だらけのAPI【逆張りセキュリティ講座 第2回】](https://qiita.com/harupython/items/e06167225845f5e93c48)（[@harupython](https://qiita.com/harupython)） — 0
-10. [ALL.Netが止まった3週間 ― チュウニズム復旧までの記録と、e-amusementの閉域VPNに考えたこと](https://qiita.com/jTakasuRyuji/items/6337b08f246856f131b1)（[@jTakasuRyuji](https://qiita.com/jTakasuRyuji)） — 0
+10. [脆弱性の「CVSS 9.8」って結局なに？CVSSの読み方をちゃんと理解する](https://qiita.com/heki-dm/items/77ecaacd592d1c4459df)（[@heki-dm](https://qiita.com/heki-dm)） — 0
 
 ### 最近公開されたQiita記事
 
