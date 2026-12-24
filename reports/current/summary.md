@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/25 00:03（日本時間）
+集計：2026/12/25 00:39（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -8,12 +8,12 @@
 
 ## 集計対象
 
-Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部サイト記事・取得不能記事とは異なります。
-- [Python](https://qiita.com/advent-calendar/2026/python)：96件
-- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：126件
+Qiita記事：延べ **271件**（重複除外：271件）。予約枠・外部サイト記事・取得不能記事とは異なります。
+- [Python](https://qiita.com/advent-calendar/2026/python)：97件
+- [個人開発・OSS・運用のリアル](https://qiita.com/advent-calendar/2026/oss)：128件
 - [逆張りセキュリティ講座](https://qiita.com/advent-calendar/2026/security)：46件
 
-## Python（96記事）
+## Python（97記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/python)
 
@@ -75,17 +75,17 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 - [火星の気候モデル：地球の全球平均入射太陽放射](https://qiita.com/Tomomitsu_Keruma/items/d1d068986a2454654694)（[@Tomomitsu_Keruma](https://qiita.com/Tomomitsu_Keruma)）
 - [音声合成の読み間違いが、Whisper の文字起こしだと漢字に直されて消える：かなだけで聞き取らせて見つける](https://qiita.com/xiemen_dowaki/items/749e5f69618c52c4226c)（[@xiemen_dowaki](https://qiita.com/xiemen_dowaki)）
 
-## 個人開発・OSS・運用のリアル（126記事）
+## 個人開発・OSS・運用のリアル（128記事）
 
 [カレンダーを開く](https://qiita.com/advent-calendar/2026/oss)
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：91 / ストック合計：43
+いいね合計：93 / ストック合計：43
 
 ### 累計いいね
 
-1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 15
+1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 16
 2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
 3. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
 4. [Fable 5.2でPHPファイルマネージャー作った](https://qiita.com/yangon/items/20d3e59a68f8eb6c3fb8)（[@yangon](https://qiita.com/yangon)） — 4
@@ -134,8 +134,8 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 - [予約した技術記事が公開前に古くなっていないか、gitで確かめる](https://qiita.com/vietdevjapan/items/0b80ca0b08713245e6c3)（[@vietdevjapan](https://qiita.com/vietdevjapan)）
 - [IT資格の問題集サイトを個人で作った話（Cloudflare Workers と Stripe）](https://qiita.com/toinote/items/9d7657248205ab586e52)（[@toinote](https://qiita.com/toinote)）
 - [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)）
+- [個人で投稿した論文が採択されました  ——ベアリングの振動解析による異常検知](https://qiita.com/YASUHARA-Wataru/items/1b189c2e2ec59bbc5906)（[@YASUHARA-Wataru](https://qiita.com/YASUHARA-Wataru)）
 - [全国約1万駅がステージになるミニゲーム「駅どん」を個人で作って公開しました（Next.js + Hono + PostgreSQL）](https://qiita.com/ekidon/items/cd03decaffe5dfd770ef)（[@ekidon](https://qiita.com/ekidon)）
-- [おまえはapt installが失敗したことがあるか](https://qiita.com/kotauchisunsun/items/8611258bf03712f76caf)（[@kotauchisunsun](https://qiita.com/kotauchisunsun)）
 
 ## 逆張りセキュリティ講座（46記事）
 
@@ -205,7 +205,7 @@ Qiita記事：延べ **268件**（重複除外：268件）。予約枠・外部�
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 91 / ストック 43
+いいね 93 / ストック 43
 
 ## 逆張りセキュリティ講座 — 合計
 
