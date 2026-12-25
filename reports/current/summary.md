@@ -1,6 +1,6 @@
 # Qiita Advent Calendar 2026 ダイジェスト
 
-集計：2026/12/25 19:20（日本時間）
+集計：2026/12/25 20:28（日本時間）
 
 > 記事紹介には生成AIを利用する場合があります。Jevによる原文との照合も行いますが、誤りが含まれる可能性があります。お気づきの点はコメント欄でお知らせください。確認して修正します。
 
@@ -81,11 +81,11 @@ Qiita記事：延べ **282件**（重複除外：282件）。予約枠・外部�
 
 ランキングはQiita内の記事のみを対象とし、外部記事・未投稿の予約枠は含みません。
 
-いいね合計：102 / ストック合計：46
+いいね合計：103 / ストック合計：46
 
 ### 累計いいね
 
-1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 22
+1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 23
 2. [AI時代に個人開発は引退すべきか](https://qiita.com/yangon/items/621d22c8fc7847dc042f)（[@yangon](https://qiita.com/yangon)） — 6
 3. [AIに任せた個人開発 - 自己満足はすぐ、他者満足はその先 -](https://qiita.com/nk-ty/items/2c105de76d7e5b135390)（[@nk-ty](https://qiita.com/nk-ty)） — 5
 4. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 4
@@ -111,7 +111,7 @@ Qiita記事：延べ **282件**（重複除外：282件）。予約枠・外部�
 
 ### 急上昇：直近24時間
 
-1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 10
+1. [犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話](https://qiita.com/moroi/items/80ac748dc1f41cb03dbe)（[@moroi](https://qiita.com/moroi)） — 11
 2. [自分専用の映画鑑賞記録アプリを作ってみた🍿](https://qiita.com/ctc-r-niimi/items/238c8123ed6142c493be)（[@ctc-r-niimi](https://qiita.com/ctc-r-niimi)） — 1
 3. [2026年に作ったAI開発効率化ツール10選](https://qiita.com/takumi3488/items/dc48a4ab955e8b188a2d)（[@takumi3488](https://qiita.com/takumi3488)） — 1
 4. [予約した技術記事が公開前に古くなっていないか、gitで確かめる](https://qiita.com/vietdevjapan/items/0b80ca0b08713245e6c3)（[@vietdevjapan](https://qiita.com/vietdevjapan)） — 1
@@ -205,7 +205,7 @@ Qiita記事：延べ **282件**（重複除外：282件）。予約枠・外部�
 
 ## 個人開発・OSS・運用のリアル — 合計
 
-いいね 102 / ストック 46
+いいね 103 / ストック 46
 
 ## 逆張りセキュリティ講座 — 合計
 
